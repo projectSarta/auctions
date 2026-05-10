@@ -1,5 +1,5 @@
 {
-    "scrapedAt":  "2026-05-10 10:33:16",
+    "scrapedAt":  "2026-05-10 11:02:28",
     "source":  "https://auctions.moj.gov.jo/index.aspx",
     "totalScraped":  1626,
     "pageLimit":  0,
@@ -28,7 +28,7 @@
                        {
                            "token":  "4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY",
                            "name":  "مركبة",
-                           "totalCount":  343
+                           "totalCount":  344
                        }
                    ],
     "auctions":  [
@@ -45452,9 +45452,9 @@
                          "announcementEnd":  "10/05/2026 15:00:00",
                          "startingAmount":  "4500",
                          "estimatedValue":  "9000",
-                         "currentAmount":  "6010",
+                         "currentAmount":  "6110",
                          "minIncrement":  "100 دينار اردني",
-                         "numBids":  "7",
+                         "numBids":  "8",
                          "newspaper":  "جريدة الدستور",
                          "newspaperIssue":  "21088",
                          "publishedAt":  "06/05/2026",
