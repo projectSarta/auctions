@@ -1,9 +1,9 @@
 {
-    "scrapedAt":  "2026-05-11 17:27:41",
+    "scrapedAt":  "2026-05-11 17:32:39",
     "source":  "https://auctions.moj.gov.jo/index.aspx",
     "totalScraped":  1668,
     "pageLimit":  0,
-    "inProgress":  false,
+    "inProgress":  true,
     "categories":  [
                        {
                            "token":  "4qy8OuhsH9jUT7LUpUd0vgTIHx4qwtzJBsfviXhuz8j6Ht9U78JeLm9XVD2AcY4D1ojcWsBjK8kD_Sndyoqb_UXPceoK3yJilkjyc0tzRz0",
