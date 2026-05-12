@@ -1,8 +1,8 @@
 {
-    "scrapedAt":  "2026-05-12 19:48:36",
+    "scrapedAt":  "2026-05-12 19:54:11",
     "source":  "https://auctions.moj.gov.jo/index.aspx",
-    "totalScraped":  1698,
-    "pageLimit":  0,
+    "totalScraped":  1714,
+    "pageLimit":  3,
     "inProgress":  false,
     "categories":  [
                        {
@@ -12218,7 +12218,8 @@
                                          "العدد":  "21063",
                                          "تاريخ النشر":  "09/04/2026"
                                      },
-                         "image":  "images/48465.jpg"
+                         "image":  "images/48465.jpg",
+                         "caseId":  15234773
                      },
                      {
                          "id":  48840,
@@ -12257,7 +12258,8 @@
                                          "العدد":  "21063",
                                          "تاريخ النشر":  "09/04/2026"
                                      },
-                         "image":  "images/48840.jpg"
+                         "image":  "images/48840.jpg",
+                         "caseId":  15234773
                      },
                      {
                          "id":  50404,
@@ -12296,7 +12298,8 @@
                                          "العدد":  "0",
                                          "تاريخ النشر":  "20/04/2026"
                                      },
-                         "image":  "images/50404.jpg"
+                         "image":  "images/50404.jpg",
+                         "caseId":  15317044
                      },
                      {
                          "id":  50202,
@@ -12374,7 +12377,8 @@
                                          "العدد":  "20146",
                                          "تاريخ النشر":  "15/04/2026"
                                      },
-                         "image":  "images/50364.jpg"
+                         "image":  "images/50364.jpg",
+                         "caseId":  15051151
                      },
                      {
                          "id":  50133,
@@ -12413,7 +12417,8 @@
                                          "العدد":  "20092",
                                          "تاريخ النشر":  "16/02/2026"
                                      },
-                         "image":  "images/50133.jpg"
+                         "image":  "images/50133.jpg",
+                         "caseId":  11359130
                      },
                      {
                          "id":  50372,
@@ -12452,7 +12457,8 @@
                                          "العدد":  "1",
                                          "تاريخ النشر":  "19/04/2026"
                                      },
-                         "image":  "images/50372.jpg"
+                         "image":  "images/50372.jpg",
+                         "caseId":  15488845
                      },
                      {
                          "id":  42507,
@@ -12491,7 +12497,8 @@
                                          "العدد":  "20139",
                                          "تاريخ النشر":  "08/04/2026"
                                      },
-                         "image":  "images/42507.png"
+                         "image":  "images/42507.png",
+                         "caseId":  14787913
                      },
                      {
                          "id":  47116,
@@ -12530,7 +12537,8 @@
                                          "العدد":  "7744",
                                          "تاريخ النشر":  "30/03/2026"
                                      },
-                         "image":  "images/47116.jpg"
+                         "image":  "images/47116.jpg",
+                         "caseId":  14787464
                      },
                      {
                          "id":  27935,
@@ -12569,7 +12577,8 @@
                                          "العدد":  "20132",
                                          "تاريخ النشر":  "01/04/2026"
                                      },
-                         "image":  "images/27935.jpg"
+                         "image":  "images/27935.jpg",
+                         "caseId":  12672861
                      },
                      {
                          "id":  50060,
@@ -12608,7 +12617,8 @@
                                          "العدد":  "21059",
                                          "تاريخ النشر":  "05/04/2026"
                                      },
-                         "image":  "images/50060.jpg"
+                         "image":  "images/50060.jpg",
+                         "caseId":  15293828
                      },
                      {
                          "id":  50267,
@@ -12647,7 +12657,8 @@
                                          "العدد":  "21068",
                                          "تاريخ النشر":  "14/04/2026"
                                      },
-                         "image":  "images/50267.jpg"
+                         "image":  "images/50267.jpg",
+                         "caseId":  15159395
                      },
                      {
                          "id":  50232,
@@ -12686,7 +12697,8 @@
                                          "العدد":  "21063",
                                          "تاريخ النشر":  "09/04/2026"
                                      },
-                         "image":  "images/50232.jpg"
+                         "image":  "images/50232.jpg",
+                         "caseId":  15083038
                      },
                      {
                          "id":  50212,
@@ -12725,7 +12737,8 @@
                                          "العدد":  "21063",
                                          "تاريخ النشر":  "09/04/2026"
                                      },
-                         "image":  "images/50212.png"
+                         "image":  "images/50212.png",
+                         "caseId":  15159126
                      },
                      {
                          "id":  49871,
@@ -12764,7 +12777,8 @@
                                          "العدد":  "20119",
                                          "تاريخ النشر":  "15/03/2026"
                                      },
-                         "image":  "images/49871.jpg"
+                         "image":  "images/49871.jpg",
+                         "caseId":  15035453
                      },
                      {
                          "id":  50122,
@@ -12803,7 +12817,8 @@
                                          "الصحيفة":  "جريدة الدستور",
                                          "العدد":  "21053",
                                          "تاريخ النشر":  "26/03/2026"
-                                     }
+                                     },
+                         "caseId":  15187403
                      },
                      {
                          "id":  50260,
@@ -12842,7 +12857,8 @@
                                          "العدد":  "20138",
                                          "تاريخ النشر":  "07/04/2026"
                                      },
-                         "image":  "images/50260.jpg"
+                         "image":  "images/50260.jpg",
+                         "caseId":  14492265
                      },
                      {
                          "id":  48151,
@@ -12881,7 +12897,8 @@
                                          "العدد":  "21060",
                                          "تاريخ النشر":  "06/04/2026"
                                      },
-                         "image":  "images/48151.jpg"
+                         "image":  "images/48151.jpg",
+                         "caseId":  14933186
                      },
                      {
                          "id":  45751,
@@ -12920,7 +12937,8 @@
                                          "العدد":  "7747",
                                          "تاريخ النشر":  "02/04/2026"
                                      },
-                         "image":  "images/45751.jpg"
+                         "image":  "images/45751.jpg",
+                         "caseId":  13232257
                      },
                      {
                          "id":  44182,
@@ -12959,7 +12977,8 @@
                                          "العدد":  "20093",
                                          "تاريخ النشر":  "17/02/2026"
                                      },
-                         "image":  "images/44182.jpg"
+                         "image":  "images/44182.jpg",
+                         "caseId":  14852313
                      },
                      {
                          "id":  49960,
@@ -12998,7 +13017,8 @@
                                          "العدد":  "7744",
                                          "تاريخ النشر":  "30/03/2026"
                                      },
-                         "image":  "images/49960.jpg"
+                         "image":  "images/49960.jpg",
+                         "caseId":  15061364
                      },
                      {
                          "id":  50002,
@@ -13037,7 +13057,8 @@
                                          "العدد":  "7745",
                                          "تاريخ النشر":  "31/03/2026"
                                      },
-                         "image":  "images/50002.jpg"
+                         "image":  "images/50002.jpg",
+                         "caseId":  15041642
                      },
                      {
                          "id":  49735,
@@ -13076,7 +13097,8 @@
                                          "العدد":  "0",
                                          "تاريخ النشر":  "05/03/2026"
                                      },
-                         "image":  "images/49735.jpg"
+                         "image":  "images/49735.jpg",
+                         "caseId":  15093736
                      },
                      {
                          "id":  45199,
@@ -13115,7 +13137,8 @@
                                          "العدد":  "7737",
                                          "تاريخ النشر":  "19/03/2026"
                                      },
-                         "image":  "images/45199.jpg"
+                         "image":  "images/45199.jpg",
+                         "caseId":  14120529
                      },
                      {
                          "id":  49804,
@@ -13154,7 +13177,8 @@
                                          "العدد":  "20121",
                                          "تاريخ النشر":  "17/03/2026"
                                      },
-                         "image":  "images/49804.jpg"
+                         "image":  "images/49804.jpg",
+                         "caseId":  10716047
                      },
                      {
                          "id":  37533,
@@ -13193,7 +13217,8 @@
                                          "العدد":  "20126",
                                          "تاريخ النشر":  "26/03/2026"
                                      },
-                         "image":  "images/37533.jpg"
+                         "image":  "images/37533.jpg",
+                         "caseId":  12644629
                      },
                      {
                          "id":  43407,
@@ -13232,7 +13257,8 @@
                                          "العدد":  "20121",
                                          "تاريخ النشر":  "17/03/2026"
                                      },
-                         "image":  "images/43407.jpg"
+                         "image":  "images/43407.jpg",
+                         "caseId":  14897442
                      },
                      {
                          "id":  49107,
@@ -13271,7 +13297,8 @@
                                          "العدد":  "21042",
                                          "تاريخ النشر":  "15/03/2026"
                                      },
-                         "image":  "images/49107.png"
+                         "image":  "images/49107.png",
+                         "caseId":  14878126
                      },
                      {
                          "id":  49661,
@@ -13310,7 +13337,8 @@
                                          "العدد":  "21031",
                                          "تاريخ النشر":  "05/03/2026"
                                      },
-                         "image":  "images/49661.jpg"
+                         "image":  "images/49661.jpg",
+                         "caseId":  14488649
                      },
                      {
                          "id":  48115,
@@ -13349,7 +13377,8 @@
                                          "العدد":  "20072",
                                          "تاريخ النشر":  "27/01/2026"
                                      },
-                         "image":  "images/48115.jpg"
+                         "image":  "images/48115.jpg",
+                         "caseId":  15242400
                      },
                      {
                          "id":  49767,
@@ -13388,7 +13417,8 @@
                                          "العدد":  "0",
                                          "تاريخ النشر":  "11/03/2026"
                                      },
-                         "image":  "images/49767.jpg"
+                         "image":  "images/49767.jpg",
+                         "caseId":  15525626
                      },
                      {
                          "id":  49262,
@@ -19406,7 +19436,9 @@
                                          "العدد":  "20146",
                                          "تاريخ النشر":  "15/04/2026"
                                      },
-                         "image":  "images/48444.jpg"
+                         "image":  "images/48444.jpg",
+                         "caseId":  15061060,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  46225,
@@ -19454,7 +19486,9 @@
                                          "العدد":  "21070",
                                          "تاريخ النشر":  "16/04/2026"
                                      },
-                         "image":  "images/46225.jpg"
+                         "image":  "images/46225.jpg",
+                         "caseId":  15053849,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  46218,
@@ -19502,7 +19536,9 @@
                                          "العدد":  "21070",
                                          "تاريخ النشر":  "16/04/2026"
                                      },
-                         "image":  "images/46218.jpg"
+                         "image":  "images/46218.jpg",
+                         "caseId":  15053952,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  46223,
@@ -19550,7 +19586,9 @@
                                          "العدد":  "21070",
                                          "تاريخ النشر":  "16/04/2026"
                                      },
-                         "image":  "images/46223.jpg"
+                         "image":  "images/46223.jpg",
+                         "caseId":  15053851,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  46224,
@@ -19598,7 +19636,9 @@
                                          "العدد":  "21070",
                                          "تاريخ النشر":  "16/04/2026"
                                      },
-                         "image":  "images/46224.jpg"
+                         "image":  "images/46224.jpg",
+                         "caseId":  15053850,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  46216,
@@ -19646,7 +19686,9 @@
                                          "العدد":  "21070",
                                          "تاريخ النشر":  "16/04/2026"
                                      },
-                         "image":  "images/46216.jpg"
+                         "image":  "images/46216.jpg",
+                         "caseId":  15053953,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  46221,
@@ -19694,7 +19736,9 @@
                                          "العدد":  "21070",
                                          "تاريخ النشر":  "16/04/2026"
                                      },
-                         "image":  "images/46221.jpg"
+                         "image":  "images/46221.jpg",
+                         "caseId":  15053951,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  46220,
@@ -19742,7 +19786,9 @@
                                          "العدد":  "21070",
                                          "تاريخ النشر":  "16/04/2026"
                                      },
-                         "image":  "images/46220.jpg"
+                         "image":  "images/46220.jpg",
+                         "caseId":  15053852,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  50428,
@@ -19790,7 +19836,9 @@
                                          "العدد":  "21070",
                                          "تاريخ النشر":  "16/04/2026"
                                      },
-                         "image":  "images/50428.jpg"
+                         "image":  "images/50428.jpg",
+                         "caseId":  15180349,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  50322,
@@ -19838,7 +19886,9 @@
                                          "العدد":  "20146",
                                          "تاريخ النشر":  "15/04/2026"
                                      },
-                         "image":  "images/50322.jpg"
+                         "image":  "images/50322.jpg",
+                         "caseId":  12356535,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  50363,
@@ -19886,7 +19936,9 @@
                                          "العدد":  "21069",
                                          "تاريخ النشر":  "15/04/2026"
                                      },
-                         "image":  "images/50363.jpg"
+                         "image":  "images/50363.jpg",
+                         "caseId":  15651471,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  50317,
@@ -19934,7 +19986,9 @@
                                          "العدد":  "2026,21069",
                                          "تاريخ النشر":  "15/04/2026"
                                      },
-                         "image":  "images/50317.jpg"
+                         "image":  "images/50317.jpg",
+                         "caseId":  15659159,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  49185,
@@ -19982,7 +20036,9 @@
                                          "العدد":  "7760",
                                          "تاريخ النشر":  "15/04/2026"
                                      },
-                         "image":  "images/49185.jpg"
+                         "image":  "images/49185.jpg",
+                         "caseId":  15626505,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  49442,
@@ -20030,7 +20086,9 @@
                                          "العدد":  "20146",
                                          "تاريخ النشر":  "15/04/2026"
                                      },
-                         "image":  "images/49442.jpg"
+                         "image":  "images/49442.jpg",
+                         "caseId":  14529238,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  49443,
@@ -20078,7 +20136,9 @@
                                          "العدد":  "20146",
                                          "تاريخ النشر":  "15/04/2026"
                                      },
-                         "image":  "images/49443.jpg"
+                         "image":  "images/49443.jpg",
+                         "caseId":  14529238,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  49444,
@@ -20126,7 +20186,9 @@
                                          "العدد":  "20146",
                                          "تاريخ النشر":  "15/04/2026"
                                      },
-                         "image":  "images/49444.jpg"
+                         "image":  "images/49444.jpg",
+                         "caseId":  14529238,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  50450,
@@ -20174,7 +20236,9 @@
                                          "العدد":  "20147",
                                          "تاريخ النشر":  "16/04/2026"
                                      },
-                         "image":  "images/50450.png"
+                         "image":  "images/50450.png",
+                         "caseId":  5270840,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  48921,
@@ -20222,7 +20286,9 @@
                                          "العدد":  "21070",
                                          "تاريخ النشر":  "16/04/2026"
                                      },
-                         "image":  "images/48921.jpg"
+                         "image":  "images/48921.jpg",
+                         "caseId":  11859692,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  47981,
@@ -20270,7 +20336,9 @@
                                          "العدد":  "7761",
                                          "تاريخ النشر":  "16/04/2026"
                                      },
-                         "image":  "images/47981.jpg"
+                         "image":  "images/47981.jpg",
+                         "caseId":  14367438,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  47982,
@@ -20318,7 +20386,9 @@
                                          "العدد":  "7761",
                                          "تاريخ النشر":  "16/04/2026"
                                      },
-                         "image":  "images/47982.jpg"
+                         "image":  "images/47982.jpg",
+                         "caseId":  14367438,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  47983,
@@ -20366,7 +20436,9 @@
                                          "العدد":  "7761",
                                          "تاريخ النشر":  "16/04/2026"
                                      },
-                         "image":  "images/47983.jpg"
+                         "image":  "images/47983.jpg",
+                         "caseId":  14367438,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  47984,
@@ -20414,7 +20486,9 @@
                                          "العدد":  "7761",
                                          "تاريخ النشر":  "16/04/2026"
                                      },
-                         "image":  "images/47984.jpg"
+                         "image":  "images/47984.jpg",
+                         "caseId":  14367438,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  49015,
@@ -20462,7 +20536,9 @@
                                          "العدد":  "20147",
                                          "تاريخ النشر":  "16/04/2026"
                                      },
-                         "image":  "images/49015.jpg"
+                         "image":  "images/49015.jpg",
+                         "caseId":  15108482,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  49611,
@@ -26867,9 +26943,9 @@
                          "announcementEnd":  "17/05/2026 15:00:00",
                          "startingAmount":  "59100",
                          "estimatedValue":  "118200",
-                         "currentAmount":  "64600",
+                         "currentAmount":  "71060",
                          "minIncrement":  "500 دينار اردني",
-                         "numBids":  "3",
+                         "numBids":  "4",
                          "newspaper":  "جريدة الغد",
                          "newspaperIssue":  "7745",
                          "publishedAt":  "31/03/2026",
@@ -26901,7 +26977,9 @@
                                          "العدد":  "7745",
                                          "تاريخ النشر":  "31/03/2026"
                                      },
-                         "image":  "images/48915.jpg"
+                         "image":  "images/48915.jpg",
+                         "caseId":  15574215,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  47449,
@@ -28823,7 +28901,9 @@
                                          "العدد":  "20129",
                                          "تاريخ النشر":  "29/03/2026"
                                      },
-                         "image":  "images/48213.jpg"
+                         "image":  "images/48213.jpg",
+                         "caseId":  15251260,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  48222,
@@ -29111,7 +29191,9 @@
                                          "العدد":  "7743",
                                          "تاريخ النشر":  "29/03/2026"
                                      },
-                         "image":  "images/48823.jpg"
+                         "image":  "images/48823.jpg",
+                         "caseId":  14681826,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  49938,
@@ -30023,7 +30105,9 @@
                                          "العدد":  "20125",
                                          "تاريخ النشر":  "25/03/2026"
                                      },
-                         "image":  "images/48643.jpg"
+                         "image":  "images/48643.jpg",
+                         "caseId":  12933321,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  45282,
@@ -31805,7 +31889,9 @@
                                          "العدد":  "21046",
                                          "تاريخ النشر":  "19/03/2026"
                                      },
-                         "image":  "images/48462.png"
+                         "image":  "images/48462.png",
+                         "caseId":  15325037,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  21385,
@@ -36753,7 +36839,9 @@
                                          "العدد":  "21016",
                                          "تاريخ النشر":  "17/02/2026"
                                      },
-                         "image":  "images/49298.jpg"
+                         "image":  "images/49298.jpg",
+                         "caseId":  14980664,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
                      },
                      {
                          "id":  48510,
@@ -43766,9 +43854,9 @@
                          "announcementEnd":  "12/05/2026 14:55:00",
                          "startingAmount":  "4000",
                          "estimatedValue":  "8000",
-                         "currentAmount":  "0",
+                         "currentAmount":  "10920",
                          "minIncrement":  "20 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "37",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "20159",
                          "publishedAt":  "28/04/2026",
@@ -43800,7 +43888,8 @@
                                          "العدد":  "20159",
                                          "تاريخ النشر":  "28/04/2026"
                                      },
-                         "image":  "images/50762.jpg"
+                         "image":  "images/50762.jpg",
+                         "caseId":  15508145
                      },
                      {
                          "id":  50722,
@@ -43814,9 +43903,9 @@
                          "announcementEnd":  "12/05/2026 15:00:00",
                          "startingAmount":  "5000",
                          "estimatedValue":  "10000",
-                         "currentAmount":  "0",
+                         "currentAmount":  "8850",
                          "minIncrement":  "50 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "18",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "16615",
                          "publishedAt":  "28/04/2026",
@@ -43848,7 +43937,8 @@
                                          "العدد":  "16615",
                                          "تاريخ النشر":  "28/04/2026"
                                      },
-                         "image":  "images/50722.jpg"
+                         "image":  "images/50722.jpg",
+                         "caseId":  15300524
                      },
                      {
                          "id":  50817,
@@ -45288,7 +45378,9 @@
                                          "العدد":  "0",
                                          "تاريخ النشر":  "15/04/2026"
                                      },
-                         "image":  "images/50785.jpg"
+                         "image":  "images/50785.jpg",
+                         "caseId":  15329390,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DTL0qpdhEfiOZ4DaGEQ4b-9Qa7rN2iVy_hi0broDebw"
                      },
                      {
                          "id":  50565,
@@ -45336,7 +45428,9 @@
                                          "العدد":  "0",
                                          "تاريخ النشر":  "23/04/2026"
                                      },
-                         "image":  "images/50565.jpg"
+                         "image":  "images/50565.jpg",
+                         "caseId":  14938877,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DTL0qpdhEfiOZ4DaGEQ4b-9Qa7rN2iVy_hi0broDebw"
                      },
                      {
                          "id":  50789,
@@ -45384,7 +45478,9 @@
                                          "العدد":  "0",
                                          "تاريخ النشر":  "05/05/2026"
                                      },
-                         "image":  "images/50789.jpg"
+                         "image":  "images/50789.jpg",
+                         "caseId":  12905266,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DTL0qpdhEfiOZ4DaGEQ4b-9Qa7rN2iVy_hi0broDebw"
                      },
                      {
                          "id":  50822,
@@ -45432,7 +45528,9 @@
                                          "العدد":  "0",
                                          "تاريخ النشر":  "28/04/2026"
                                      },
-                         "image":  "images/50822.jpg"
+                         "image":  "images/50822.jpg",
+                         "caseId":  15567128,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DTL0qpdhEfiOZ4DaGEQ4b-9Qa7rN2iVy_hi0broDebw"
                      },
                      {
                          "id":  46812,
@@ -45909,9 +46007,9 @@
                          "announcementEnd":  "12/05/2026 14:25:00",
                          "startingAmount":  "5869",
                          "estimatedValue":  "11738",
-                         "currentAmount":  "0",
+                         "currentAmount":  "10670",
                          "minIncrement":  "20 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "25",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "0",
                          "publishedAt":  "22/04/2026",
@@ -45943,7 +46041,8 @@
                                          "العدد":  "0",
                                          "تاريخ النشر":  "22/04/2026"
                                      },
-                         "image":  "images/50832.jpg"
+                         "image":  "images/50832.jpg",
+                         "caseId":  12803150
                      },
                      {
                          "id":  50371,
@@ -61117,7 +61216,6 @@
                          "newspaperIssue":  "7772",
                          "publishedAt":  "27/04/2026",
                          "endDate":  "2026-05-31 15:00:00",
-                         "image":  "",
                          "notes":  "",
                          "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE\u0026auction=49302",
                          "details":  {
@@ -61141,7 +61239,8 @@
                                          "الصحيفة":  "جريدة الغد",
                                          "العدد":  "7772",
                                          "تاريخ النشر":  "27/04/2026"
-                                     }
+                                     },
+                         "image":  "images/49302.jpg"
                      },
                      {
                          "id":  49535,
@@ -62062,7 +62161,6 @@
                          "newspaperIssue":  "20157",
                          "publishedAt":  "26/04/2026",
                          "endDate":  "2026-05-31 15:00:00",
-                         "image":  "",
                          "notes":  "",
                          "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE\u0026auction=41319",
                          "details":  {
@@ -62086,7 +62184,8 @@
                                          "الصحيفة":  "جريدة الرأي",
                                          "العدد":  "20157",
                                          "تاريخ النشر":  "26/04/2026"
-                                     }
+                                     },
+                         "image":  "images/41319.jpg"
                      },
                      {
                          "id":  48885,
@@ -63547,7 +63646,6 @@
                          "newspaperIssue":  "20165",
                          "publishedAt":  "04/05/2026",
                          "endDate":  "2026-06-03 15:00:00",
-                         "image":  "",
                          "notes":  "",
                          "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE\u0026auction=48617",
                          "details":  {
@@ -63571,7 +63669,8 @@
                                          "الصحيفة":  "جريدة الرأي",
                                          "العدد":  "20165",
                                          "تاريخ النشر":  "04/05/2026"
-                                     }
+                                     },
+                         "image":  "images/48617.jpg"
                      },
                      {
                          "id":  48956,
@@ -67035,22 +67134,22 @@
                      {
                          "id":  49946,
                          "category":  "مركبة",
-                         "header":  "رقم المزاد :13-11-2197-2021-سجل عام مركبة - 2026/04/16 تنفيذ الرصيفة",
+                         "header":  "رقم المزاد :13-11-2197-2021-سجل عام مركبة - 2026/05/05 تنفيذ الرصيفة",
                          "court":  "تنفيذ الرصيفة",
                          "caseNumber":  "ا 13-11-2197-2021-سجل عام",
                          "status":  "قيد التنفيذ",
                          "announcement":  "اعلان بيع",
                          "announcementStart":  "16/04/2026 00:00:00",
-                         "announcementEnd":  "03/05/2026 14:40:00",
+                         "announcementEnd":  "03/06/2026 14:40:00",
                          "startingAmount":  "1",
                          "estimatedValue":  "300",
-                         "currentAmount":  "10",
+                         "currentAmount":  "20",
                          "minIncrement":  "10 دينار اردني",
-                         "numBids":  "1",
+                         "numBids":  "2",
                          "newspaper":  "الجريدة الرسمية",
                          "newspaperIssue":  "***********",
                          "publishedAt":  "15/04/2026",
-                         "endDate":  "2026-05-03 14:40:00",
+                         "endDate":  "2026-06-03 14:40:00",
                          "notes":  "",
                          "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY\u0026auction=49946",
                          "details":  {
@@ -67078,7 +67177,9 @@
                                          "العدد":  "***********",
                                          "تاريخ النشر":  "15/04/2026"
                                      },
-                         "image":  "images/49946.jpg"
+                         "image":  "images/49946.jpg",
+                         "caseId":  11753275,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DTL0qpdhEfiOZ4DaGEQ4b-9Qa7rN2iVy_hi0broDebw"
                      },
                      {
                          "id":  50495,
@@ -71838,13 +71939,13 @@
                      {
                          "id":  49035,
                          "category":  "مركبة",
-                         "header":  "رقم المزاد :10-11-200-2023-سجل عام مركبة - 2026/03/05 تنفيذ الزرقاء",
+                         "header":  "رقم المزاد :10-11-200-2023-سجل عام مركبة - 2026/05/08 تنفيذ الزرقاء",
                          "court":  "تنفيذ الزرقاء",
                          "caseNumber":  "ا 10-11-200-2023-سجل عام",
                          "status":  "قيد التنفيذ",
                          "announcement":  "اعلان اعادة مزايدة / المادة 97 ب",
                          "announcementStart":  "05/03/2026 00:00:00",
-                         "announcementEnd":  "11/03/2026 14:30:00",
+                         "announcementEnd":  "21/05/2026 15:00:00",
                          "startingAmount":  "850",
                          "estimatedValue":  "1700",
                          "currentAmount":  "0",
@@ -71853,7 +71954,7 @@
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "20108",
                          "publishedAt":  "04/03/2026",
-                         "endDate":  "2026-03-11 14:30:00",
+                         "endDate":  "2026-05-21 15:00:00",
                          "notes":  "",
                          "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY\u0026auction=49035",
                          "details":  {
@@ -71881,7 +71982,9 @@
                                          "العدد":  "20108",
                                          "تاريخ النشر":  "04/03/2026"
                                      },
-                         "image":  "images/49035.jpg"
+                         "image":  "images/49035.jpg",
+                         "caseId":  12898335,
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DTL0qpdhEfiOZ4DaGEQ4b-9Qa7rN2iVy_hi0broDebw"
                      },
                      {
                          "id":  49269,
@@ -77320,9 +77423,9 @@
                          "announcementEnd":  "12/05/2026 14:30:00",
                          "startingAmount":  "5500",
                          "estimatedValue":  "11000",
-                         "currentAmount":  "0",
+                         "currentAmount":  "6666.666",
                          "minIncrement":  "20 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "4",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "0",
                          "publishedAt":  "09/04/2026",
@@ -77354,7 +77457,8 @@
                                          "العدد":  "0",
                                          "تاريخ النشر":  "09/04/2026"
                                      },
-                         "image":  "images/50901.jpg"
+                         "image":  "images/50901.jpg",
+                         "caseId":  15051060
                      },
                      {
                          "id":  50902,
@@ -77368,9 +77472,9 @@
                          "announcementEnd":  "12/05/2026 14:35:00",
                          "startingAmount":  "5000",
                          "estimatedValue":  "10000",
-                         "currentAmount":  "0",
+                         "currentAmount":  "7500",
                          "minIncrement":  "20 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "21",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "0",
                          "publishedAt":  "19/04/2026",
@@ -77402,7 +77506,8 @@
                                          "العدد":  "0",
                                          "تاريخ النشر":  "19/04/2026"
                                      },
-                         "image":  "images/50902.jpg"
+                         "image":  "images/50902.jpg",
+                         "caseId":  15508766
                      },
                      {
                          "id":  50903,
@@ -77416,9 +77521,9 @@
                          "announcementEnd":  "12/05/2026 14:40:00",
                          "startingAmount":  "3500",
                          "estimatedValue":  "7000",
-                         "currentAmount":  "0",
+                         "currentAmount":  "9550",
                          "minIncrement":  "20 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "24",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "0",
                          "publishedAt":  "29/03/2026",
@@ -77450,7 +77555,8 @@
                                          "العدد":  "0",
                                          "تاريخ النشر":  "29/03/2026"
                                      },
-                         "image":  "images/50903.jpg"
+                         "image":  "images/50903.jpg",
+                         "caseId":  14934885
                      },
                      {
                          "id":  50877,
@@ -77464,9 +77570,9 @@
                          "announcementEnd":  "12/05/2026 14:45:00",
                          "startingAmount":  "1750",
                          "estimatedValue":  "3500",
-                         "currentAmount":  "0",
+                         "currentAmount":  "2100",
                          "minIncrement":  "20 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "2",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "0",
                          "publishedAt":  "15/04/2026",
@@ -77498,7 +77604,8 @@
                                          "العدد":  "0",
                                          "تاريخ النشر":  "15/04/2026"
                                      },
-                         "image":  "images/50877.jpg"
+                         "image":  "images/50877.jpg",
+                         "caseId":  15532947
                      },
                      {
                          "id":  50904,
@@ -77512,9 +77619,9 @@
                          "announcementEnd":  "12/05/2026 14:50:00",
                          "startingAmount":  "11250",
                          "estimatedValue":  "22500",
-                         "currentAmount":  "0",
+                         "currentAmount":  "17525",
                          "minIncrement":  "20 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "13",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "0",
                          "publishedAt":  "29/03/2026",
@@ -77546,7 +77653,8 @@
                                          "العدد":  "0",
                                          "تاريخ النشر":  "29/03/2026"
                                      },
-                         "image":  "images/50904.jpg"
+                         "image":  "images/50904.jpg",
+                         "caseId":  15281611
                      },
                      {
                          "id":  50905,
@@ -77560,9 +77668,9 @@
                          "announcementEnd":  "12/05/2026 15:00:00",
                          "startingAmount":  "2750",
                          "estimatedValue":  "5500",
-                         "currentAmount":  "0",
+                         "currentAmount":  "5765",
                          "minIncrement":  "20 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "50",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "0",
                          "publishedAt":  "21/04/2026",
@@ -77594,7 +77702,8 @@
                                          "العدد":  "0",
                                          "تاريخ النشر":  "21/04/2026"
                                      },
-                         "image":  "images/50905.jpg"
+                         "image":  "images/50905.jpg",
+                         "caseId":  14613935
                      },
                      {
                          "id":  37234,
@@ -79502,6 +79611,804 @@
                                      },
                          "image":  "images/48134.jpg",
                          "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da60zl4OE3pW0rACx1N8IIwo3wDElq99PaRyPDv0eVhaIQ"
+                     },
+                     {
+                         "id":  44416,
+                         "caseId":  14781093,
+                         "category":  "شقة/ مكتب",
+                         "header":  "رقم المزاد :1-11-8482-2024-سجل عام شقة/ مكتب - 2026/05/06 تنفيذ عمان / قسم شمال عمان",
+                         "court":  "تنفيذ عمان / قسم شمال عمان",
+                         "caseNumber":  "ا 1-11-8482-2024-سجل عام",
+                         "status":  "قيد التنفيذ",
+                         "announcement":  "اعلان احالة قطعية",
+                         "announcementStart":  "06/05/2026 00:00:00",
+                         "announcementEnd":  "17/05/2026 15:00:00",
+                         "startingAmount":  "34650",
+                         "estimatedValue":  "62400",
+                         "currentAmount":  "31500",
+                         "minIncrement":  "200 دينار اردني",
+                         "numBids":  "2",
+                         "newspaper":  "جريدة الرأي",
+                         "newspaperIssue":  "20166",
+                         "publishedAt":  "05/05/2026",
+                         "endDate":  "2026-05-17 15:00:00",
+                         "notes":  "",
+                         "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc\u0026auction=44416",
+                         "details":  {
+                                         "رقم الشقة":  "122",
+                                         "رقم المبنى":  "0",
+                                         "إسم الشارع":  "",
+                                         "المحافظة":  "محافظة العاصمة",
+                                         "المديرية":  "اراضي شمال عمان",
+                                         "القرية":  "ابو نصير",
+                                         "الحوض":  "003/الوسية",
+                                         "الحي":  "جدول الأحياء",
+                                         "رقم القطعة":  "1038",
+                                         "مساحة الشقة":  "",
+                                         "العنوان":  "",
+                                         "المحكمة / الدائرة":  "تنفيذ عمان / قسم شمال عمان",
+                                         "رقم الدعوى":  "ا 1-11-8482-2024-سجل عام",
+                                         "الإعلان":  "اعلان احالة قطعية",
+                                         "تاريخ بداية الاعلان":  "06/05/2026 00:00:00",
+                                         "تاريخ انتهاء الاعلان":  "17/05/2026 15:00:00",
+                                         "القيمة الابتدائية للمزاد":  "34650 دينار اردني",
+                                         "القيمة التقديرية":  "62400 دينار اردني",
+                                         "الحد الأدنى لقيمة الزيادة":  "200 دينار اردني",
+                                         "حالة المزاد":  "قيد التنفيذ",
+                                         "الصحيفة":  "جريدة الرأي",
+                                         "العدد":  "20166",
+                                         "تاريخ النشر":  "05/05/2026"
+                                     },
+                         "image":  "images/44416.jpg",
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q"
+                     },
+                     {
+                         "id":  50971,
+                         "caseId":  14559796,
+                         "category":  "مركبة",
+                         "header":  "رقم المزاد :3-11-4393-2024-سجل عام مركبة - 2026/03/18 تنفيذ عمان / قسم شرق عمان",
+                         "court":  "تنفيذ عمان / قسم شرق عمان",
+                         "caseNumber":  "ا 3-11-4393-2024-سجل عام",
+                         "status":  "قيد التنفيذ",
+                         "announcement":  "اعلان بيع",
+                         "announcementStart":  "18/03/2026 00:00:00",
+                         "announcementEnd":  "20/05/2026 14:55:00",
+                         "startingAmount":  "3400",
+                         "estimatedValue":  "6800",
+                         "currentAmount":  "0",
+                         "minIncrement":  "20 دينار اردني",
+                         "numBids":  "0",
+                         "newspaper":  "جريدة الدستور",
+                         "newspaperIssue":  "21044",
+                         "publishedAt":  "17/03/2026",
+                         "endDate":  "2026-05-20 14:55:00",
+                         "notes":  "",
+                         "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY\u0026auction=50971",
+                         "details":  {
+                                         "نوع المركبة":  "فورد فيوجن",
+                                         "سنة الصنع":  "2014",
+                                         "اللون":  "سيلفر ميتالك",
+                                         "رقم الشاصي":  "3FA6P0LU3ER127584",
+                                         "رقم اللوحة":  "23 - 50783",
+                                         "صفة المركبة":  "خصوصي",
+                                         "رقم المحرك":  "ER127584",
+                                         "نوع الوقود":  "هجينية (هايبرد)",
+                                         "ناقل الحركة":  "اوتوماتيك",
+                                         "مكان الحجز":  "ساحة حجز ماركا الثانية (عمان- ماركا - شمال درك المهام)",
+                                         "سعة المحرك":  "2000",
+                                         "المحكمة / الدائرة":  "تنفيذ عمان / قسم شرق عمان",
+                                         "رقم الدعوى":  "ا 3-11-4393-2024-سجل عام",
+                                         "الإعلان":  "اعلان بيع",
+                                         "تاريخ بداية الاعلان":  "18/03/2026 00:00:00",
+                                         "تاريخ انتهاء الاعلان":  "20/05/2026 14:55:00",
+                                         "القيمة الابتدائية للمزاد":  "3400 دينار اردني",
+                                         "القيمة التقديرية":  "6800 دينار اردني",
+                                         "الحد الأدنى لقيمة الزيادة":  "20 دينار اردني",
+                                         "حالة المزاد":  "قيد التنفيذ",
+                                         "الصحيفة":  "جريدة الدستور",
+                                         "العدد":  "21044",
+                                         "تاريخ النشر":  "17/03/2026"
+                                     },
+                         "image":  "images/50971.png",
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DTL0qpdhEfiOZ4DaGEQ4b-9Qa7rN2iVy_hi0broDebw"
+                     },
+                     {
+                         "id":  50865,
+                         "caseId":  14139809,
+                         "category":  "مركبة",
+                         "header":  "رقم المزاد :67-11-567-2024-سجل عام مركبة - 2026/05/06 تنفيذ الوسطية",
+                         "court":  "تنفيذ الوسطية",
+                         "caseNumber":  "ا 67-11-567-2024-سجل عام",
+                         "status":  "قيد التنفيذ",
+                         "announcement":  "اعلان بيع",
+                         "announcementStart":  "06/05/2026 00:00:00",
+                         "announcementEnd":  "20/05/2026 15:00:00",
+                         "startingAmount":  "2250",
+                         "estimatedValue":  "4500",
+                         "currentAmount":  "0",
+                         "minIncrement":  "50 دينار اردني",
+                         "numBids":  "0",
+                         "newspaper":  "جريدة الدستور",
+                         "newspaperIssue":  "21087",
+                         "publishedAt":  "05/05/2026",
+                         "endDate":  "2026-05-20 15:00:00",
+                         "notes":  "",
+                         "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY\u0026auction=50865",
+                         "details":  {
+                                         "نوع المركبة":  "تويوتا كامري",
+                                         "سنة الصنع":  "2007",
+                                         "اللون":  "سيلفر ميتالك",
+                                         "رقم الشاصي":  "4t1bk46kx7u510910",
+                                         "رقم اللوحة":  "46 - 77062",
+                                         "صفة المركبة":  "خصوصي",
+                                         "رقم المحرك":  "",
+                                         "نوع الوقود":  "بنزين",
+                                         "ناقل الحركة":  "اوتوماتيك",
+                                         "مكان الحجز":  "ساحة حجز ماركا الثانية (عمان- ماركا - شمال درك المهام)",
+                                         "سعة المحرك":  "",
+                                         "المحكمة / الدائرة":  "تنفيذ الوسطية",
+                                         "رقم الدعوى":  "ا 67-11-567-2024-سجل عام",
+                                         "الإعلان":  "اعلان بيع",
+                                         "تاريخ بداية الاعلان":  "06/05/2026 00:00:00",
+                                         "تاريخ انتهاء الاعلان":  "20/05/2026 15:00:00",
+                                         "القيمة الابتدائية للمزاد":  "2250 دينار اردني",
+                                         "القيمة التقديرية":  "4500 دينار اردني",
+                                         "الحد الأدنى لقيمة الزيادة":  "50 دينار اردني",
+                                         "حالة المزاد":  "قيد التنفيذ",
+                                         "الصحيفة":  "جريدة الدستور",
+                                         "العدد":  "21087",
+                                         "تاريخ النشر":  "05/05/2026"
+                                     },
+                         "image":  "images/50865.jpg",
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DTL0qpdhEfiOZ4DaGEQ4b-9Qa7rN2iVy_hi0broDebw"
+                     },
+                     {
+                         "id":  50958,
+                         "caseId":  15007083,
+                         "category":  "مركبة",
+                         "header":  "رقم المزاد :4-11-1859-2025-سجل عام مركبة - 2026/05/07 تنفيذ عمان / قسم غرب عمان",
+                         "court":  "تنفيذ عمان / قسم غرب عمان",
+                         "caseNumber":  "ا 4-11-1859-2025-سجل عام",
+                         "status":  "قيد التنفيذ",
+                         "announcement":  "اعلان بيع",
+                         "announcementStart":  "07/05/2026 00:00:00",
+                         "announcementEnd":  "21/05/2026 14:00:00",
+                         "startingAmount":  "650",
+                         "estimatedValue":  "1300",
+                         "currentAmount":  "0",
+                         "minIncrement":  "50 دينار اردني",
+                         "numBids":  "0",
+                         "newspaper":  "جريدة الرأي",
+                         "newspaperIssue":  "20167",
+                         "publishedAt":  "06/05/2026",
+                         "endDate":  "2026-05-21 14:00:00",
+                         "notes":  "",
+                         "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY\u0026auction=50958",
+                         "details":  {
+                                         "نوع المركبة":  "كيا",
+                                         "سنة الصنع":  "2003",
+                                         "اللون":  "شمياني",
+                                         "رقم الشاصي":  "221836264897",
+                                         "رقم اللوحة":  "21 - 82656",
+                                         "صفة المركبة":  "خصوصي",
+                                         "رقم المحرك":  "0",
+                                         "نوع الوقود":  "بنزين",
+                                         "ناقل الحركة":  "اوتوماتيك",
+                                         "مكان الحجز":  "ساحة حجز البويضة ( اربد - البويضة)",
+                                         "سعة المحرك":  "1300",
+                                         "المحكمة / الدائرة":  "تنفيذ عمان / قسم غرب عمان",
+                                         "رقم الدعوى":  "ا 4-11-1859-2025-سجل عام",
+                                         "الإعلان":  "اعلان بيع",
+                                         "تاريخ بداية الاعلان":  "07/05/2026 00:00:00",
+                                         "تاريخ انتهاء الاعلان":  "21/05/2026 14:00:00",
+                                         "القيمة الابتدائية للمزاد":  "650 دينار اردني",
+                                         "القيمة التقديرية":  "1300 دينار اردني",
+                                         "الحد الأدنى لقيمة الزيادة":  "50 دينار اردني",
+                                         "حالة المزاد":  "قيد التنفيذ",
+                                         "الصحيفة":  "جريدة الرأي",
+                                         "العدد":  "20167",
+                                         "تاريخ النشر":  "06/05/2026"
+                                     },
+                         "image":  "images/50958.jpg",
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DTL0qpdhEfiOZ4DaGEQ4b-9Qa7rN2iVy_hi0broDebw"
+                     },
+                     {
+                         "id":  50968,
+                         "caseId":  14931715,
+                         "category":  "مركبة",
+                         "header":  "رقم المزاد :15-11-1857-2025-سجل عام مركبة - 2026/05/21 تنفيذ اربد",
+                         "court":  "تنفيذ اربد",
+                         "caseNumber":  "ا 15-11-1857-2025-سجل عام",
+                         "status":  "قيد التنفيذ",
+                         "announcement":  "اعلان بيع",
+                         "announcementStart":  "21/05/2026 08:00:00",
+                         "announcementEnd":  "21/05/2026 20:00:00",
+                         "startingAmount":  "1000",
+                         "estimatedValue":  "2000",
+                         "currentAmount":  "0",
+                         "minIncrement":  "20 دينار اردني",
+                         "numBids":  "0",
+                         "newspaper":  "جريدة الدستور",
+                         "newspaperIssue":  "20172",
+                         "publishedAt":  "11/05/2026",
+                         "endDate":  "2026-05-21 20:00:00",
+                         "notes":  "",
+                         "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY\u0026auction=50968",
+                         "details":  {
+                                         "نوع المركبة":  "مرسيدس",
+                                         "سنة الصنع":  "2004",
+                                         "اللون":  "خمري ميتالك",
+                                         "رقم الشاصي":  "0",
+                                         "رقم اللوحة":  "49 - 56980",
+                                         "صفة المركبة":  "خصوصي",
+                                         "رقم المحرك":  "",
+                                         "نوع الوقود":  "ديزل",
+                                         "ناقل الحركة":  "عادي",
+                                         "مكان الحجز":  "ساحة حجز البويضة ( اربد - البويضة)",
+                                         "سعة المحرك":  "",
+                                         "المحكمة / الدائرة":  "تنفيذ اربد",
+                                         "رقم الدعوى":  "ا 15-11-1857-2025-سجل عام",
+                                         "الإعلان":  "اعلان بيع",
+                                         "تاريخ بداية الاعلان":  "21/05/2026 08:00:00",
+                                         "تاريخ انتهاء الاعلان":  "21/05/2026 20:00:00",
+                                         "القيمة الابتدائية للمزاد":  "1000 دينار اردني",
+                                         "القيمة التقديرية":  "2000 دينار اردني",
+                                         "الحد الأدنى لقيمة الزيادة":  "20 دينار اردني",
+                                         "حالة المزاد":  "قيد التنفيذ",
+                                         "الصحيفة":  "جريدة الدستور",
+                                         "العدد":  "20172",
+                                         "تاريخ النشر":  "11/05/2026"
+                                     },
+                         "image":  "images/50968.jpg",
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DTL0qpdhEfiOZ4DaGEQ4b-9Qa7rN2iVy_hi0broDebw"
+                     },
+                     {
+                         "id":  50978,
+                         "caseId":  15731995,
+                         "category":  "مركبة",
+                         "header":  "رقم المزاد :1-11-1473-2026-سجل عام مركبة - 2026/04/29 تنفيذ عمان / قسم شمال عمان",
+                         "court":  "تنفيذ عمان / قسم شمال عمان",
+                         "caseNumber":  "ا 1-11-1473-2026-سجل عام",
+                         "status":  "قيد التنفيذ",
+                         "announcement":  "اعلان بيع",
+                         "announcementStart":  "29/04/2026 00:00:00",
+                         "announcementEnd":  "24/05/2026 14:00:00",
+                         "startingAmount":  "3000",
+                         "estimatedValue":  "6000",
+                         "currentAmount":  "0",
+                         "minIncrement":  "20 دينار اردني",
+                         "numBids":  "0",
+                         "newspaper":  "جريدة الرأي",
+                         "newspaperIssue":  "20159",
+                         "publishedAt":  "28/04/2026",
+                         "endDate":  "2026-05-24 14:00:00",
+                         "notes":  "",
+                         "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY\u0026auction=50978",
+                         "details":  {
+                                         "نوع المركبة":  "هونداي",
+                                         "سنة الصنع":  "2016",
+                                         "اللون":  "ازرق بحري",
+                                         "رقم الشاصي":  "KMHCT41DBGU830220",
+                                         "رقم اللوحة":  "36 - 37204",
+                                         "صفة المركبة":  "خصوصي",
+                                         "رقم المحرك":  "",
+                                         "نوع الوقود":  "بنزين",
+                                         "ناقل الحركة":  "اوتوماتيك",
+                                         "مكان الحجز":  "ساحة حجز الموقر (عمان- الموقر- بجانب مستودعات الأمن العام)",
+                                         "سعة المحرك":  "1600",
+                                         "المحكمة / الدائرة":  "تنفيذ عمان / قسم شمال عمان",
+                                         "رقم الدعوى":  "ا 1-11-1473-2026-سجل عام",
+                                         "الإعلان":  "اعلان بيع",
+                                         "تاريخ بداية الاعلان":  "29/04/2026 00:00:00",
+                                         "تاريخ انتهاء الاعلان":  "24/05/2026 14:00:00",
+                                         "القيمة الابتدائية للمزاد":  "3000 دينار اردني",
+                                         "القيمة التقديرية":  "6000 دينار اردني",
+                                         "الحد الأدنى لقيمة الزيادة":  "20 دينار اردني",
+                                         "حالة المزاد":  "قيد التنفيذ",
+                                         "الصحيفة":  "جريدة الرأي",
+                                         "العدد":  "20159",
+                                         "تاريخ النشر":  "28/04/2026"
+                                     },
+                         "image":  "images/50978.jpg",
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DTL0qpdhEfiOZ4DaGEQ4b-9Qa7rN2iVy_hi0broDebw"
+                     },
+                     {
+                         "id":  50975,
+                         "caseId":  14700722,
+                         "category":  "مركبة",
+                         "header":  "رقم المزاد :1-11-7709-2024-سجل عام مركبة - 2026/04/30 تنفيذ عمان / قسم شمال عمان",
+                         "court":  "تنفيذ عمان / قسم شمال عمان",
+                         "caseNumber":  "ا 1-11-7709-2024-سجل عام",
+                         "status":  "قيد التنفيذ",
+                         "announcement":  "اعلان بيع",
+                         "announcementStart":  "30/04/2026 00:00:00",
+                         "announcementEnd":  "24/05/2026 14:00:00",
+                         "startingAmount":  "2000",
+                         "estimatedValue":  "4000",
+                         "currentAmount":  "0",
+                         "minIncrement":  "10 دينار اردني",
+                         "numBids":  "0",
+                         "newspaper":  "جريدة الرأي",
+                         "newspaperIssue":  "20160",
+                         "publishedAt":  "29/04/2026",
+                         "endDate":  "2026-05-24 14:00:00",
+                         "notes":  "",
+                         "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY\u0026auction=50975",
+                         "details":  {
+                                         "نوع المركبة":  "فورد",
+                                         "سنة الصنع":  "2007",
+                                         "اللون":  "ابيض",
+                                         "رقم الشاصي":  "1ftpw12v87kc25051",
+                                         "رقم اللوحة":  "39 - 22691",
+                                         "صفة المركبة":  "خصوصي",
+                                         "رقم المحرك":  "",
+                                         "نوع الوقود":  "بنزين",
+                                         "ناقل الحركة":  "اوتوماتيك",
+                                         "مكان الحجز":  "ساحة حجز ماركا الثانية (عمان- ماركا - شمال درك المهام)",
+                                         "سعة المحرك":  "5400",
+                                         "المحكمة / الدائرة":  "تنفيذ عمان / قسم شمال عمان",
+                                         "رقم الدعوى":  "ا 1-11-7709-2024-سجل عام",
+                                         "الإعلان":  "اعلان بيع",
+                                         "تاريخ بداية الاعلان":  "30/04/2026 00:00:00",
+                                         "تاريخ انتهاء الاعلان":  "24/05/2026 14:00:00",
+                                         "القيمة الابتدائية للمزاد":  "2000 دينار اردني",
+                                         "القيمة التقديرية":  "4000 دينار اردني",
+                                         "الحد الأدنى لقيمة الزيادة":  "10 دينار اردني",
+                                         "حالة المزاد":  "قيد التنفيذ",
+                                         "الصحيفة":  "جريدة الرأي",
+                                         "العدد":  "20160",
+                                         "تاريخ النشر":  "29/04/2026"
+                                     },
+                         "image":  "images/50975.jpg",
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DTL0qpdhEfiOZ4DaGEQ4b-9Qa7rN2iVy_hi0broDebw"
+                     },
+                     {
+                         "id":  50949,
+                         "caseId":  15098859,
+                         "category":  "مركبة",
+                         "header":  "رقم المزاد :10-11-4781-2025-سجل عام مركبة - 2026/05/11 تنفيذ الزرقاء",
+                         "court":  "تنفيذ الزرقاء",
+                         "caseNumber":  "ا 10-11-4781-2025-سجل عام",
+                         "status":  "قيد التنفيذ",
+                         "announcement":  "اعلان بيع",
+                         "announcementStart":  "11/05/2026 00:00:00",
+                         "announcementEnd":  "24/05/2026 15:00:00",
+                         "startingAmount":  "400",
+                         "estimatedValue":  "800",
+                         "currentAmount":  "0",
+                         "minIncrement":  "20 دينار اردني",
+                         "numBids":  "0",
+                         "newspaper":  "جريدة الدستور",
+                         "newspaperIssue":  "21092",
+                         "publishedAt":  "10/05/2026",
+                         "endDate":  "2026-05-24 15:00:00",
+                         "notes":  "",
+                         "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY\u0026auction=50949",
+                         "details":  {
+                                         "نوع المركبة":  "هواندي افانتي",
+                                         "سنة الصنع":  "1996",
+                                         "اللون":  "سيلفر ميتالك",
+                                         "رقم الشاصي":  "*",
+                                         "رقم اللوحة":  "15 - 47614",
+                                         "صفة المركبة":  "خصوصي",
+                                         "رقم المحرك":  "*",
+                                         "نوع الوقود":  "بنزين",
+                                         "ناقل الحركة":  "عادي",
+                                         "مكان الحجز":  "ساحة حجز الموقر (عمان- الموقر- بجانب مستودعات الأمن العام)",
+                                         "سعة المحرك":  "1500",
+                                         "المحكمة / الدائرة":  "تنفيذ الزرقاء",
+                                         "رقم الدعوى":  "ا 10-11-4781-2025-سجل عام",
+                                         "الإعلان":  "اعلان بيع",
+                                         "تاريخ بداية الاعلان":  "11/05/2026 00:00:00",
+                                         "تاريخ انتهاء الاعلان":  "24/05/2026 15:00:00",
+                                         "القيمة الابتدائية للمزاد":  "400 دينار اردني",
+                                         "القيمة التقديرية":  "800 دينار اردني",
+                                         "الحد الأدنى لقيمة الزيادة":  "20 دينار اردني",
+                                         "حالة المزاد":  "قيد التنفيذ",
+                                         "الصحيفة":  "جريدة الدستور",
+                                         "العدد":  "21092",
+                                         "تاريخ النشر":  "10/05/2026"
+                                     },
+                         "image":  "images/50949.jpg",
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DTL0qpdhEfiOZ4DaGEQ4b-9Qa7rN2iVy_hi0broDebw"
+                     },
+                     {
+                         "id":  50936,
+                         "caseId":  15795856,
+                         "category":  "مركبة",
+                         "header":  "رقم المزاد :67-11-1194-2026-سجل عام مركبة - 2026/05/12 تنفيذ الوسطية",
+                         "court":  "تنفيذ الوسطية",
+                         "caseNumber":  "ا 67-11-1194-2026-سجل عام",
+                         "status":  "قيد التنفيذ",
+                         "announcement":  "اعلان بيع",
+                         "announcementStart":  "12/05/2026 00:00:00",
+                         "announcementEnd":  "26/05/2026 15:00:00",
+                         "startingAmount":  "6000",
+                         "estimatedValue":  "9000",
+                         "currentAmount":  "0",
+                         "minIncrement":  "50 دينار اردني",
+                         "numBids":  "0",
+                         "newspaper":  "جريدة الدستور",
+                         "newspaperIssue":  "21093",
+                         "publishedAt":  "11/05/2026",
+                         "endDate":  "2026-05-26 15:00:00",
+                         "notes":  "",
+                         "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY\u0026auction=50936",
+                         "details":  {
+                                         "نوع المركبة":  "CHANGAN",
+                                         "سنة الصنع":  "2022",
+                                         "اللون":  "لؤلؤي ميتاليك",
+                                         "رقم الشاصي":  "...................",
+                                         "رقم اللوحة":  "36 - 85978",
+                                         "صفة المركبة":  "خصوصي",
+                                         "رقم المحرك":  "",
+                                         "نوع الوقود":  "كهرباء",
+                                         "ناقل الحركة":  "اوتوماتيك",
+                                         "مكان الحجز":  "ساحة حجز المفرق (المفرق - بالقرب من الدوريات الخارجية)",
+                                         "سعة المحرك":  "",
+                                         "المحكمة / الدائرة":  "تنفيذ الوسطية",
+                                         "رقم الدعوى":  "ا 67-11-1194-2026-سجل عام",
+                                         "الإعلان":  "اعلان بيع",
+                                         "تاريخ بداية الاعلان":  "12/05/2026 00:00:00",
+                                         "تاريخ انتهاء الاعلان":  "26/05/2026 15:00:00",
+                                         "القيمة الابتدائية للمزاد":  "6000 دينار اردني",
+                                         "القيمة التقديرية":  "9000 دينار اردني",
+                                         "الحد الأدنى لقيمة الزيادة":  "50 دينار اردني",
+                                         "حالة المزاد":  "قيد التنفيذ",
+                                         "الصحيفة":  "جريدة الدستور",
+                                         "العدد":  "21093",
+                                         "تاريخ النشر":  "11/05/2026"
+                                     },
+                         "image":  "images/50936.jpg",
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DTL0qpdhEfiOZ4DaGEQ4b-9Qa7rN2iVy_hi0broDebw"
+                     },
+                     {
+                         "id":  50988,
+                         "caseId":  15036697,
+                         "category":  "مركبة",
+                         "header":  "رقم المزاد :20-11-917-2025-سجل عام مركبة - 2026/05/13 تنفيذ عجلون",
+                         "court":  "تنفيذ عجلون",
+                         "caseNumber":  "ا 20-11-917-2025-سجل عام",
+                         "status":  "قيد التنفيذ",
+                         "announcement":  "اعلان بيع",
+                         "announcementStart":  "13/05/2026 00:00:00",
+                         "announcementEnd":  "27/05/2026 15:00:00",
+                         "startingAmount":  "750",
+                         "estimatedValue":  "1500",
+                         "currentAmount":  "0",
+                         "minIncrement":  "20 دينار اردني",
+                         "numBids":  "0",
+                         "newspaper":  "جريدة الرأي",
+                         "newspaperIssue":  "20173",
+                         "publishedAt":  "12/05/2026",
+                         "endDate":  "2026-05-27 15:00:00",
+                         "notes":  "",
+                         "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY\u0026auction=50988",
+                         "details":  {
+                                         "نوع المركبة":  "تويوتا / هايلكس",
+                                         "سنة الصنع":  "1998",
+                                         "اللون":  "ابيض",
+                                         "رقم الشاصي":  "LN145-0008968",
+                                         "رقم اللوحة":  "41 - 95283",
+                                         "صفة المركبة":  "خصوصي",
+                                         "رقم المحرك":  "3L4043416",
+                                         "نوع الوقود":  "ديزل",
+                                         "ناقل الحركة":  "عادي",
+                                         "مكان الحجز":  "ساحة حجز الشونة الشمالية (اربد - الشونة الشمالية)",
+                                         "سعة المحرك":  "2800",
+                                         "المحكمة / الدائرة":  "تنفيذ عجلون",
+                                         "رقم الدعوى":  "ا 20-11-917-2025-سجل عام",
+                                         "الإعلان":  "اعلان بيع",
+                                         "تاريخ بداية الاعلان":  "13/05/2026 00:00:00",
+                                         "تاريخ انتهاء الاعلان":  "27/05/2026 15:00:00",
+                                         "القيمة الابتدائية للمزاد":  "750 دينار اردني",
+                                         "القيمة التقديرية":  "1500 دينار اردني",
+                                         "الحد الأدنى لقيمة الزيادة":  "20 دينار اردني",
+                                         "حالة المزاد":  "قيد التنفيذ",
+                                         "الصحيفة":  "جريدة الرأي",
+                                         "العدد":  "20173",
+                                         "تاريخ النشر":  "12/05/2026"
+                                     },
+                         "image":  "images/50988.jpg",
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DTL0qpdhEfiOZ4DaGEQ4b-9Qa7rN2iVy_hi0broDebw"
+                     },
+                     {
+                         "id":  50991,
+                         "caseId":  13288611,
+                         "category":  "مركبة",
+                         "header":  "رقم المزاد :4-11-2707-2023-سجل عام مركبة - 2026/05/08 تنفيذ عمان / قسم غرب عمان",
+                         "court":  "تنفيذ عمان / قسم غرب عمان",
+                         "caseNumber":  "ا 4-11-2707-2023-سجل عام",
+                         "status":  "قيد التنفيذ",
+                         "announcement":  "اعلان بيع",
+                         "announcementStart":  "08/05/2026 00:00:00",
+                         "announcementEnd":  "04/06/2026 15:00:00",
+                         "startingAmount":  "1500",
+                         "estimatedValue":  "3000",
+                         "currentAmount":  "0",
+                         "minIncrement":  "50 دينار اردني",
+                         "numBids":  "0",
+                         "newspaper":  "جريدة الدستور",
+                         "newspaperIssue":  "21089",
+                         "publishedAt":  "07/05/2026",
+                         "endDate":  "2026-06-04 15:00:00",
+                         "notes":  "",
+                         "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY\u0026auction=50991",
+                         "details":  {
+                                         "نوع المركبة":  "جمس",
+                                         "سنة الصنع":  "2009",
+                                         "اللون":  "اسود",
+                                         "رقم الشاصي":  "1GKDT33S092122368ى",
+                                         "رقم اللوحة":  "11 - 7720",
+                                         "صفة المركبة":  "خصوصي",
+                                         "رقم المحرك":  "",
+                                         "نوع الوقود":  "بنزين",
+                                         "ناقل الحركة":  "عادي",
+                                         "مكان الحجز":  "ساحة حجز الموقر (عمان- الموقر- بجانب مستودعات الأمن العام)",
+                                         "سعة المحرك":  "0",
+                                         "المحكمة / الدائرة":  "تنفيذ عمان / قسم غرب عمان",
+                                         "رقم الدعوى":  "ا 4-11-2707-2023-سجل عام",
+                                         "الإعلان":  "اعلان بيع",
+                                         "تاريخ بداية الاعلان":  "08/05/2026 00:00:00",
+                                         "تاريخ انتهاء الاعلان":  "04/06/2026 15:00:00",
+                                         "القيمة الابتدائية للمزاد":  "1500 دينار اردني",
+                                         "القيمة التقديرية":  "3000 دينار اردني",
+                                         "الحد الأدنى لقيمة الزيادة":  "50 دينار اردني",
+                                         "حالة المزاد":  "قيد التنفيذ",
+                                         "الصحيفة":  "جريدة الدستور",
+                                         "العدد":  "21089",
+                                         "تاريخ النشر":  "07/05/2026"
+                                     },
+                         "image":  "images/50991.jpg",
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DTL0qpdhEfiOZ4DaGEQ4b-9Qa7rN2iVy_hi0broDebw"
+                     },
+                     {
+                         "id":  50973,
+                         "caseId":  15053202,
+                         "category":  "مركبة",
+                         "header":  "رقم المزاد :1-11-2608-2025-سجل عام مركبة - 2026/05/11 تنفيذ عمان / قسم شمال عمان",
+                         "court":  "تنفيذ عمان / قسم شمال عمان",
+                         "caseNumber":  "ا 1-11-2608-2025-سجل عام",
+                         "status":  "قيد التنفيذ",
+                         "announcement":  "اعلان بيع",
+                         "announcementStart":  "11/05/2026 00:00:00",
+                         "announcementEnd":  "07/06/2026 14:00:00",
+                         "startingAmount":  "3500",
+                         "estimatedValue":  "7000",
+                         "currentAmount":  "0",
+                         "minIncrement":  "20 دينار اردني",
+                         "numBids":  "0",
+                         "newspaper":  "جريدة الرأي",
+                         "newspaperIssue":  "20171",
+                         "publishedAt":  "10/05/2026",
+                         "endDate":  "2026-06-07 14:00:00",
+                         "notes":  "",
+                         "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY\u0026auction=50973",
+                         "details":  {
+                                         "نوع المركبة":  "DONG FENG",
+                                         "سنة الصنع":  "2023",
+                                         "اللون":  "ابيض",
+                                         "رقم الشاصي":  "ldp31b969pg088538",
+                                         "رقم اللوحة":  "44 - 28674",
+                                         "صفة المركبة":  "خصوصي",
+                                         "رقم المحرك":  "0",
+                                         "نوع الوقود":  "كهرباء",
+                                         "ناقل الحركة":  "اوتوماتيك",
+                                         "مكان الحجز":  "ساحة حجز الموقر (عمان- الموقر- بجانب مستودعات الأمن العام)",
+                                         "سعة المحرك":  "غير معروف",
+                                         "المحكمة / الدائرة":  "تنفيذ عمان / قسم شمال عمان",
+                                         "رقم الدعوى":  "ا 1-11-2608-2025-سجل عام",
+                                         "الإعلان":  "اعلان بيع",
+                                         "تاريخ بداية الاعلان":  "11/05/2026 00:00:00",
+                                         "تاريخ انتهاء الاعلان":  "07/06/2026 14:00:00",
+                                         "القيمة الابتدائية للمزاد":  "3500 دينار اردني",
+                                         "القيمة التقديرية":  "7000 دينار اردني",
+                                         "الحد الأدنى لقيمة الزيادة":  "20 دينار اردني",
+                                         "حالة المزاد":  "قيد التنفيذ",
+                                         "الصحيفة":  "جريدة الرأي",
+                                         "العدد":  "20171",
+                                         "تاريخ النشر":  "10/05/2026"
+                                     },
+                         "image":  "images/50973.jpg",
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DTL0qpdhEfiOZ4DaGEQ4b-9Qa7rN2iVy_hi0broDebw"
+                     },
+                     {
+                         "id":  50977,
+                         "caseId":  15520870,
+                         "category":  "مركبة",
+                         "header":  "رقم المزاد :1-11-8082-2025-سجل عام مركبة - 2026/05/07 تنفيذ عمان / قسم شمال عمان",
+                         "court":  "تنفيذ عمان / قسم شمال عمان",
+                         "caseNumber":  "ا 1-11-8082-2025-سجل عام",
+                         "status":  "قيد التنفيذ",
+                         "announcement":  "اعلان بيع",
+                         "announcementStart":  "07/05/2026 00:00:00",
+                         "announcementEnd":  "07/06/2026 14:00:00",
+                         "startingAmount":  "2250",
+                         "estimatedValue":  "4500",
+                         "currentAmount":  "0",
+                         "minIncrement":  "20 دينار اردني",
+                         "numBids":  "0",
+                         "newspaper":  "جريدة الدستور",
+                         "newspaperIssue":  "21088",
+                         "publishedAt":  "06/05/2026",
+                         "endDate":  "2026-06-07 14:00:00",
+                         "notes":  "",
+                         "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY\u0026auction=50977",
+                         "details":  {
+                                         "نوع المركبة":  "ستروين",
+                                         "سنة الصنع":  "2014",
+                                         "اللون":  "ابيض",
+                                         "رقم الشاصي":  "psa4h0310trj40983664",
+                                         "رقم اللوحة":  "42 - 35990",
+                                         "صفة المركبة":  "خصوصي",
+                                         "رقم المحرك":  "",
+                                         "نوع الوقود":  "بنزين",
+                                         "ناقل الحركة":  "عادي",
+                                         "مكان الحجز":  "ساحة حجز البتراوي (الزرقاء - بجانب ترخيص الزرقاء)",
+                                         "سعة المحرك":  "1600",
+                                         "المحكمة / الدائرة":  "تنفيذ عمان / قسم شمال عمان",
+                                         "رقم الدعوى":  "ا 1-11-8082-2025-سجل عام",
+                                         "الإعلان":  "اعلان بيع",
+                                         "تاريخ بداية الاعلان":  "07/05/2026 00:00:00",
+                                         "تاريخ انتهاء الاعلان":  "07/06/2026 14:00:00",
+                                         "القيمة الابتدائية للمزاد":  "2250 دينار اردني",
+                                         "القيمة التقديرية":  "4500 دينار اردني",
+                                         "الحد الأدنى لقيمة الزيادة":  "20 دينار اردني",
+                                         "حالة المزاد":  "قيد التنفيذ",
+                                         "الصحيفة":  "جريدة الدستور",
+                                         "العدد":  "21088",
+                                         "تاريخ النشر":  "06/05/2026"
+                                     },
+                         "image":  "images/50977.jpg",
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DTL0qpdhEfiOZ4DaGEQ4b-9Qa7rN2iVy_hi0broDebw"
+                     },
+                     {
+                         "id":  50876,
+                         "caseId":  15532947,
+                         "category":  "مركبة",
+                         "header":  "رقم المزاد :5-11-48229-2025-سجل عام مركبة - 2026/04/16 تنفيذ عمان",
+                         "court":  "تنفيذ عمان",
+                         "caseNumber":  "ا 5-11-48229-2025-سجل عام",
+                         "status":  "قيد التنفيذ",
+                         "announcement":  "اعلان بيع",
+                         "announcementStart":  "16/04/2026 00:00:00",
+                         "announcementEnd":  "09/06/2026 11:50:00",
+                         "startingAmount":  "1250",
+                         "estimatedValue":  "2500",
+                         "currentAmount":  "0",
+                         "minIncrement":  "20 دينار اردني",
+                         "numBids":  "0",
+                         "newspaper":  "جريدة الرأي",
+                         "newspaperIssue":  "0",
+                         "publishedAt":  "15/04/2026",
+                         "endDate":  "2026-06-09 11:50:00",
+                         "notes":  "",
+                         "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY\u0026auction=50876",
+                         "details":  {
+                                         "نوع المركبة":  "بيجو",
+                                         "سنة الصنع":  "2017",
+                                         "اللون":  "ذهبي",
+                                         "رقم الشاصي":  "VFDDNFPDHJ517335",
+                                         "رقم اللوحة":  "70 - 41711",
+                                         "صفة المركبة":  "سياحي",
+                                         "رقم المحرك":  "NFP10FC1M0087788",
+                                         "نوع الوقود":  "بنزين",
+                                         "ناقل الحركة":  "اوتوماتيك",
+                                         "مكان الحجز":  "ساحة حجز ماركا الثانية (عمان- ماركا - شمال درك المهام)",
+                                         "سعة المحرك":  "1600",
+                                         "المحكمة / الدائرة":  "تنفيذ عمان",
+                                         "رقم الدعوى":  "ا 5-11-48229-2025-سجل عام",
+                                         "الإعلان":  "اعلان بيع",
+                                         "تاريخ بداية الاعلان":  "16/04/2026 00:00:00",
+                                         "تاريخ انتهاء الاعلان":  "09/06/2026 11:50:00",
+                                         "القيمة الابتدائية للمزاد":  "1250 دينار اردني",
+                                         "القيمة التقديرية":  "2500 دينار اردني",
+                                         "الحد الأدنى لقيمة الزيادة":  "20 دينار اردني",
+                                         "حالة المزاد":  "قيد التنفيذ",
+                                         "الصحيفة":  "جريدة الرأي",
+                                         "العدد":  "0",
+                                         "تاريخ النشر":  "15/04/2026"
+                                     },
+                         "image":  "images/50876.jpg",
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DTL0qpdhEfiOZ4DaGEQ4b-9Qa7rN2iVy_hi0broDebw"
+                     },
+                     {
+                         "id":  50861,
+                         "caseId":  14514069,
+                         "category":  "مركبة",
+                         "header":  "رقم المزاد :10-11-6937-2024-سجل عام مركبة - 2026/05/08 تنفيذ الزرقاء",
+                         "court":  "تنفيذ الزرقاء",
+                         "caseNumber":  "ا 10-11-6937-2024-سجل عام",
+                         "status":  "قيد التنفيذ",
+                         "announcement":  "اعلان بيع",
+                         "announcementStart":  "08/05/2026 00:00:00",
+                         "announcementEnd":  "12/05/2026 15:00:00",
+                         "startingAmount":  "600",
+                         "estimatedValue":  "1200",
+                         "currentAmount":  "2333",
+                         "minIncrement":  "600 دينار اردني",
+                         "numBids":  "3",
+                         "newspaper":  "جريدة الرأي",
+                         "newspaperIssue":  "20168",
+                         "publishedAt":  "07/05/2026",
+                         "endDate":  "2026-05-12 15:00:00",
+                         "image":  "",
+                         "notes":  "",
+                         "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY\u0026auction=50861",
+                         "details":  {
+                                         "نوع المركبة":  "B.M.W",
+                                         "سنة الصنع":  "1990",
+                                         "اللون":  "احمر",
+                                         "رقم الشاصي":  "wbaad61030ag21334",
+                                         "رقم اللوحة":  "21 - 57948",
+                                         "صفة المركبة":  "خصوصي",
+                                         "رقم المحرك":  "06ka24414208",
+                                         "نوع الوقود":  "بنزين",
+                                         "ناقل الحركة":  "اوتوماتيك",
+                                         "مكان الحجز":  "ساحة حجز الموقر (عمان- الموقر- بجانب مستودعات الأمن العام)",
+                                         "سعة المحرك":  "2000",
+                                         "المحكمة / الدائرة":  "تنفيذ الزرقاء",
+                                         "رقم الدعوى":  "ا 10-11-6937-2024-سجل عام",
+                                         "الإعلان":  "اعلان بيع",
+                                         "تاريخ بداية الاعلان":  "08/05/2026 00:00:00",
+                                         "تاريخ انتهاء الاعلان":  "12/05/2026 15:00:00",
+                                         "القيمة الابتدائية للمزاد":  "600 دينار اردني",
+                                         "القيمة التقديرية":  "1200 دينار اردني",
+                                         "الحد الأدنى لقيمة الزيادة":  "600 دينار اردني",
+                                         "حالة المزاد":  "قيد التنفيذ",
+                                         "الصحيفة":  "جريدة الرأي",
+                                         "العدد":  "20168",
+                                         "تاريخ النشر":  "07/05/2026"
+                                     }
+                     },
+                     {
+                         "id":  50941,
+                         "caseId":  15615243,
+                         "category":  "مركبة",
+                         "header":  "رقم المزاد :5-11-262-2026-سجل عام مركبة - 2026/04/16 تنفيذ عمان",
+                         "court":  "تنفيذ عمان",
+                         "caseNumber":  "ا 5-11-262-2026-سجل عام",
+                         "status":  "قيد التنفيذ",
+                         "announcement":  "اعلان بيع",
+                         "announcementStart":  "16/04/2026 00:00:00",
+                         "announcementEnd":  "12/05/2026 14:55:00",
+                         "startingAmount":  "7000",
+                         "estimatedValue":  "14000",
+                         "currentAmount":  "14561",
+                         "minIncrement":  "50 دينار اردني",
+                         "numBids":  "13",
+                         "newspaper":  "جريدة الرأي",
+                         "newspaperIssue":  "20146",
+                         "publishedAt":  "15/04/2026",
+                         "endDate":  "2026-05-12 14:55:00",
+                         "image":  "",
+                         "notes":  "",
+                         "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY\u0026auction=50941",
+                         "details":  {
+                                         "نوع المركبة":  "تسلا",
+                                         "سنة الصنع":  "2022",
+                                         "اللون":  "فيراني/ميتالك",
+                                         "رقم الشاصي":  "5YJE1EB5NF241947",
+                                         "رقم اللوحة":  "42 - 57318",
+                                         "صفة المركبة":  "خصوصي",
+                                         "رقم المحرك":  "0",
+                                         "نوع الوقود":  "كهرباء",
+                                         "ناقل الحركة":  "اوتوماتيك",
+                                         "مكان الحجز":  "ساحة حجز الموقر (عمان- الموقر- بجانب مستودعات الأمن العام)",
+                                         "سعة المحرك":  "",
+                                         "المحكمة / الدائرة":  "تنفيذ عمان",
+                                         "رقم الدعوى":  "ا 5-11-262-2026-سجل عام",
+                                         "الإعلان":  "اعلان بيع",
+                                         "تاريخ بداية الاعلان":  "16/04/2026 00:00:00",
+                                         "تاريخ انتهاء الاعلان":  "12/05/2026 14:55:00",
+                                         "القيمة الابتدائية للمزاد":  "7000 دينار اردني",
+                                         "القيمة التقديرية":  "14000 دينار اردني",
+                                         "الحد الأدنى لقيمة الزيادة":  "50 دينار اردني",
+                                         "حالة المزاد":  "قيد التنفيذ",
+                                         "الصحيفة":  "جريدة الرأي",
+                                         "العدد":  "20146",
+                                         "تاريخ النشر":  "15/04/2026"
+                                     }
                      }
                  ]
 }
