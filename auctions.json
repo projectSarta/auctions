@@ -1,5 +1,5 @@
 {
-    "scrapedAt":  "2026-05-14 17:16:28",
+    "scrapedAt":  "2026-05-15 05:08:45",
     "source":  "https://auctions.moj.gov.jo/index.aspx",
     "totalScraped":  1734,
     "pageLimit":  0,
@@ -13,22 +13,22 @@
                        {
                            "token":  "4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE",
                            "name":  "أرض/ مجمع",
-                           "totalCount":  1319
+                           "totalCount":  1298
                        },
                        {
                            "token":  "4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc",
                            "name":  "شقة/ مكتب",
-                           "totalCount":  606
+                           "totalCount":  603
                        },
                        {
                            "token":  "4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu05vlj_v_JwN7CVz9XmLAnSY",
                            "name":  "أُخرى",
-                           "totalCount":  119
+                           "totalCount":  117
                        },
                        {
                            "token":  "4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY",
                            "name":  "مركبة",
-                           "totalCount":  339
+                           "totalCount":  328
                        }
                    ],
     "auctions":  [
@@ -20145,9 +20145,9 @@
                          "announcementEnd":  "17/05/2026 15:00:00",
                          "startingAmount":  "42000",
                          "estimatedValue":  "84000",
-                         "currentAmount":  "42000",
+                         "currentAmount":  "42210",
                          "minIncrement":  "200 دينار اردني",
-                         "numBids":  "1",
+                         "numBids":  "2",
                          "newspaper":  "جريدة الغد",
                          "newspaperIssue":  "7760",
                          "publishedAt":  "15/04/2026",
@@ -32050,9 +32050,9 @@
                          "announcementEnd":  "17/05/2026 15:00:00",
                          "startingAmount":  "65670",
                          "estimatedValue":  "109450",
-                         "currentAmount":  "65670",
+                         "currentAmount":  "72238",
                          "minIncrement":  "500 دينار اردني",
-                         "numBids":  "1",
+                         "numBids":  "2",
                          "newspaper":  "جريدة الدستور",
                          "newspaperIssue":  "21046",
                          "publishedAt":  "19/03/2026",
@@ -45216,7 +45216,8 @@
                                          "العدد":  "21085",
                                          "تاريخ النشر":  "03/05/2026"
                                      },
-                         "image":  "images/50724.jpg"
+                         "image":  "images/50724.jpg",
+                         "caseId":  14527179
                      },
                      {
                          "id":  50797,
