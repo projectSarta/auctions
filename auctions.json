@@ -1,7 +1,7 @@
 {
-    "scrapedAt":  "2026-05-15 05:08:45",
+    "scrapedAt":  "2026-05-15 17:08:52",
     "source":  "https://auctions.moj.gov.jo/index.aspx",
-    "totalScraped":  1734,
+    "totalScraped":  1735,
     "pageLimit":  0,
     "inProgress":  false,
     "categories":  [
@@ -13,7 +13,7 @@
                        {
                            "token":  "4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE",
                            "name":  "أرض/ مجمع",
-                           "totalCount":  1298
+                           "totalCount":  1302
                        },
                        {
                            "token":  "4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc",
@@ -28,7 +28,7 @@
                        {
                            "token":  "4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY",
                            "name":  "مركبة",
-                           "totalCount":  328
+                           "totalCount":  329
                        }
                    ],
     "auctions":  [
@@ -55434,9 +55434,9 @@
                          "announcementEnd":  "19/05/2026 15:00:00",
                          "startingAmount":  "64312.50",
                          "estimatedValue":  "128625",
-                         "currentAmount":  "0",
+                         "currentAmount":  "88875",
                          "minIncrement":  "500 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "1",
                          "newspaper":  "جريدة الغد",
                          "newspaperIssue":  "7764",
                          "publishedAt":  "19/04/2026",
@@ -81954,6 +81954,55 @@
                                          "الصحيفة":  "جريدة الدستور",
                                          "العدد":  "21085",
                                          "تاريخ النشر":  "03/05/2026"
+                                     }
+                     },
+                     {
+                         "id":  50998,
+                         "caseId":  15551085,
+                         "category":  "مركبة",
+                         "header":  "رقم المزاد :28-11-1724-2025-سجل عام مركبة - 2026/05/17 تنفيذ بني عبيد",
+                         "court":  "تنفيذ بني عبيد",
+                         "caseNumber":  "ا 28-11-1724-2025-سجل عام",
+                         "status":  "قيد التنفيذ",
+                         "announcement":  "اعلان بيع",
+                         "announcementStart":  "17/05/2026 08:00:00",
+                         "announcementEnd":  "17/05/2026 15:00:00",
+                         "startingAmount":  "350",
+                         "estimatedValue":  "700",
+                         "currentAmount":  "0",
+                         "minIncrement":  "20 دينار اردني",
+                         "numBids":  "0",
+                         "newspaper":  "جريدة الدستور",
+                         "newspaperIssue":  "21094",
+                         "publishedAt":  "12/05/2026",
+                         "endDate":  "2026-05-17 15:00:00",
+                         "image":  "",
+                         "notes":  "",
+                         "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY\u0026auction=50998",
+                         "details":  {
+                                         "نوع المركبة":  "هونداي",
+                                         "سنة الصنع":  "1997",
+                                         "اللون":  "ابيض",
+                                         "رقم الشاصي":  "KMHVF21NPVU461742",
+                                         "رقم اللوحة":  "14 - 27878",
+                                         "صفة المركبة":  "خصوصي",
+                                         "رقم المحرك":  "G4EK/V213603",
+                                         "نوع الوقود":  "بنزين",
+                                         "ناقل الحركة":  "اوتوماتيك",
+                                         "مكان الحجز":  "ساحة حجز الشونة الشمالية (اربد - الشونة الشمالية)",
+                                         "سعة المحرك":  "1500",
+                                         "المحكمة / الدائرة":  "تنفيذ بني عبيد",
+                                         "رقم الدعوى":  "ا 28-11-1724-2025-سجل عام",
+                                         "الإعلان":  "اعلان بيع",
+                                         "تاريخ بداية الاعلان":  "17/05/2026 08:00:00",
+                                         "تاريخ انتهاء الاعلان":  "17/05/2026 15:00:00",
+                                         "القيمة الابتدائية للمزاد":  "350 دينار اردني",
+                                         "القيمة التقديرية":  "700 دينار اردني",
+                                         "الحد الأدنى لقيمة الزيادة":  "20 دينار اردني",
+                                         "حالة المزاد":  "قيد التنفيذ",
+                                         "الصحيفة":  "جريدة الدستور",
+                                         "العدد":  "21094",
+                                         "تاريخ النشر":  "12/05/2026"
                                      }
                      }
                  ]
