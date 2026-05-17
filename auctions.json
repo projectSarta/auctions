@@ -1,7 +1,7 @@
 {
-    "scrapedAt":  "2026-05-16 17:46:34",
+    "scrapedAt":  "2026-05-17 05:08:35",
     "source":  "https://auctions.moj.gov.jo/index.aspx",
-    "totalScraped":  1846,
+    "totalScraped":  1848,
     "pageLimit":  0,
     "inProgress":  false,
     "categories":  [
@@ -13,22 +13,22 @@
                        {
                            "token":  "4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE",
                            "name":  "أرض/ مجمع",
-                           "totalCount":  1297
+                           "totalCount":  1294
                        },
                        {
                            "token":  "4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc",
                            "name":  "شقة/ مكتب",
-                           "totalCount":  604
+                           "totalCount":  603
                        },
                        {
                            "token":  "4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu05vlj_v_JwN7CVz9XmLAnSY",
                            "name":  "أُخرى",
-                           "totalCount":  116
+                           "totalCount":  115
                        },
                        {
                            "token":  "4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY",
                            "name":  "مركبة",
-                           "totalCount":  330
+                           "totalCount":  329
                        }
                    ],
     "auctions":  [
@@ -4557,13 +4557,13 @@
                      {
                          "id":  49476,
                          "category":  "شقة/ مكتب",
-                         "header":  "رقم المزاد :1-11-5700-2018-سجل عام شقة/ مكتب - 2026/04/07 تنفيذ عمان / قسم شمال عمان",
+                         "header":  "رقم المزاد :1-11-5700-2018-سجل عام شقة/ مكتب - 2026/05/13 تنفيذ عمان / قسم شمال عمان",
                          "court":  "تنفيذ عمان / قسم شمال عمان",
                          "caseNumber":  "ا 1-11-5700-2018-سجل عام",
                          "status":  "قيد التنفيذ",
                          "announcement":  "اعلان 30 يوم",
                          "announcementStart":  "07/04/2026 00:00:00",
-                         "announcementEnd":  "06/05/2026 15:00:00",
+                         "announcementEnd":  "31/05/2026 15:00:00",
                          "startingAmount":  "42937.50",
                          "estimatedValue":  "85875",
                          "currentAmount":  "55000",
@@ -4572,7 +4572,7 @@
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "20137",
                          "publishedAt":  "06/04/2026",
-                         "endDate":  "2026-05-06 15:00:00",
+                         "endDate":  "2026-05-31 15:00:00",
                          "notes":  "",
                          "sourceUrl":  "https://auctions.moj.gov.jo/AuctionsList.aspx#auction_49476",
                          "details":  {
@@ -4600,7 +4600,8 @@
                                          "العدد":  "20137",
                                          "تاريخ النشر":  "06/04/2026"
                                      },
-                         "image":  "images/49476.jpg"
+                         "image":  "images/49476.jpg",
+                         "caseId":  9424917
                      },
                      {
                          "id":  50220,
@@ -24487,9 +24488,9 @@
                          "announcementEnd":  "31/05/2026 15:00:00",
                          "startingAmount":  "11600",
                          "estimatedValue":  "23200",
-                         "currentAmount":  "0",
+                         "currentAmount":  "11600",
                          "minIncrement":  "200 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "1",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "20160",
                          "publishedAt":  "29/04/2026",
@@ -26838,13 +26839,13 @@
                      {
                          "id":  50081,
                          "category":  "شقة/ مكتب",
-                         "header":  "رقم المزاد :10-11-413-2026-سجل عام شقة/ مكتب - 2026/04/02 تنفيذ الزرقاء",
+                         "header":  "رقم المزاد :10-11-413-2026-سجل عام شقة/ مكتب - 2026/05/11 تنفيذ الزرقاء",
                          "court":  "تنفيذ الزرقاء",
                          "caseNumber":  "ا 10-11-413-2026-سجل عام",
                          "status":  "قيد التنفيذ",
                          "announcement":  "اعلان 30 يوم",
                          "announcementStart":  "02/04/2026 00:00:00",
-                         "announcementEnd":  "03/05/2026 15:00:00",
+                         "announcementEnd":  "31/05/2026 15:00:00",
                          "startingAmount":  "21300",
                          "estimatedValue":  "42600",
                          "currentAmount":  "38000",
@@ -26853,7 +26854,7 @@
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "20132",
                          "publishedAt":  "01/04/2026",
-                         "endDate":  "2026-05-03 15:00:00",
+                         "endDate":  "2026-05-31 15:00:00",
                          "notes":  "",
                          "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc\u0026auction=50081",
                          "details":  {
@@ -26881,7 +26882,8 @@
                                          "العدد":  "20132",
                                          "تاريخ النشر":  "01/04/2026"
                                      },
-                         "image":  "images/50081.jpg"
+                         "image":  "images/50081.jpg",
+                         "caseId":  15642386
                      },
                      {
                          "id":  48455,
@@ -33104,13 +33106,13 @@
                      {
                          "id":  48909,
                          "category":  "شقة/ مكتب",
-                         "header":  "رقم المزاد :11-11-1542-2024-سجل عام شقة/ مكتب - 2026/03/16 تنفيذ السلط",
+                         "header":  "رقم المزاد :11-11-1542-2024-سجل عام شقة/ مكتب - 2026/05/11 تنفيذ السلط",
                          "court":  "تنفيذ السلط",
                          "caseNumber":  "ا 11-11-1542-2024-سجل عام",
                          "status":  "قيد التنفيذ",
                          "announcement":  "اعلان 30 يوم",
                          "announcementStart":  "16/03/2026 08:00:00",
-                         "announcementEnd":  "14/04/2026 15:00:00",
+                         "announcementEnd":  "31/05/2026 15:00:00",
                          "startingAmount":  "21150",
                          "estimatedValue":  "42300",
                          "currentAmount":  "21150",
@@ -33119,7 +33121,7 @@
                          "newspaper":  "جريدة الغد",
                          "newspaperIssue":  "7733",
                          "publishedAt":  "15/03/2026",
-                         "endDate":  "2026-04-14 15:00:00",
+                         "endDate":  "2026-05-31 15:00:00",
                          "notes":  "",
                          "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc\u0026auction=48909",
                          "details":  {
@@ -33147,7 +33149,8 @@
                                          "العدد":  "7733",
                                          "تاريخ النشر":  "15/03/2026"
                                      },
-                         "image":  "images/48909.jpg"
+                         "image":  "images/48909.jpg",
+                         "caseId":  14529421
                      },
                      {
                          "id":  47278,
@@ -77438,9 +77441,9 @@
                          "announcementEnd":  "12/05/2026 12:10:00",
                          "startingAmount":  "5250",
                          "estimatedValue":  "10500",
-                         "currentAmount":  "0",
+                         "currentAmount":  "11060",
                          "minIncrement":  "20 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "12",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "0",
                          "publishedAt":  "21/04/2026",
@@ -77536,9 +77539,9 @@
                          "announcementEnd":  "12/05/2026 12:40:00",
                          "startingAmount":  "1350",
                          "estimatedValue":  "2700",
-                         "currentAmount":  "0",
+                         "currentAmount":  "1610",
                          "minIncrement":  "20 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "2",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "0",
                          "publishedAt":  "30/04/2026",
@@ -77625,9 +77628,9 @@
                          "announcementEnd":  "12/05/2026 13:00:00",
                          "startingAmount":  "600",
                          "estimatedValue":  "1200",
-                         "currentAmount":  "0",
+                         "currentAmount":  "1199.798",
                          "minIncrement":  "20 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "13",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "0",
                          "publishedAt":  "01/04/2026",
@@ -77674,9 +77677,9 @@
                          "announcementEnd":  "12/05/2026 13:15:00",
                          "startingAmount":  "2250",
                          "estimatedValue":  "4500",
-                         "currentAmount":  "0",
+                         "currentAmount":  "3300",
                          "minIncrement":  "20 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "6",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "0",
                          "publishedAt":  "23/04/2026",
@@ -77708,7 +77711,8 @@
                                          "العدد":  "0",
                                          "تاريخ النشر":  "23/04/2026"
                                      },
-                         "image":  "images/50893.jpg"
+                         "image":  "images/50893.jpg",
+                         "caseId":  15576714
                      },
                      {
                          "id":  50894,
@@ -77756,7 +77760,8 @@
                                          "العدد":  "0",
                                          "تاريخ النشر":  "30/03/2026"
                                      },
-                         "image":  "images/50894.jpg"
+                         "image":  "images/50894.jpg",
+                         "caseId":  14723380
                      },
                      {
                          "id":  50895,
@@ -77853,7 +77858,8 @@
                                          "العدد":  "0",
                                          "تاريخ النشر":  "26/03/2026"
                                      },
-                         "image":  "images/50896.jpg"
+                         "image":  "images/50896.jpg",
+                         "caseId":  15058186
                      },
                      {
                          "id":  50897,
@@ -77949,7 +77955,8 @@
                                          "العدد":  "0",
                                          "تاريخ النشر":  "31/03/2026"
                                      },
-                         "image":  "images/50898.jpg"
+                         "image":  "images/50898.jpg",
+                         "caseId":  15107559
                      },
                      {
                          "id":  50899,
@@ -77963,9 +77970,9 @@
                          "announcementEnd":  "12/05/2026 14:00:00",
                          "startingAmount":  "850",
                          "estimatedValue":  "1700",
-                         "currentAmount":  "0",
+                         "currentAmount":  "1280",
                          "minIncrement":  "20 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "1",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "0",
                          "publishedAt":  "31/03/2026",
@@ -77997,7 +78004,8 @@
                                          "العدد":  "0",
                                          "تاريخ النشر":  "31/03/2026"
                                      },
-                         "image":  "images/50899.jpg"
+                         "image":  "images/50899.jpg",
+                         "caseId":  15107559
                      },
                      {
                          "id":  50900,
@@ -87089,6 +87097,104 @@
                                          "الصحيفة":  "جريدة الرأي",
                                          "العدد":  "20174",
                                          "تاريخ النشر":  "13/05/2026"
+                                     }
+                     },
+                     {
+                         "id":  50940,
+                         "caseId":  15615064,
+                         "category":  "مركبة",
+                         "header":  "رقم المزاد :5-11-252-2026-سجل عام مركبة - 2026/04/16 تنفيذ عمان",
+                         "court":  "تنفيذ عمان",
+                         "caseNumber":  "ا 5-11-252-2026-سجل عام",
+                         "status":  "قيد التنفيذ",
+                         "announcement":  "اعلان بيع",
+                         "announcementStart":  "16/04/2026 00:00:00",
+                         "announcementEnd":  "12/05/2026 14:15:00",
+                         "startingAmount":  "5000",
+                         "estimatedValue":  "10000",
+                         "currentAmount":  "7355",
+                         "minIncrement":  "50 دينار اردني",
+                         "numBids":  "4",
+                         "newspaper":  "جريدة الرأي",
+                         "newspaperIssue":  "20146",
+                         "publishedAt":  "15/04/2026",
+                         "endDate":  "2026-05-12 14:15:00",
+                         "image":  "",
+                         "notes":  "",
+                         "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY\u0026auction=50940",
+                         "details":  {
+                                         "نوع المركبة":  "فورد فيوجن",
+                                         "سنة الصنع":  "2017",
+                                         "اللون":  "سيلفر ميتالك",
+                                         "رقم الشاصي":  "3FA6P0LU2HR355385",
+                                         "رقم اللوحة":  "45 - 85717",
+                                         "صفة المركبة":  "خصوصي",
+                                         "رقم المحرك":  "0",
+                                         "نوع الوقود":  "هجينية (هايبرد)",
+                                         "ناقل الحركة":  "اوتوماتيك",
+                                         "مكان الحجز":  "ساحة حجز الشونة الشمالية (اربد - الشونة الشمالية)",
+                                         "سعة المحرك":  "",
+                                         "المحكمة / الدائرة":  "تنفيذ عمان",
+                                         "رقم الدعوى":  "ا 5-11-252-2026-سجل عام",
+                                         "الإعلان":  "اعلان بيع",
+                                         "تاريخ بداية الاعلان":  "16/04/2026 00:00:00",
+                                         "تاريخ انتهاء الاعلان":  "12/05/2026 14:15:00",
+                                         "القيمة الابتدائية للمزاد":  "5000 دينار اردني",
+                                         "القيمة التقديرية":  "10000 دينار اردني",
+                                         "الحد الأدنى لقيمة الزيادة":  "50 دينار اردني",
+                                         "حالة المزاد":  "قيد التنفيذ",
+                                         "الصحيفة":  "جريدة الرأي",
+                                         "العدد":  "20146",
+                                         "تاريخ النشر":  "15/04/2026"
+                                     }
+                     },
+                     {
+                         "id":  50939,
+                         "caseId":  15073254,
+                         "category":  "مركبة",
+                         "header":  "رقم المزاد :5-11-16025-2025-سجل عام مركبة - 2026/04/01 تنفيذ عمان",
+                         "court":  "تنفيذ عمان",
+                         "caseNumber":  "ا 5-11-16025-2025-سجل عام",
+                         "status":  "قيد التنفيذ",
+                         "announcement":  "اعلان بيع",
+                         "announcementStart":  "01/04/2026 00:00:00",
+                         "announcementEnd":  "12/05/2026 14:10:00",
+                         "startingAmount":  "350",
+                         "estimatedValue":  "700",
+                         "currentAmount":  "0",
+                         "minIncrement":  "20 دينار اردني",
+                         "numBids":  "0",
+                         "newspaper":  "جريدة الرأي",
+                         "newspaperIssue":  "20131",
+                         "publishedAt":  "31/03/2026",
+                         "endDate":  "2026-05-12 14:10:00",
+                         "image":  "",
+                         "notes":  "",
+                         "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY\u0026auction=50939",
+                         "details":  {
+                                         "نوع المركبة":  "اوبل",
+                                         "سنة الصنع":  "1991",
+                                         "اللون":  "أسود",
+                                         "رقم الشاصي":  "WOL000034M5117962",
+                                         "رقم اللوحة":  "11 - 58994",
+                                         "صفة المركبة":  "خصوصي",
+                                         "رقم المحرك":  "X16SZR02ES7552",
+                                         "نوع الوقود":  "بنزين",
+                                         "ناقل الحركة":  "عادي",
+                                         "مكان الحجز":  "ساحة حجز الشونة الشمالية (اربد - الشونة الشمالية)",
+                                         "سعة المحرك":  "1600",
+                                         "المحكمة / الدائرة":  "تنفيذ عمان",
+                                         "رقم الدعوى":  "ا 5-11-16025-2025-سجل عام",
+                                         "الإعلان":  "اعلان بيع",
+                                         "تاريخ بداية الاعلان":  "01/04/2026 00:00:00",
+                                         "تاريخ انتهاء الاعلان":  "12/05/2026 14:10:00",
+                                         "القيمة الابتدائية للمزاد":  "350 دينار اردني",
+                                         "القيمة التقديرية":  "700 دينار اردني",
+                                         "الحد الأدنى لقيمة الزيادة":  "20 دينار اردني",
+                                         "حالة المزاد":  "قيد التنفيذ",
+                                         "الصحيفة":  "جريدة الرأي",
+                                         "العدد":  "20131",
+                                         "تاريخ النشر":  "31/03/2026"
                                      }
                      }
                  ]
