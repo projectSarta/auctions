@@ -1,7 +1,7 @@
 {
-    "scrapedAt":  "2026-05-20 17:13:05",
+    "scrapedAt":  "2026-05-21 05:08:24",
     "source":  "https://auctions.moj.gov.jo/index.aspx",
-    "totalScraped":  1877,
+    "totalScraped":  1879,
     "pageLimit":  0,
     "inProgress":  false,
     "categories":  [
@@ -13,12 +13,12 @@
                        {
                            "token":  "4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE",
                            "name":  "أرض/ مجمع",
-                           "totalCount":  1321
+                           "totalCount":  1319
                        },
                        {
                            "token":  "4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc",
                            "name":  "شقة/ مكتب",
-                           "totalCount":  613
+                           "totalCount":  610
                        },
                        {
                            "token":  "4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu05vlj_v_JwN7CVz9XmLAnSY",
@@ -28,7 +28,7 @@
                        {
                            "token":  "4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY",
                            "name":  "مركبة",
-                           "totalCount":  348
+                           "totalCount":  337
                        }
                    ],
     "auctions":  [
@@ -47669,7 +47669,8 @@
                                          "العدد":  "***********",
                                          "تاريخ النشر":  "03/05/2026"
                                      },
-                         "image":  "images/39317.jpg"
+                         "image":  "images/39317.jpg",
+                         "caseId":  12902449
                      },
                      {
                          "id":  45993,
@@ -88954,6 +88955,104 @@
                                          "الصحيفة":  "جريدة الرأي",
                                          "العدد":  "20173",
                                          "تاريخ النشر":  "13/05/2026"
+                                     }
+                     },
+                     {
+                         "id":  50989,
+                         "caseId":  15431237,
+                         "category":  "مركبة",
+                         "header":  "رقم المزاد :15-11-10382-2025-سجل عام مركبة - 2026/05/17 تنفيذ اربد",
+                         "court":  "تنفيذ اربد",
+                         "caseNumber":  "ا 15-11-10382-2025-سجل عام",
+                         "status":  "قيد التنفيذ",
+                         "announcement":  "اعلان بيع",
+                         "announcementStart":  "17/05/2026 08:00:00",
+                         "announcementEnd":  "17/05/2026 19:00:00",
+                         "startingAmount":  "410",
+                         "estimatedValue":  "820",
+                         "currentAmount":  "0",
+                         "minIncrement":  "20 دينار اردني",
+                         "numBids":  "0",
+                         "newspaper":  "جريدة الدستور",
+                         "newspaperIssue":  "21094",
+                         "publishedAt":  "12/05/2026",
+                         "endDate":  "2026-05-17 19:00:00",
+                         "image":  "",
+                         "notes":  "",
+                         "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY\u0026auction=50989",
+                         "details":  {
+                                         "نوع المركبة":  "كيا سيفيا",
+                                         "سنة الصنع":  "1995",
+                                         "اللون":  "كحلي",
+                                         "رقم الشاصي":  "0",
+                                         "رقم اللوحة":  "16 - 22098",
+                                         "صفة المركبة":  "خصوصي",
+                                         "رقم المحرك":  "",
+                                         "نوع الوقود":  "بنزين",
+                                         "ناقل الحركة":  "اوتوماتيك",
+                                         "مكان الحجز":  "ساحة حجز الشونة الشمالية (اربد - الشونة الشمالية)",
+                                         "سعة المحرك":  "",
+                                         "المحكمة / الدائرة":  "تنفيذ اربد",
+                                         "رقم الدعوى":  "ا 15-11-10382-2025-سجل عام",
+                                         "الإعلان":  "اعلان بيع",
+                                         "تاريخ بداية الاعلان":  "17/05/2026 08:00:00",
+                                         "تاريخ انتهاء الاعلان":  "17/05/2026 19:00:00",
+                                         "القيمة الابتدائية للمزاد":  "410 دينار اردني",
+                                         "القيمة التقديرية":  "820 دينار اردني",
+                                         "الحد الأدنى لقيمة الزيادة":  "20 دينار اردني",
+                                         "حالة المزاد":  "قيد التنفيذ",
+                                         "الصحيفة":  "جريدة الدستور",
+                                         "العدد":  "21094",
+                                         "تاريخ النشر":  "12/05/2026"
+                                     }
+                     },
+                     {
+                         "id":  50979,
+                         "caseId":  15101634,
+                         "category":  "مركبة",
+                         "header":  "رقم المزاد :27-11-753-2025-سجل عام مركبة - 2026/05/17 تنفيذ الكورة",
+                         "court":  "تنفيذ الكورة",
+                         "caseNumber":  "ا 27-11-753-2025-سجل عام",
+                         "status":  "قيد التنفيذ",
+                         "announcement":  "اعلان بيع",
+                         "announcementStart":  "17/05/2026 08:00:00",
+                         "announcementEnd":  "17/05/2026 15:30:00",
+                         "startingAmount":  "5000",
+                         "estimatedValue":  "10000",
+                         "currentAmount":  "8080",
+                         "minIncrement":  "50 دينار اردني",
+                         "numBids":  "5",
+                         "newspaper":  "جريدة الدستور",
+                         "newspaperIssue":  "21094",
+                         "publishedAt":  "12/05/2026",
+                         "endDate":  "2026-05-17 15:30:00",
+                         "image":  "",
+                         "notes":  "",
+                         "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY\u0026auction=50979",
+                         "details":  {
+                                         "نوع المركبة":  "هونداي ايونيك",
+                                         "سنة الصنع":  "2019",
+                                         "اللون":  "كحلي ميتالك",
+                                         "رقم الشاصي":  "KMHC65LC8KU171486",
+                                         "رقم اللوحة":  "37 - 61446",
+                                         "صفة المركبة":  "خصوصي",
+                                         "رقم المحرك":  "",
+                                         "نوع الوقود":  "هجينية (هايبرد)",
+                                         "ناقل الحركة":  "اوتوماتيك",
+                                         "مكان الحجز":  "ساحة حجز الشونة الشمالية (اربد - الشونة الشمالية)",
+                                         "سعة المحرك":  "1600",
+                                         "المحكمة / الدائرة":  "تنفيذ الكورة",
+                                         "رقم الدعوى":  "ا 27-11-753-2025-سجل عام",
+                                         "الإعلان":  "اعلان بيع",
+                                         "تاريخ بداية الاعلان":  "17/05/2026 08:00:00",
+                                         "تاريخ انتهاء الاعلان":  "17/05/2026 15:30:00",
+                                         "القيمة الابتدائية للمزاد":  "5000 دينار اردني",
+                                         "القيمة التقديرية":  "10000 دينار اردني",
+                                         "الحد الأدنى لقيمة الزيادة":  "50 دينار اردني",
+                                         "حالة المزاد":  "قيد التنفيذ",
+                                         "الصحيفة":  "جريدة الدستور",
+                                         "العدد":  "21094",
+                                         "تاريخ النشر":  "12/05/2026"
                                      }
                      }
                  ]
