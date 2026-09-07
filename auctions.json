@@ -621315,7 +621315,6 @@
       "newspaperIssue": "21177",
       "publishedAt": "09/08/2026",
       "endDate": "2026-09-08 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53024",
       "details": {
@@ -621457,7 +621456,8 @@
           "village_id": 261,
           "village_name": "الرمثا"
         }
-      }
+      },
+      "image": "images/53024.jpg"
     },
     {
       "id": 53098,
@@ -624441,7 +624441,6 @@
       "newspaperIssue": "21178",
       "publishedAt": "10/08/2026",
       "endDate": "2026-09-09 15:00:00",
-      "image": "",
       "notes": "حصص المحكوم عليه البالغة (504) حصة من اصل (6912) حصة في قطعة الارض رقم 583 حوض 17 الفحيص التابعة لمديرية اراضي السلط (تجاري طولي ) والبالغ مساحتها 342 متراً مربعاً تتضمن طابق تسوية وارضي مع سدد واول وثاني وثالث وطابق سطح تقدر قيمة ححص المحكوم عليه بمبلغ 36677 دينار حسب ما ورد في تقرير الخبرة .",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=39887",
       "details": {
@@ -624657,7 +624656,8 @@
           "village_id": 395,
           "village_name": "الفحيص"
         }
-      }
+      },
+      "image": "images/39887.jpg"
     },
     {
       "id": 53230,
@@ -627802,7 +627802,6 @@
       "newspaperIssue": "21178",
       "publishedAt": "10/08/2026",
       "endDate": "2026-09-09 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=35620",
       "details": {
@@ -627954,7 +627953,8 @@
           "village_id": 174,
           "village_name": "البارحه"
         }
-      }
+      },
+      "image": "images/35620.jpg"
     },
     {
       "id": 39889,
@@ -632139,5 +632139,5 @@
       "image": "images/52998.jpg"
     }
   ],
-  "lastRunAt": "2026-09-06 23:40:04"
+  "lastRunAt": "2026-09-07 05:28:35"
 }
