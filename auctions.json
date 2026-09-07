@@ -630570,7 +630570,6 @@
       "newspaperIssue": "7869",
       "publishedAt": "09/08/2026",
       "endDate": "2026-09-08 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53001",
       "details": {
@@ -630700,7 +630699,8 @@
           "village_id": 355,
           "village_name": "البتراوي"
         }
-      }
+      },
+      "image": "images/53001.jpg"
     },
     {
       "id": 53000,
@@ -632139,5 +632139,5 @@
       "image": "images/52998.jpg"
     }
   ],
-  "lastRunAt": "2026-09-07 05:28:35"
+  "lastRunAt": "2026-09-07 13:10:39"
 }
