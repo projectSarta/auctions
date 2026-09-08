@@ -640608,7 +640608,6 @@
       "newspaperIssue": "21179",
       "publishedAt": "11/08/2026",
       "endDate": "2026-09-10 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53140",
       "details": {
@@ -640768,7 +640767,8 @@
           "village_id": 445,
           "village_name": "ام السراب"
         }
-      }
+      },
+      "image": "images/53140.jpg"
     },
     {
       "id": 53145,
@@ -640791,7 +640791,6 @@
       "newspaperIssue": "20258",
       "publishedAt": "11/08/2026",
       "endDate": "2026-09-10 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53145",
       "details": {
@@ -640907,7 +640906,8 @@
           "village_id": 473,
           "village_name": "السويلمه"
         }
-      }
+      },
+      "image": "images/53145.jpg"
     },
     {
       "id": 53181,
@@ -655434,5 +655434,5 @@
       "lastSeenInListingAt": "2026-09-08T07:21:44Z"
     }
   ],
-  "lastRunAt": "2026-09-08 11:59:59"
+  "lastRunAt": "2026-09-08 19:13:22"
 }
