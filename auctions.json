@@ -641077,7 +641077,6 @@
       "newspaperIssue": "7871",
       "publishedAt": "11/08/2026",
       "endDate": "2026-09-10 15:00:00",
-      "image": "",
       "notes": "البيع وفق لقيمة لجان الشيوع",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53190",
       "details": {
@@ -641231,7 +641230,8 @@
           "village_id": 1,
           "village_name": "عمان"
         }
-      }
+      },
+      "image": "images/53190.jpg"
     },
     {
       "id": 53216,
@@ -641441,7 +641441,6 @@
       "newspaperIssue": "7871",
       "publishedAt": "11/08/2026",
       "endDate": "2026-09-10 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53217",
       "details": {
@@ -641629,7 +641628,8 @@
           "village_id": 241,
           "village_name": "النبي هود"
         }
-      }
+      },
+      "image": "images/53217.jpg"
     },
     {
       "id": 53218,
@@ -643979,7 +643979,6 @@
       "newspaperIssue": "20257",
       "publishedAt": "10/08/2026",
       "endDate": "2026-09-09 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=53086",
       "details": {
@@ -644114,7 +644113,8 @@
           "village_id": 171,
           "village_name": "اربد"
         }
-      }
+      },
+      "image": "images/53086.jpg"
     },
     {
       "id": 53095,
@@ -645125,7 +645125,6 @@
       "newspaperIssue": "20257",
       "publishedAt": "10/08/2026",
       "endDate": "2026-09-09 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=53059",
       "details": {
@@ -645250,7 +645249,8 @@
           "village_id": 171,
           "village_name": "اربد"
         }
-      }
+      },
+      "image": "images/53059.png"
     },
     {
       "id": 53060,
@@ -645927,7 +645927,6 @@
       "newspaperIssue": "21179",
       "publishedAt": "11/08/2026",
       "endDate": "2026-09-10 15:00:00",
-      "image": "",
       "notes": "يملك المحكوم عليه حصه واحده من اصل جامعة حصص عدد 4",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=53058",
       "details": {
@@ -646050,7 +646049,8 @@
           "village_id": 171,
           "village_name": "اربد"
         }
-      }
+      },
+      "image": "images/53058.jpg"
     },
     {
       "id": 53318,
@@ -646361,7 +646361,6 @@
       "newspaperIssue": "7873",
       "publishedAt": "13/08/2026",
       "endDate": "2026-09-13 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=53142",
       "details": {
@@ -646486,7 +646485,8 @@
           "village_id": 118,
           "village_name": "بدران"
         }
-      }
+      },
+      "image": "images/53142.jpg"
     },
     {
       "id": 53150,
@@ -651328,7 +651328,6 @@
       "newspaperIssue": "21184",
       "publishedAt": "16/08/2026",
       "endDate": "2026-09-15 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=53164",
       "details": {
@@ -651885,7 +651884,8 @@
           "village_id": 171,
           "village_name": "اربد"
         }
-      }
+      },
+      "image": "images/53164.jpg"
     },
     {
       "id": 53182,
@@ -652024,7 +652024,6 @@
       "newspaperIssue": "21184",
       "publishedAt": "16/08/2026",
       "endDate": "2026-09-15 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=53516",
       "details": {
@@ -652299,7 +652298,8 @@
           "village_id": 68,
           "village_name": "مادبا"
         }
-      }
+      },
+      "image": "images/53516.jpg"
     },
     {
       "id": 53155,
@@ -652537,7 +652537,6 @@
       "newspaperIssue": "21205",
       "publishedAt": "07/09/2026",
       "endDate": "2026-09-14 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu05vlj_v_JwN7CVz9XmLAnSY&auction=53530",
       "details": {
@@ -652557,7 +652556,8 @@
         "تاريخ النشر": "07/09/2026"
       },
       "firstSeenAt": "2026-09-08T07:18:21Z",
-      "lastSeenInListingAt": "2026-09-08T07:18:21Z"
+      "lastSeenInListingAt": "2026-09-08T07:18:21Z",
+      "image": "images/53530.jpg"
     },
     {
       "id": 53333,
@@ -655436,5 +655436,5 @@
       "lastSeenInListingAt": "2026-09-08T07:21:44Z"
     }
   ],
-  "lastRunAt": "2026-09-09 00:14:16"
+  "lastRunAt": "2026-09-09 05:36:48"
 }
