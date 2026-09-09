@@ -62294,7 +62294,9 @@
         "block": 2,
         "plot": 538
       },
-      "caseId": 14213284
+      "caseId": 14213284,
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7LHJxNP4CMcsP8AenWMCa5UUeh0JrFjMOSl2TRJNFx0g",
+      "pdfPath": "reports/50498.pdf"
     },
     {
       "id": 49173,
@@ -69239,7 +69241,9 @@
           "village_id": 129,
           "village_name": "طبربور"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7V6n8m5-GSZ4x4MK1EcmUqdd6pzwy8PKq-nX01TnWe2A",
+      "pdfPath": "reports/50796.pdf"
     },
     {
       "id": 50748,
@@ -320190,7 +320194,9 @@
           "village_id": 381,
           "village_name": "الغباوي"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da42VrtIRTAb_M3u2fss1rr0SETuo02egBWPfT0ze24htw",
+      "pdfPath": "reports/51730.pdf"
     },
     {
       "id": 41941,
@@ -488676,7 +488682,9 @@
           "village_name": "تلاع العلي"
         }
       },
-      "image": "images/51251.jpg"
+      "image": "images/51251.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4qU38ByrtD-A1ZGU8Mj8TBpblVO4sWqiiOOM1ztln9sQ",
+      "pdfPath": "reports/51251.pdf"
     },
     {
       "id": 52639,
@@ -493120,7 +493128,9 @@
           "village_name": "وادي السير"
         }
       },
-      "image": "images/44233.jpg"
+      "image": "images/44233.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5gSi3Q3Q4S6Z7qBQDP1yyRG5ZJLh7DzJiD09Y6TOcB1Q",
+      "pdfPath": "reports/44233.pdf"
     },
     {
       "id": 42847,
@@ -623428,7 +623438,9 @@
       },
       "firstSeenAt": "2026-09-01T18:59:47Z",
       "lastSeenInListingAt": "2026-09-01T18:59:47Z",
-      "image": "images/53322.jpg"
+      "image": "images/53322.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6ZBF94cW-mFKCG9Ygg3Cpnc25eJK-d9wp7IL-f4U2Jjg",
+      "pdfPath": "reports/53322.pdf"
     },
     {
       "id": 53411,
@@ -624698,7 +624710,9 @@
       "firstSeenAt": "2026-09-01T19:02:48Z",
       "lastSeenInListingAt": "2026-09-08T07:21:39Z",
       "image": "images/53322.jpg",
-      "announcementSerial": 1
+      "announcementSerial": 1,
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6ZBF94cW-mFKCG9Ygg3Cpnc25eJK-d9wp7IL-f4U2Jjg",
+      "pdfPath": "reports/53322.pdf"
     },
     {
       "id": 53411,
@@ -624741,7 +624755,9 @@
       "firstSeenAt": "2026-09-01T19:02:48Z",
       "lastSeenInListingAt": "2026-09-08T07:21:39Z",
       "image": "images/53411.jpg",
-      "announcementSerial": 1
+      "announcementSerial": 1,
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da49rOz2NRhZJtHZAHI9OkQ4bQkmFCCcTYsv1G_THp9ZpQ",
+      "pdfPath": "reports/53411.pdf"
     },
     {
       "id": 53354,
@@ -655442,5 +655458,5 @@
       "lastSeenInListingAt": "2026-09-08T07:21:44Z"
     }
   ],
-  "lastRunAt": "2026-09-09 19:12:43"
+  "lastRunAt": "2026-09-09 21:27:58"
 }
