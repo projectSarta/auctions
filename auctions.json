@@ -638869,7 +638869,9 @@
       "firstSeenAt": "2026-09-06T17:58:47Z",
       "lastSeenInListingAt": "2026-09-08T07:21:39Z",
       "image": "images/53456.jpg",
-      "announcementSerial": 1
+      "announcementSerial": 1,
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4Y2Tjp4aSU5ZDwYKbhp33gELAtyaGN9PPKCKveOOMxEg",
+      "pdfPath": "reports/53456.pdf"
     },
     {
       "id": 53002,
@@ -640792,7 +640794,9 @@
           "village_name": "ام السراب"
         }
       },
-      "image": "images/53140.jpg"
+      "image": "images/53140.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5t9-_D-I-c1mzUfwvHrgN2s7woYvcIK5meLeyTf9AnJA",
+      "pdfPath": "reports/53140.pdf"
     },
     {
       "id": 53145,
@@ -655458,5 +655462,5 @@
       "lastSeenInListingAt": "2026-09-08T07:21:44Z"
     }
   ],
-  "lastRunAt": "2026-09-09 21:27:58"
+  "lastRunAt": "2026-09-09 23:55:06"
 }
