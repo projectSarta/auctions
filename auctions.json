@@ -656383,7 +656383,6 @@
       "newspaperIssue": "20259",
       "publishedAt": "12/08/2026",
       "endDate": "2026-09-13 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53054",
       "details": {
@@ -656415,7 +656414,8 @@
         "village": 109,
         "block": 2,
         "plot": 1105
-      }
+      },
+      "image": "images/53054.jpg"
     },
     {
       "id": 53072,
@@ -656548,7 +656548,6 @@
       "newspaperIssue": "21181",
       "publishedAt": "13/08/2026",
       "endDate": "2026-09-13 15:00:00",
-      "image": "",
       "notes": "حصص المحكوم عليه البالغة (14) حصة من اجمالي الحصص البالغة (128) حصة في قطعة الارض رقم 113حوض 67البلد من اراضي السلط مساحتها 108.480 متر مقام عليها بناء من عدة طوابق تم تقدير قيمة حصص المحكوم عليه من ارض العقار وما عليها بمبلغ 2381.400 دينار كما ورد في تقرير الخبرة .",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53206",
       "details": {
@@ -656580,7 +656579,8 @@
         "village": 392,
         "block": 67,
         "plot": 113
-      }
+      },
+      "image": "images/53206.jpg"
     },
     {
       "id": 53131,
@@ -658120,5 +658120,5 @@
       }
     }
   ],
-  "lastRunAt": "2026-09-10 19:09:38"
+  "lastRunAt": "2026-09-10 21:26:33"
 }
