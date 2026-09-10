@@ -638740,7 +638740,9 @@
         "village": 109,
         "block": 5,
         "plot": 498
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4h0ZefSwaixQLnx4pEhq9fKW4LUOFm4KmUOD7qMPImaQ",
+      "pdfPath": "reports/53063.pdf"
     },
     {
       "id": 53508,
@@ -638826,7 +638828,9 @@
       "firstSeenAt": "2026-09-06T17:58:47Z",
       "lastSeenInListingAt": "2026-09-08T07:21:39Z",
       "image": "images/53463.jpg",
-      "announcementSerial": 1
+      "announcementSerial": 1,
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5wG8TKr7dO1_eNDi9Htv9DMu4q0UJoOA_LGci0zDogcg",
+      "pdfPath": "reports/53463.pdf"
     },
     {
       "id": 53456,
@@ -641444,7 +641448,9 @@
           "village_name": "النبي هود"
         }
       },
-      "image": "images/53216.jpg"
+      "image": "images/53216.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4qslP-CTfsFvK4HWEE7REKP4mZu8dvz9vy1OQwWgy_Pw",
+      "pdfPath": "reports/53216.pdf"
     },
     {
       "id": 53217,
@@ -643674,7 +643680,9 @@
           "village_name": "النبي هود"
         }
       },
-      "image": "images/53218.jpg"
+      "image": "images/53218.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5D9WhrIU9WFuFMqI1SQcKXeZstjiDiXI8Qy1W0yVWUAw",
+      "pdfPath": "reports/53218.pdf"
     },
     {
       "id": 51845,
@@ -646364,7 +646372,9 @@
         "block": 13,
         "plot": 397
       },
-      "image": "images/53308.jpg"
+      "image": "images/53308.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5cuQgeprekE03Z49KWIqGErax0BKAWgSVguiJMWryhpw",
+      "pdfPath": "reports/53308.pdf"
     },
     {
       "id": 53142,
@@ -650643,7 +650653,9 @@
           "village_name": "عمان"
         }
       },
-      "image": "images/53133.png"
+      "image": "images/53133.png",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da64hFITZimeP_ZOSteP6GaTPVtMakBWx9by6NhsioU8Hg",
+      "pdfPath": "reports/53133.pdf"
     },
     {
       "id": 53161,
@@ -655462,5 +655474,5 @@
       "lastSeenInListingAt": "2026-09-08T07:21:44Z"
     }
   ],
-  "lastRunAt": "2026-09-09 23:55:06"
+  "lastRunAt": "2026-09-10 05:42:28"
 }
