@@ -129275,7 +129275,9 @@
           "village_id": 108,
           "village_name": "مليح"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da69c-58zQbf-QQRYLqzvrTWbyU3ATJeRAGmvULbtaSKdw",
+      "pdfPath": "reports/50512.pdf"
     },
     {
       "id": 50650,
@@ -661914,7 +661916,6 @@
       "newspaperIssue": "20263",
       "publishedAt": "16/08/2026",
       "endDate": "2026-09-15 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53229",
       "details": {
@@ -661946,7 +661947,8 @@
         "village": 1311,
         "block": 1,
         "plot": 5516
-      }
+      },
+      "image": "images/53229.jpg"
     },
     {
       "id": 48638,
@@ -675221,7 +675223,6 @@
       "newspaperIssue": "7876",
       "publishedAt": "16/08/2026",
       "endDate": "2026-09-15 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53162",
       "details": {
@@ -675381,7 +675382,8 @@
           "village_id": 376,
           "village_name": "مزرعة قصرالحلابات"
         }
-      }
+      },
+      "image": "images/53162.jpg"
     },
     {
       "id": 53237,
@@ -675537,7 +675539,6 @@
       "newspaperIssue": "20263",
       "publishedAt": "16/08/2026",
       "endDate": "2026-09-15 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=49151",
       "details": {
@@ -675641,7 +675642,8 @@
           "village_id": 74,
           "village_name": "العاليه"
         }
-      }
+      },
+      "image": "images/49151.jpg"
     },
     {
       "id": 49153,
@@ -675972,7 +675974,6 @@
       "newspaperIssue": "21185",
       "publishedAt": "17/08/2026",
       "endDate": "2026-09-16 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53172",
       "details": {
@@ -676004,7 +676005,8 @@
         "village": 200,
         "block": 3,
         "plot": 716
-      }
+      },
+      "image": "images/53172.jpg"
     },
     {
       "id": 53173,
@@ -676137,7 +676139,6 @@
       "newspaperIssue": "20264",
       "publishedAt": "17/08/2026",
       "endDate": "2026-09-16 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53215",
       "details": {
@@ -676265,8 +676266,9 @@
           "village_id": 149,
           "village_name": "سالم"
         }
-      }
+      },
+      "image": "images/53215.jpg"
     }
   ],
-  "lastRunAt": "2026-09-11 21:33:20"
+  "lastRunAt": "2026-09-11 23:42:26"
 }
