@@ -660930,7 +660930,6 @@
       "newspaperIssue": "21180",
       "publishedAt": "12/08/2026",
       "endDate": "2026-09-13 15:00:00",
-      "image": "",
       "notes": "حصص المحكوم عليه البالغة (4) حصص من اصل (12) حصة في قطعة الارض رقم 94 حوض 14 ام عليا من اراضي الفحيص التابعة لمديرية اراضي الساط مساحتها 14817 متر قرب مركز صحي الفحيص وهي خالية من الابنية والانشاءات تم تقدير قيمة حصص المحكوم عليه بمبلغ 271645 دينار كما ورد في تقرير الخبرة .",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53079",
       "details": {
@@ -661206,7 +661205,8 @@
           "village_id": 395,
           "village_name": "الفحيص"
         }
-      }
+      },
+      "image": "images/53079.jpg"
     },
     {
       "id": 46642,
@@ -661519,7 +661519,6 @@
       "newspaperIssue": "2026,20263",
       "publishedAt": "16/08/2026",
       "endDate": "2026-09-15 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53220",
       "details": {
@@ -661629,7 +661628,8 @@
           "village_id": 504,
           "village_name": "الدامخي"
         }
-      }
+      },
+      "image": "images/53220.jpg"
     },
     {
       "id": 53222,
@@ -676268,5 +676268,5 @@
       }
     }
   ],
-  "lastRunAt": "2026-09-11 19:12:19"
+  "lastRunAt": "2026-09-11 21:33:20"
 }
