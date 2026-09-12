@@ -570164,7 +570164,9 @@
           "village_name": "ام قصير و المقابلين"
         }
       },
-      "image": "images/52659.jpg"
+      "image": "images/52659.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4RR9cgCTZ08VZtmn4nOFyMp83S-032v8PER7Ysyaf7yg",
+      "pdfPath": "reports/52659.pdf"
     },
     {
       "id": 52671,
@@ -581583,7 +581585,9 @@
           "village_id": 131,
           "village_name": "ابو علندا"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4fw4GRtmVba7TmRkWZ3lYk900uhfnGV5lwnVkEeZjmKQ",
+      "pdfPath": "reports/52742.pdf"
     },
     {
       "id": 52745,
@@ -655035,7 +655039,9 @@
         "block": 10,
         "plot": 314
       },
-      "image": "images/53182.jpg"
+      "image": "images/53182.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4jCsyKUxUydceoTtjr_eL03J8gPx04Q8DvR3XmedKd2A",
+      "pdfPath": "reports/53182.pdf"
     },
     {
       "id": 53183,
@@ -658865,7 +658871,9 @@
           "village_id": 582,
           "village_name": "الهاشميه الجنوبيه"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5ZEYAewrRpXPR_IcAMXow-BCJvKnSPvY994gAT6poRRQ",
+      "pdfPath": "reports/53102.pdf"
     },
     {
       "id": 53054,
@@ -658920,7 +658928,9 @@
         "block": 2,
         "plot": 1105
       },
-      "image": "images/53054.jpg"
+      "image": "images/53054.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da443KzyOeIXcDwcWGgbz-5pK35EaCtrvlT2U-L-TEjXvg",
+      "pdfPath": "reports/53054.pdf"
     },
     {
       "id": 53072,
@@ -658975,7 +658985,9 @@
         "village": 109,
         "block": 5,
         "plot": 457
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4X0YlIgMrzK56IAV_k6goy0T_0JOD4tEIICOMp_J_ZKw",
+      "pdfPath": "reports/53072.pdf"
     },
     {
       "id": 53100,
@@ -659322,7 +659334,9 @@
           "village_id": 239,
           "village_name": "الكفير"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4baHCIIIfiUoZKSCNJHzPg-mAaigZtTk257lYdnD7deA",
+      "pdfPath": "reports/53131.pdf"
     },
     {
       "id": 53132,
@@ -659541,7 +659555,9 @@
           "village_id": 239,
           "village_name": "الكفير"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7xKso585r1w4ptonb03rlCqX5wYT3GTHH-iq9pOTZNuw",
+      "pdfPath": "reports/53132.pdf"
     },
     {
       "id": 53166,
@@ -660412,7 +660428,9 @@
           "village_name": "الهاشميه الجنوبيه"
         }
       },
-      "image": "images/53102.jpg"
+      "image": "images/53102.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5ZEYAewrRpXPR_IcAMXow-BCJvKnSPvY994gAT6poRRQ",
+      "pdfPath": "reports/53102.pdf"
     },
     {
       "id": 53054,
@@ -676270,5 +676288,5 @@
       "image": "images/53215.jpg"
     }
   ],
-  "lastRunAt": "2026-09-12 05:29:33"
+  "lastRunAt": "2026-09-12 11:36:34"
 }
