@@ -139375,7 +139375,9 @@
           "village_id": 131,
           "village_name": "ابو علندا"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7trOTx5iIucV1jjxZep0R9zxLiRJzybVI2vtVmzc2svg",
+      "pdfPath": "reports/30977.pdf"
     },
     {
       "id": 33915,
@@ -676288,5 +676290,5 @@
       "image": "images/53215.jpg"
     }
   ],
-  "lastRunAt": "2026-09-12 11:36:34"
+  "lastRunAt": "2026-09-12 18:13:21"
 }
