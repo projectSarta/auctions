@@ -554931,7 +554931,9 @@
           "village_name": "مؤته"
         }
       },
-      "image": "images/46498.jpg"
+      "image": "images/46498.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da707thAIZRVrtXh2eGClJU8qQs_0_cNd6lOmCshltAUbg",
+      "pdfPath": "reports/46498.pdf"
     },
     {
       "id": 52667,
@@ -661540,7 +661542,9 @@
           "village_id": 504,
           "village_name": "الدامخي"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6bGA03zHol8cXHj9Fh1gEom7832dGKtqaXN6Y1jfRjWA",
+      "pdfPath": "reports/53236.pdf"
     },
     {
       "id": 53220,
@@ -675425,7 +675429,9 @@
           "village_name": "مزرعة قصرالحلابات"
         }
       },
-      "image": "images/53162.jpg"
+      "image": "images/53162.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4w_RC1W0brFVBD3CmOqiq_Llmf1ksCHx7PZ2KTRwWTNg",
+      "pdfPath": "reports/53162.pdf"
     },
     {
       "id": 53237,
@@ -676318,5 +676324,5 @@
       "pdfPath": "reports/53215.pdf"
     }
   ],
-  "lastRunAt": "2026-09-13 06:39:42"
+  "lastRunAt": "2026-09-13 12:37:52"
 }
