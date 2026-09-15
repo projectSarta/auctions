@@ -566567,7 +566567,9 @@
           "village_id": 68,
           "village_name": "مادبا"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5GOOhv7g0ljO2QZ1UBxYsglvKf-Ox7g2OC5ma7qXGTlw",
+      "pdfPath": "reports/52822.pdf"
     },
     {
       "id": 52860,
@@ -717823,7 +717825,6 @@
       "newspaperIssue": "7901",
       "publishedAt": "10/09/2026",
       "endDate": "2026-09-15 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=53708",
       "details": {
@@ -717852,7 +717853,8 @@
         "تاريخ النشر": "10/09/2026"
       },
       "firstSeenAt": "2026-09-14T15:09:26Z",
-      "lastSeenInListingAt": "2026-09-14T15:09:26Z"
+      "lastSeenInListingAt": "2026-09-14T15:09:26Z",
+      "image": "images/53708.jpg"
     },
     {
       "id": 53702,
@@ -718291,7 +718293,6 @@
       "newspaperIssue": "20284",
       "publishedAt": "06/09/2026",
       "endDate": "2026-09-27 14:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=53693",
       "details": {
@@ -718320,7 +718321,8 @@
         "تاريخ النشر": "06/09/2026"
       },
       "firstSeenAt": "2026-09-14T15:09:26Z",
-      "lastSeenInListingAt": "2026-09-14T15:09:26Z"
+      "lastSeenInListingAt": "2026-09-14T15:09:26Z",
+      "image": "images/53693.jpg"
     },
     {
       "id": 53714,
@@ -718583,5 +718585,5 @@
       "image": "images/53706.jpg"
     }
   ],
-  "lastRunAt": "2026-09-15 00:23:12"
+  "lastRunAt": "2026-09-15 05:38:25"
 }
