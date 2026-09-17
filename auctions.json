@@ -641831,7 +641831,9 @@
           "village_name": "ناعور"
         }
       },
-      "announcementSerial": 4
+      "announcementSerial": 4,
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6ftwNoQsj24wAxk8Y6gbm9yh0ZZPTFbxV8p--4qVrd-w",
+      "pdfPath": "reports/26721.pdf"
     },
     {
       "id": 53421,
@@ -717724,7 +717726,9 @@
         "village": 383,
         "block": 3,
         "plot": 159
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7d4fRBlqC8uHt4Gf6GEQCxoeGL6kV_JEEHQ1Zq3LjpIA",
+      "pdfPath": "reports/43356.pdf"
     },
     {
       "id": 53721,
@@ -719386,5 +719390,5 @@
       }
     }
   ],
-  "lastRunAt": "2026-09-16 19:15:11"
+  "lastRunAt": "2026-09-17 00:03:08"
 }
