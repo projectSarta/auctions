@@ -132540,7 +132540,9 @@
           "village_name": "السلط"
         }
       },
-      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4R6TycRpog1-D-ihMEWvZXw0XiZKnG7m76MLIyAajHE4"
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4R6TycRpog1-D-ihMEWvZXw0XiZKnG7m76MLIyAajHE4",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4Bylc9dsJ6SredHjxHYv1KO3pKxLtVghjrFdW70WO7tQ",
+      "pdfPath": "reports/49673.pdf"
     },
     {
       "id": 50561,
@@ -546407,7 +546409,9 @@
         }
       },
       "image": "images/52715.jpg",
-      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4JZYMObIna-lP-p62jqpU5IJQ8tAPu741gRMDk3Znghw"
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4JZYMObIna-lP-p62jqpU5IJQ8tAPu741gRMDk3Znghw",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5ug4VsWar_6oBDmG3L348wnZ2kLnIsbZQsqKJTNVr8Cg",
+      "pdfPath": "reports/52715.pdf"
     },
     {
       "id": 52717,
@@ -691391,7 +691395,9 @@
           "village_name": "الرمثا"
         }
       },
-      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4CkM5EXnumpg2LidwGg7wJY229t5vH6PGaGVbtaZoT7E"
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4CkM5EXnumpg2LidwGg7wJY229t5vH6PGaGVbtaZoT7E",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5eToEK45nuRIg-X1GW86Lu7jqm0YpSw-ffXqblhKxx2w",
+      "pdfPath": "reports/53389.pdf"
     },
     {
       "id": 53439,
@@ -698448,5 +698454,5 @@
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfbI69KPKhxL0S2nq60ZEp94e1Jln6H2eEu_JXLHcAljjAdPDPRQ5W93US9E4BPiRiwArWXpR8aDIoo8LawVuueI"
     }
   ],
-  "lastRunAt": "2026-09-20 21:13:21"
+  "lastRunAt": "2026-09-20 23:56:31"
 }
