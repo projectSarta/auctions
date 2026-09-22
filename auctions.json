@@ -692912,7 +692912,9 @@
           "village_name": "تلاع العلي"
         }
       },
-      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4toKeryTRPVGbD2U1CsFexMWuKrSFIu2n662CFHpMjU8"
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4toKeryTRPVGbD2U1CsFexMWuKrSFIu2n662CFHpMjU8",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da47_fVzMR92VvUFA3AFbyGD2SHdsO2UwL-C49AMkDztYg",
+      "pdfPath": "reports/40291.pdf"
     },
     {
       "id": 53329,
@@ -698793,7 +698795,8 @@
       },
       "firstSeenAt": "2026-09-21T13:34:21Z",
       "lastSeenInListingAt": "2026-09-21T20:17:53Z",
-      "image": "images/53901.jpg"
+      "image": "images/53901.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfbI69KPKhxL0S2nq60ZEp94e1Jln6H2eEu_JXLHcAljjsCMOQD5zJ0IlopAl_M1RIKO-Cnp9I99PQZOc5rEWrEs"
     },
     {
       "id": 53900,
@@ -698848,5 +698851,5 @@
       "image": "images/53900.jpg"
     }
   ],
-  "lastRunAt": "2026-09-22 00:27:44"
+  "lastRunAt": "2026-09-22 05:41:19"
 }
