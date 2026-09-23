@@ -1,7 +1,7 @@
 {
-  "scrapedAt": "2026-09-23 05:33:30",
+  "scrapedAt": "2026-09-23 12:32:12",
   "source": "https://auctions.moj.gov.jo/index.aspx",
-  "totalScraped": 4460,
+  "totalScraped": 4471,
   "pageLimit": 0,
   "inProgress": true,
   "categories": [
@@ -13,7 +13,7 @@
     {
       "token": "4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE",
       "name": "أرض/ مجمع",
-      "totalCount": 1295
+      "totalCount": 1300
     },
     {
       "token": "4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc",
@@ -23,12 +23,12 @@
     {
       "token": "4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu05vlj_v_JwN7CVz9XmLAnSY",
       "name": "أُخرى",
-      "totalCount": 121
+      "totalCount": 124
     },
     {
       "token": "4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY",
       "name": "مركبة",
-      "totalCount": 321
+      "totalCount": 328
     }
   ],
   "auctions": [
@@ -6238,18 +6238,18 @@
     {
       "id": 24030,
       "category": "أرض/ مجمع",
-      "header": "رقم المزاد :7-11-662-2022-سجل عام أرض/ مجمع - 2026/07/22 تنفيذ سحاب",
+      "header": "رقم المزاد :(24030)/ 7-11-662-2022-سجل عام أرض/ مجمع - 2026/09/15 تنفيذ سحاب",
       "court": "تنفيذ سحاب",
       "caseNumber": "ا 7-11-662-2022-سجل عام",
       "status": "قيد التنفيذ",
-      "announcement": "اعلان احالة مؤقتة",
-      "announcementStart": "22/07/2026 00:00:00",
-      "announcementEnd": "05/08/2026 15:00:00",
+      "announcement": "اعلان احالة قطعية",
+      "announcementStart": "15/09/2026 00:00:00",
+      "announcementEnd": "24/09/2026 15:00:00",
       "startingAmount": "27020",
       "estimatedValue": "54040",
-      "currentAmount": "27200",
+      "currentAmount": "43400",
       "minIncrement": "27020 دينار اردني",
-      "numBids": "1",
+      "numBids": "63",
       "newspaper": "جريدة الدستور",
       "newspaperIssue": "21059",
       "publishedAt": "05/04/2026",
@@ -6280,7 +6280,7 @@
       },
       "image": "images/24030.jpg",
       "caseId": 12483004,
-      "lastSeenInListingAt": "2026-09-23T05:26:22Z",
+      "lastSeenInListingAt": "2026-09-23T12:32:11Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6SApFvTm_Mc5rLJXLZNSL0f1_3mwbZfR3IB8ism2tLaQ",
       "pdfPath": "reports/24030.pdf",
       "aradiPlot": {
@@ -6859,7 +6859,8 @@
           "village_name": "سحاب"
         }
       },
-      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4HBPL3wB6jOCz6wSuTTkZ_svdkLET3MabmRsZhNcBLL4"
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4HBPL3wB6jOCz6wSuTTkZ_svdkLET3MabmRsZhNcBLL4",
+      "announcementSerial": 7
     },
     {
       "id": 42138,
@@ -18793,7 +18794,7 @@
         "تاريخ النشر": "23/04/2026"
       },
       "image": "images/50513.jpg",
-      "lastSeenInListingAt": "2026-09-23T05:26:22Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
       "caseId": 15655793,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6MsdONAPOWgEZ9LB_Rr3dZYlS0tmX_VgxQ_DVpeDuYHQ",
       "pdfPath": "reports/50513.pdf",
@@ -39610,7 +39611,7 @@
       "newspaper": "جريدة الغد",
       "newspaperIssue": "7757",
       "publishedAt": "12/04/2026",
-      "endDate": "2026-08-30 15:00:00",
+      "endDate": "2026-09-24 15:00:00",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=50239",
       "details": {
@@ -39642,7 +39643,7 @@
       "image": "images/50239.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7Tawej00M7lEB7_ADis2jJMywtiepfJoV2zhIDHumhzw",
       "pdfPath": "reports/50239.pdf",
-      "lastSeenInListingAt": "2026-08-20T16:25:25Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
       "aradiPlot": {
         "status": "ok",
         "village": 119,
@@ -90036,7 +90037,7 @@
       "newspaper": "جريدة الدستور",
       "newspaperIssue": "2026,21035",
       "publishedAt": "08/03/2026",
-      "endDate": "2026-07-21 15:00:00",
+      "endDate": "2026-09-24 15:00:00",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=46432",
       "details": {
@@ -90065,9 +90066,118 @@
         "تاريخ النشر": "08/03/2026"
       },
       "image": "images/46432.jpg",
-      "lastSeenInListingAt": "2026-07-21T04:15:00Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
       "caseId": 13140048,
-      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4aRTZxoYW9T--tJBpF8QRvtcSuyZGDNjmwvrYNqkSUBg"
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4aRTZxoYW9T--tJBpF8QRvtcSuyZGDNjmwvrYNqkSUBg",
+      "aradiPlot": {
+        "status": "ok",
+        "village": 500,
+        "block": 22,
+        "plot": 49,
+        "geometry": {
+          "coordinates": [
+            [
+              [
+                35.70156526345368,
+                31.176602082293424
+              ],
+              [
+                35.7015491079116,
+                31.176464714733708
+              ],
+              [
+                35.70154184025904,
+                31.17645906077302
+              ],
+              [
+                35.701371379797465,
+                31.17631488860208
+              ],
+              [
+                35.70135433106481,
+                31.176301157012528
+              ],
+              [
+                35.70141086891544,
+                31.176599710959522
+              ],
+              [
+                35.70142350482673,
+                31.17671235640976
+              ],
+              [
+                35.701483806023134,
+                31.176588411756327
+              ],
+              [
+                35.70156526345368,
+                31.176602082293424
+              ]
+            ]
+          ],
+          "type": "Polygon"
+        },
+        "properties": {
+          "area": 404.53967551,
+          "block_id": 22,
+          "block_name": "الثلاجة",
+          "department_id": 27,
+          "department_name": "اراضي الكرك",
+          "district_id": 6,
+          "district_name": "الكرك",
+          "dls_key": "050002200000049",
+          "perimeter": 110.15936945407701,
+          "plot_id": 49,
+          "prices": [
+            [
+              "سكني",
+              "أ",
+              "مميز",
+              7
+            ],
+            [
+              "سكني",
+              "أ",
+              "جيد",
+              7
+            ],
+            [
+              "تجاري",
+              "معارض",
+              "مميز",
+              15
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ميري",
+              "جيد",
+              2
+            ],
+            [
+              "تجاري",
+              "تجاري طولي",
+              "مميز",
+              15
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ملك",
+              "جيد",
+              3.5
+            ],
+            [
+              "تجاري",
+              "مركزي",
+              "مميز",
+              15
+            ]
+          ],
+          "type": "plot",
+          "village_id": 500,
+          "village_name": "الكرك"
+        }
+      },
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPr_Py7YptCP_uhGTZ4oiQqtlLKKaJRmFmwti-hZQDusP4"
     },
     {
       "id": 46274,
@@ -90087,7 +90197,7 @@
       "newspaper": "جريدة الدستور",
       "newspaperIssue": "2026,21035",
       "publishedAt": "08/03/2026",
-      "endDate": "2026-07-21 15:00:00",
+      "endDate": "2026-09-24 15:00:00",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=46274",
       "details": {
@@ -90116,9 +90226,117 @@
         "تاريخ النشر": "08/03/2026"
       },
       "image": "images/46274.jpg",
-      "lastSeenInListingAt": "2026-07-21T04:15:00Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
       "caseId": 13140048,
-      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6sn5jmewkABwrsSV5Vy5GN-soKpvUDe3FpEpI4f0ecSw"
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6sn5jmewkABwrsSV5Vy5GN-soKpvUDe3FpEpI4f0ecSw",
+      "aradiPlot": {
+        "status": "ok",
+        "village": 500,
+        "block": 22,
+        "plot": 49,
+        "geometry": {
+          "coordinates": [
+            [
+              [
+                35.70156526345368,
+                31.176602082293424
+              ],
+              [
+                35.7015491079116,
+                31.176464714733708
+              ],
+              [
+                35.70154184025904,
+                31.17645906077302
+              ],
+              [
+                35.701371379797465,
+                31.17631488860208
+              ],
+              [
+                35.70135433106481,
+                31.176301157012528
+              ],
+              [
+                35.70141086891544,
+                31.176599710959522
+              ],
+              [
+                35.70142350482673,
+                31.17671235640976
+              ],
+              [
+                35.701483806023134,
+                31.176588411756327
+              ],
+              [
+                35.70156526345368,
+                31.176602082293424
+              ]
+            ]
+          ],
+          "type": "Polygon"
+        },
+        "properties": {
+          "area": 404.53967551,
+          "block_id": 22,
+          "block_name": "الثلاجة",
+          "department_id": 27,
+          "department_name": "اراضي الكرك",
+          "district_id": 6,
+          "district_name": "الكرك",
+          "dls_key": "050002200000049",
+          "perimeter": 110.15936945407701,
+          "plot_id": 49,
+          "prices": [
+            [
+              "سكني",
+              "أ",
+              "مميز",
+              7
+            ],
+            [
+              "سكني",
+              "أ",
+              "جيد",
+              7
+            ],
+            [
+              "تجاري",
+              "معارض",
+              "مميز",
+              15
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ميري",
+              "جيد",
+              2
+            ],
+            [
+              "تجاري",
+              "تجاري طولي",
+              "مميز",
+              15
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ملك",
+              "جيد",
+              3.5
+            ],
+            [
+              "تجاري",
+              "مركزي",
+              "مميز",
+              15
+            ]
+          ],
+          "type": "plot",
+          "village_id": 500,
+          "village_name": "الكرك"
+        }
+      }
     },
     {
       "id": 45041,
@@ -90433,7 +90651,7 @@
       "newspaper": "جريدة الرأي",
       "newspaperIssue": "20093",
       "publishedAt": "17/02/2026",
-      "endDate": "2026-03-19 15:00:00",
+      "endDate": "2026-09-24 15:00:00",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=47533",
       "details": {
@@ -90461,7 +90679,121 @@
         "العدد": "20093",
         "تاريخ النشر": "17/02/2026"
       },
-      "image": "images/47533.jpg"
+      "image": "images/47533.jpg",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
+      "aradiPlot": {
+        "status": "ok",
+        "village": 309,
+        "block": 11,
+        "plot": 199,
+        "geometry": {
+          "coordinates": [
+            [
+              [
+                35.78396525765906,
+                32.67694054294693
+              ],
+              [
+                35.78382091726847,
+                32.67703402993973
+              ],
+              [
+                35.78391194097037,
+                32.677145455581446
+              ],
+              [
+                35.78404812712667,
+                32.67705723502688
+              ],
+              [
+                35.78398669820357,
+                32.67697203831941
+              ],
+              [
+                35.78396871891927,
+                32.676945070589916
+              ],
+              [
+                35.78396525765906,
+                32.67694054294693
+              ]
+            ]
+          ],
+          "type": "Polygon"
+        },
+        "properties": {
+          "area": 248.087317355,
+          "block_id": 11,
+          "block_name": "البلد",
+          "department_id": 15,
+          "department_name": "اراضي بني كنانة",
+          "district_id": 2,
+          "district_name": "اربد",
+          "dls_key": "030901100100199",
+          "perimeter": 63.260490295274295,
+          "plot_id": 199,
+          "prices": [
+            [
+              "سكني",
+              "شعبي",
+              "مميز",
+              20
+            ],
+            [
+              "سكني",
+              "شعبي",
+              "جيد",
+              17
+            ],
+            [
+              "سكني",
+              "شعبي",
+              "ضعيف",
+              15
+            ],
+            [
+              "تجاري",
+              "مركزي",
+              "مميز",
+              12
+            ],
+            [
+              "تجاري",
+              "تجاري طولي",
+              "ضعيف",
+              15
+            ],
+            [
+              "تجاري",
+              "مركزي",
+              "ضعيف",
+              5
+            ],
+            [
+              "تجاري",
+              "تجاري طولي",
+              "مميز",
+              25
+            ],
+            [
+              "تجاري",
+              "تجاري طولي",
+              "جيد",
+              20
+            ],
+            [
+              "تجاري",
+              "مركزي",
+              "جيد",
+              8
+            ]
+          ],
+          "type": "plot",
+          "village_id": 309,
+          "village_name": "سمر"
+        }
+      },
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrcsaZJOUqIHlIX_LhqpJLqTZigbx4CBXFOzWdhlIPPwo"
     },
     {
       "id": 44067,
@@ -121116,18 +121448,18 @@
     {
       "id": 50301,
       "category": "أرض/ مجمع",
-      "header": "رقم المزاد :17-11-1183-2024-سجل عام أرض/ مجمع - 2026/07/09 تنفيذ دير علا",
+      "header": "رقم المزاد :(50301)/ 17-11-1183-2024-سجل عام أرض/ مجمع - 2026/09/15 تنفيذ دير علا",
       "court": "تنفيذ دير علا",
       "caseNumber": "ا 17-11-1183-2024-سجل عام",
       "status": "قيد التنفيذ",
-      "announcement": "اعلان فرق شاسع",
-      "announcementStart": "09/07/2026 08:00:00",
-      "announcementEnd": "07/08/2026 15:00:00",
+      "announcement": "اعلان احالة قطعية",
+      "announcementStart": "15/09/2026 08:00:00",
+      "announcementEnd": "24/09/2026 15:00:00",
       "startingAmount": "23067.75",
       "estimatedValue": "46136",
-      "currentAmount": "23068",
+      "currentAmount": "30000",
       "minIncrement": "200 دينار اردني",
-      "numBids": "1",
+      "numBids": "2",
       "newspaper": "جريدة الرأي",
       "newspaperIssue": "20144",
       "publishedAt": "13/04/2026",
@@ -121159,7 +121491,7 @@
       "caseId": 14769095,
       "image": "images/50301.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da60zl4OE3pW0rACx1N8IIwo3wDElq99PaRyPDv0eVhaIQ",
-      "lastSeenInListingAt": "2026-09-23T05:26:22Z",
+      "lastSeenInListingAt": "2026-09-23T12:32:11Z",
       "aradiPlot": {
         "status": "ok",
         "village": 303,
@@ -121240,7 +121572,8 @@
           "village_name": "غور البلاونه"
         }
       },
-      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa47Ttj_SrQA4v03JHrBQ-RaIGr71mhfTEEU9ZRzRF4MmU"
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa47Ttj_SrQA4v03JHrBQ-RaIGr71mhfTEEU9ZRzRF4MmU",
+      "announcementSerial": 4
     },
     {
       "id": 50298,
@@ -132298,18 +132631,18 @@
     {
       "id": 49673,
       "category": "أرض/ مجمع",
-      "header": "رقم المزاد :11-11-375-2024-سجل عام أرض/ مجمع - 2026/06/22 تنفيذ السلط",
+      "header": "رقم المزاد :(49673)/ 11-11-375-2024-سجل عام أرض/ مجمع - 2026/09/10 تنفيذ السلط",
       "court": "تنفيذ السلط",
       "caseNumber": "ا 11-11-375-2024-سجل عام",
       "status": "قيد التنفيذ",
-      "announcement": "اعلان 30 يوم",
-      "announcementStart": "22/06/2026 08:00:00",
-      "announcementEnd": "21/07/2026 15:00:00",
+      "announcement": "اعلان احالة مؤقتة",
+      "announcementStart": "10/09/2026 00:00:00",
+      "announcementEnd": "24/09/2026 15:00:00",
       "startingAmount": "23875",
       "estimatedValue": "47750",
-      "currentAmount": "0",
+      "currentAmount": "23875",
       "minIncrement": "200 دينار اردني",
-      "numBids": "0",
+      "numBids": "1",
       "newspaper": "جريدة الدستور",
       "newspaperIssue": "21073",
       "publishedAt": "19/04/2026",
@@ -132340,7 +132673,7 @@
       },
       "caseId": 14548454,
       "image": "images/49673.jpg",
-      "lastSeenInListingAt": "2026-09-23T05:26:22Z",
+      "lastSeenInListingAt": "2026-09-23T12:32:11Z",
       "aradiPlot": {
         "status": "ok",
         "village": 392,
@@ -132547,7 +132880,8 @@
       },
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4R6TycRpog1-D-ihMEWvZXw0XiZKnG7m76MLIyAajHE4",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4Bylc9dsJ6SredHjxHYv1KO3pKxLtVghjrFdW70WO7tQ",
-      "pdfPath": "reports/49673.pdf"
+      "pdfPath": "reports/49673.pdf",
+      "announcementSerial": 4
     },
     {
       "id": 50561,
@@ -224669,18 +225003,18 @@
       "id": 49941,
       "caseId": 14146967,
       "category": "أرض/ مجمع",
-      "header": "رقم المزاد :9-11-6-2024-انابات أرض/ مجمع - 2026/05/14 تنفيذ الجيزة",
+      "header": "رقم المزاد :(49941)/ 9-11-6-2024-انابات أرض/ مجمع - 2026/09/10 تنفيذ الجيزة",
       "court": "تنفيذ الجيزة",
       "caseNumber": "ا 9-11-6-2024-انابات",
       "status": "قيد التنفيذ",
-      "announcement": "الاعلان الاول",
-      "announcementStart": "14/05/2026 08:00:00",
-      "announcementEnd": "14/06/2026 15:00:00",
+      "announcement": "اعلان احالة مؤقتة",
+      "announcementStart": "10/09/2026 08:00:00",
+      "announcementEnd": "24/09/2026 15:00:00",
       "startingAmount": "26827.6250",
       "estimatedValue": "53655",
-      "currentAmount": "0",
+      "currentAmount": "26828",
       "minIncrement": "200 دينار اردني",
-      "numBids": "0",
+      "numBids": "1",
       "newspaper": "جريدة الرأي",
       "newspaperIssue": "20174",
       "publishedAt": "13/05/2026",
@@ -224713,7 +225047,7 @@
       "image": "images/49941.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6yPsSGJX80lx4VDjIkbYrfmx_n5VZiYOIbqGZidE4gZQ",
       "pdfPath": "reports/49941.pdf",
-      "lastSeenInListingAt": "2026-09-23T05:26:22Z",
+      "lastSeenInListingAt": "2026-09-23T12:32:11Z",
       "aradiPlot": {
         "status": "ok",
         "village": 34,
@@ -225292,7 +225626,8 @@
           "village_name": "ام العمد"
         }
       },
-      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4TzLodoY-aENWiLfDWA7VKvYHBpp9ICs7XkorZ02rb-U"
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4TzLodoY-aENWiLfDWA7VKvYHBpp9ICs7XkorZ02rb-U",
+      "announcementSerial": 4
     },
     {
       "id": 44694,
@@ -243930,7 +244265,7 @@
       "firstSeenAt": "2026-06-01T14:00:08Z",
       "image": "images/51327.png",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7fMM0FXoDlSxfwI7b3zG-fvJZTguDxySTP6CeasIM-kA",
-      "lastSeenInListingAt": "2026-09-23T05:33:24Z",
+      "lastSeenInListingAt": "2026-09-23T12:32:06Z",
       "announcementSerial": 1
     },
     {
@@ -251971,7 +252306,7 @@
       "firstSeenAt": "2026-06-13T20:20:02Z",
       "image": "images/51608.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5RO_mrlChyOMROXgyz64ElxUYqBaxkebL2cAoN2HUgqw",
-      "lastSeenInListingAt": "2026-09-23T05:33:24Z",
+      "lastSeenInListingAt": "2026-09-23T12:32:06Z",
       "announcementSerial": 2
     },
     {
@@ -252651,7 +252986,7 @@
       "firstSeenAt": "2026-06-14T20:28:40Z",
       "image": "images/47895.png",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6suhR8aHVqmkF7na9nctuzowdn9hj8vapKflQejiW9DQ",
-      "lastSeenInListingAt": "2026-09-14T15:09:26Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
       "aradiPlot": {
         "status": "ok",
         "village": 129,
@@ -268638,7 +268973,7 @@
       },
       "firstSeenAt": "2026-06-29T06:10:02Z",
       "image": "images/51965.jpg",
-      "lastSeenInListingAt": "2026-09-23T05:26:22Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6F3Al86sOcTbteHKo3KFIz2oDVDnPZ9zGDJtoAaShGcA",
       "pdfPath": "reports/51965.pdf",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJT-QIDOFMNK5aMGvLjAey8bNFHWHMYttu9_8vYyPUY4k"
@@ -269801,7 +270136,7 @@
         "تاريخ النشر": "04/06/2026"
       },
       "firstSeenAt": "2026-06-30T06:24:17Z",
-      "lastSeenInListingAt": "2026-09-14T15:09:26Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
       "image": "images/51449.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7mxZEmy49zNi1zqF8TZwuWNjjMxJSE4gSeQRZ-ZIeVQA",
       "aradiPlot": {
@@ -275313,7 +275648,7 @@
       "newspaper": "جريدة الغد",
       "newspaperIssue": "7808",
       "publishedAt": "09/06/2026",
-      "endDate": "2026-09-03 15:00:00",
+      "endDate": "2026-09-24 15:00:00",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=51569",
       "details": {
@@ -275342,7 +275677,7 @@
         "تاريخ النشر": "09/06/2026"
       },
       "firstSeenAt": "2026-07-01T07:50:48Z",
-      "lastSeenInListingAt": "2026-09-01T18:59:47Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
       "image": "images/51569.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -275429,7 +275764,8 @@
           "village_id": 119,
           "village_name": "تلاع العلي"
         }
-      }
+      },
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrmwZGnA9rxsK5a7cPQNrbGOmf_GJ4y6r4Fs4fFhizxTU"
     },
     {
       "id": 45347,
@@ -301141,7 +301477,7 @@
       "newspaper": "جريدة الرأي",
       "newspaperIssue": "20204",
       "publishedAt": "18/06/2026",
-      "endDate": "2026-08-18 15:00:00",
+      "endDate": "2026-09-24 15:00:00",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=51855",
       "details": {
@@ -301170,7 +301506,7 @@
         "تاريخ النشر": "18/06/2026"
       },
       "firstSeenAt": "2026-07-07T07:50:20Z",
-      "lastSeenInListingAt": "2026-08-18T07:32:40Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
       "image": "images/51855.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7A2fE7f66iHMvirFXhj0LhUSab6J76RjY0cCMHut1iLg",
       "pdfPath": "reports/51855.pdf",
@@ -310069,18 +310405,18 @@
       "id": 51692,
       "caseId": 15831985,
       "category": "أرض/ مجمع",
-      "header": "رقم المزاد :14-11-152-2026-سجل عام أرض/ مجمع - 2026/07/16 تنفيذ الشونة الجنوبية",
+      "header": "رقم المزاد :(51692)/ 14-11-152-2026-سجل عام أرض/ مجمع - 2026/09/16 تنفيذ الشونة الجنوبية",
       "court": "تنفيذ الشونة الجنوبية",
       "caseNumber": "ا 14-11-152-2026-سجل عام",
       "status": "قيد التنفيذ",
-      "announcement": "اعلان احالة مؤقتة",
-      "announcementStart": "16/07/2026 08:00:00",
-      "announcementEnd": "30/07/2026 15:00:00",
+      "announcement": "اعلان احالة قطعية",
+      "announcementStart": "16/09/2026 08:00:00",
+      "announcementEnd": "25/09/2026 15:00:00",
       "startingAmount": "73272",
       "estimatedValue": "146544",
-      "currentAmount": "73272",
+      "currentAmount": "869010",
       "minIncrement": "500 دينار اردني",
-      "numBids": "1",
+      "numBids": "12",
       "newspaper": "جريدة الدستور",
       "newspaperIssue": "21118",
       "publishedAt": "11/06/2026",
@@ -310110,7 +310446,7 @@
         "تاريخ النشر": "11/06/2026"
       },
       "firstSeenAt": "2026-07-07T08:41:52Z",
-      "lastSeenInListingAt": "2026-09-23T05:26:22Z",
+      "lastSeenInListingAt": "2026-09-23T12:32:11Z",
       "image": "images/51692.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7SCzzmkuYk0Sw7mtMi7eimW3XcVpsVhPiCkHafhuVWvg",
       "aradiPlot": {
@@ -310252,7 +310588,8 @@
           "village_id": 410,
           "village_name": "غور الرامة"
         }
-      }
+      },
+      "announcementSerial": 4
     },
     {
       "id": 51695,
@@ -313668,7 +314005,7 @@
       "newspaper": "جريدة الدستور",
       "newspaperIssue": "2026,21128",
       "publishedAt": "21/06/2026",
-      "endDate": "2026-07-21 15:00:00",
+      "endDate": "2026-09-24 15:00:00",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=44637",
       "details": {
@@ -313697,9 +314034,16 @@
         "تاريخ النشر": "21/06/2026"
       },
       "firstSeenAt": "2026-07-07T08:42:10Z",
-      "lastSeenInListingAt": "2026-07-21T04:15:00Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
       "image": "images/44637.jpg",
-      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5RIgKKM4VZBfcgBD5mqd-RoZKDdLY70Eu4JTF-AD1Hkg"
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5RIgKKM4VZBfcgBD5mqd-RoZKDdLY70Eu4JTF-AD1Hkg",
+      "aradiPlot": {
+        "status": "no-plot",
+        "village": 502,
+        "block": 17,
+        "plot": 26
+      },
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrJFhp0R6wocZaJsQTq43GZmXIGulHxL3gH9T6oer6mo8"
     },
     {
       "id": 51857,
@@ -341942,7 +342286,7 @@
         "تاريخ النشر": "06/07/2026"
       },
       "firstSeenAt": "2026-07-08T15:08:42Z",
-      "lastSeenInListingAt": "2026-09-23T05:33:24Z",
+      "lastSeenInListingAt": "2026-09-23T12:32:06Z",
       "image": "images/52301.png",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7eUj-BFUMux5Z9kvzJQcyWs5pZs96M0IZueLQX72aF9g",
       "announcementSerial": 1
@@ -341989,7 +342333,7 @@
         "تاريخ النشر": "06/07/2026"
       },
       "firstSeenAt": "2026-07-08T15:08:42Z",
-      "lastSeenInListingAt": "2026-09-23T05:33:24Z",
+      "lastSeenInListingAt": "2026-09-23T12:32:06Z",
       "image": "images/52300.png",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7b-pfQ3bbnllFJEIJYOPUC0PmTDuhSSch0hJh7yZUkVw",
       "pdfPath": "reports/52300.pdf",
@@ -342014,7 +342358,7 @@
       "newspaper": "جريدة الغد",
       "newspaperIssue": "7830",
       "publishedAt": "01/07/2026",
-      "endDate": "2026-08-30 15:00:00",
+      "endDate": "2026-09-24 15:00:00",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=51276",
       "details": {
@@ -342043,7 +342387,7 @@
         "تاريخ النشر": "01/07/2026"
       },
       "firstSeenAt": "2026-07-08T15:08:42Z",
-      "lastSeenInListingAt": "2026-08-27T14:56:34Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
       "image": "images/51276.png",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da762ajSPXy2cbo868DULJpwvJklSfhKlMo0cCC0lkH5eQ",
       "pdfPath": "reports/51276.pdf",
@@ -342186,7 +342530,8 @@
           "village_id": 129,
           "village_name": "طبربور"
         }
-      }
+      },
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrYpqn1sUkNH6U3N8ZmGkQw9cANfyRzjzzAA0os1t2WwY"
     },
     {
       "id": 52277,
@@ -369688,7 +370033,7 @@
         "تاريخ النشر": "14/07/2026"
       },
       "firstSeenAt": "2026-07-19T14:29:07Z",
-      "lastSeenInListingAt": "2026-09-23T05:33:24Z",
+      "lastSeenInListingAt": "2026-09-23T12:32:06Z",
       "image": "images/52560.png",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5-fPzEgrBlDRqe_i7PKxgYzenqPTd-UCyxUhu1jdtSGg",
       "pdfPath": "reports/52560.pdf",
@@ -501890,7 +502235,9 @@
         "village": 637,
         "block": 17,
         "plot": 103
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da709YJ4k7FZf4WekOgv1YYo_m6tmDxJ8bVWl7uyqD9KwA",
+      "pdfPath": "reports/52460.pdf"
     },
     {
       "id": 42503,
@@ -561384,7 +561731,9 @@
         "block": 13,
         "plot": 749
       },
-      "image": "images/52672.jpg"
+      "image": "images/52672.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4NVHmsHk75Xb7gPy6ZQbtXQIxgC75VxsLD4-wb4i5pQA",
+      "pdfPath": "reports/52672.pdf"
     },
     {
       "id": 52673,
@@ -561516,7 +561865,9 @@
           "village_id": 504,
           "village_name": "الدامخي"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5_EbdwkoUNkDXNlEcppxj15_vaBwL60v3gc4pnYH2yKw",
+      "pdfPath": "reports/52673.pdf"
     },
     {
       "id": 52674,
@@ -583941,7 +584292,7 @@
         "تاريخ النشر": "09/08/2026"
       },
       "firstSeenAt": "2026-08-23T19:20:38Z",
-      "lastSeenInListingAt": "2026-09-23T05:33:24Z",
+      "lastSeenInListingAt": "2026-09-23T12:32:06Z",
       "image": "images/53240.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4Wc4evVq_7Ifx9rfrwKzc3oCIfsiI3a5CjDTwopay8uQ",
       "pdfPath": "reports/53240.pdf",
@@ -594963,7 +595314,9 @@
           "village_name": "الدامخي"
         }
       },
-      "image": "images/52916.jpg"
+      "image": "images/52916.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7Kfie1EREldl3ejFiYb9PusXR4bzoznHCbw0oZwMsxsQ",
+      "pdfPath": "reports/52916.pdf"
     },
     {
       "id": 52919,
@@ -595091,7 +595444,9 @@
           "village_id": 504,
           "village_name": "الدامخي"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da66CEXV1cPnSQ75BZjbXkntDjiHp6VFeIg5dK99DwHZ7Q",
+      "pdfPath": "reports/52919.pdf"
     },
     {
       "id": 52927,
@@ -606373,18 +606728,18 @@
       "id": 53007,
       "caseId": 16063608,
       "category": "أرض/ مجمع",
-      "header": "رقم المزاد :(53007)/ 9-11-83-2026-انابات أرض/ مجمع - 2026/08/05 تنفيذ الجيزة",
+      "header": "رقم المزاد :(53007)/ 9-11-83-2026-انابات أرض/ مجمع - 2026/09/10 تنفيذ الجيزة",
       "court": "تنفيذ الجيزة",
       "caseNumber": "ا 9-11-83-2026-انابات",
       "status": "قيد التنفيذ",
-      "announcement": "الاعلان الاول",
-      "announcementStart": "05/08/2026 08:00:00",
-      "announcementEnd": "03/09/2026 15:00:00",
+      "announcement": "اعلان احالة مؤقتة",
+      "announcementStart": "10/09/2026 08:00:00",
+      "announcementEnd": "24/09/2026 15:00:00",
       "startingAmount": "83376",
       "estimatedValue": "166752",
-      "currentAmount": "0",
+      "currentAmount": "125000",
       "minIncrement": "500 دينار اردني",
-      "numBids": "0",
+      "numBids": "1",
       "newspaper": "جريدة الرأي",
       "newspaperIssue": "20251",
       "publishedAt": "04/08/2026",
@@ -606414,7 +606769,7 @@
         "تاريخ النشر": "04/08/2026"
       },
       "firstSeenAt": "2026-09-01T18:59:47Z",
-      "lastSeenInListingAt": "2026-09-23T05:26:22Z",
+      "lastSeenInListingAt": "2026-09-23T12:32:11Z",
       "image": "images/53007.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -606492,7 +606847,8 @@
       },
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7LX0sGMf6HSM06iqVjoxag7WhUfBRbKTRMgem_PGFBlg",
       "pdfPath": "reports/53007.pdf",
-      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa447OopWLg5y01gBWbLkBa_SvQYR_K5fIlBYJvIngcUJ8"
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa447OopWLg5y01gBWbLkBa_SvQYR_K5fIlBYJvIngcUJ8",
+      "announcementSerial": 2
     },
     {
       "id": 53046,
@@ -608860,18 +609216,18 @@
       "id": 53065,
       "caseId": 15502262,
       "category": "أرض/ مجمع",
-      "header": "رقم المزاد :(53065)/ 10-11-11543-2025-سجل عام أرض/ مجمع - 2026/08/06 تنفيذ الزرقاء",
+      "header": "رقم المزاد :(53065)/ 10-11-11543-2025-سجل عام أرض/ مجمع - 2026/09/10 تنفيذ الزرقاء",
       "court": "تنفيذ الزرقاء",
       "caseNumber": "ا 10-11-11543-2025-سجل عام",
       "status": "قيد التنفيذ",
-      "announcement": "اعلان 30 يوم",
-      "announcementStart": "06/08/2026 00:00:00",
-      "announcementEnd": "06/09/2026 15:00:00",
+      "announcement": "اعلان احالة مؤقتة",
+      "announcementStart": "10/09/2026 00:00:00",
+      "announcementEnd": "24/09/2026 15:00:00",
       "startingAmount": "15386.50",
       "estimatedValue": "30773",
-      "currentAmount": "15400",
+      "currentAmount": "16500",
       "minIncrement": "20 دينار اردني",
-      "numBids": "1",
+      "numBids": "2",
       "newspaper": "جريدة الدستور",
       "newspaperIssue": "21173",
       "publishedAt": "05/08/2026",
@@ -608901,7 +609257,7 @@
         "تاريخ النشر": "05/08/2026"
       },
       "firstSeenAt": "2026-09-01T18:59:47Z",
-      "lastSeenInListingAt": "2026-09-20T05:36:39Z",
+      "lastSeenInListingAt": "2026-09-23T12:32:11Z",
       "image": "images/53065.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -609009,7 +609365,8 @@
       },
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da40ps0Pk_Lw9MF97BzfI176hy4cvudb3sx7T3YscNGeag",
       "pdfPath": "reports/53065.pdf",
-      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4jF41LbwWNck0nM3PUidcozK0y0XT0o2mqLpDKc9KGYQ"
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4jF41LbwWNck0nM3PUidcozK0y0XT0o2mqLpDKc9KGYQ",
+      "announcementSerial": 2
     },
     {
       "id": 53208,
@@ -616472,7 +616829,7 @@
       "newspaper": "جريدة الغد",
       "newspaperIssue": "7884",
       "publishedAt": "24/08/2026",
-      "endDate": "2026-09-09 14:03:55",
+      "endDate": "2026-09-28 14:00:00",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu05vlj_v_JwN7CVz9XmLAnSY&auction=53403",
       "details": {
@@ -616492,11 +616849,12 @@
         "تاريخ النشر": "24/08/2026"
       },
       "firstSeenAt": "2026-09-01T18:59:47Z",
-      "lastSeenInListingAt": "2026-09-18T11:58:40Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
       "image": "images/53403.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5YZk9qyZaXUkkS64JpqwCapEtT1SjgXBGijnyCDToDMw",
       "pdfPath": "reports/53403.pdf",
-      "announcementSerial": 1
+      "announcementSerial": 1,
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJfcHuzFcpE6vxSSpycfv1-z3elqqLFoOkbA15eTD10gk"
     },
     {
       "id": 53322,
@@ -687412,7 +687770,7 @@
         "تاريخ النشر": "07/09/2026"
       },
       "firstSeenAt": "2026-09-14T15:09:26Z",
-      "lastSeenInListingAt": "2026-09-23T05:26:22Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
       "image": "images/53721.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6QqILNkX1HCaaINt4xc_bdv34aiDKquYcEfWt1-dzdyA",
       "pdfPath": "reports/53721.pdf",
@@ -689267,7 +689625,7 @@
         "تاريخ النشر": "15/09/2026"
       },
       "firstSeenAt": "2026-09-18T11:58:40Z",
-      "lastSeenInListingAt": "2026-09-23T05:26:22Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
       "image": "images/53740.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7ziQlwbt7NM8O6A_NbgkxUY7qvAvp4RXCdhJI8J_Kshg",
       "pdfPath": "reports/53740.pdf",
@@ -692456,7 +692814,7 @@
         "تاريخ النشر": "09/09/2026"
       },
       "firstSeenAt": "2026-09-20T05:36:39Z",
-      "lastSeenInListingAt": "2026-09-23T05:26:22Z",
+      "lastSeenInListingAt": "2026-09-23T12:32:11Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 365,
@@ -692514,7 +692872,7 @@
         "تاريخ النشر": "09/09/2026"
       },
       "firstSeenAt": "2026-09-20T05:36:39Z",
-      "lastSeenInListingAt": "2026-09-20T05:36:39Z",
+      "lastSeenInListingAt": "2026-09-23T12:32:11Z",
       "image": "images/45204.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -692758,7 +693116,7 @@
         "تاريخ النشر": "09/09/2026"
       },
       "firstSeenAt": "2026-09-20T05:36:39Z",
-      "lastSeenInListingAt": "2026-09-23T05:26:22Z",
+      "lastSeenInListingAt": "2026-09-23T12:32:11Z",
       "image": "images/40291.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -698566,7 +698924,7 @@
         "تاريخ النشر": "21/09/2026"
       },
       "firstSeenAt": "2026-09-21T13:34:21Z",
-      "lastSeenInListingAt": "2026-09-23T05:26:22Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
       "image": "images/53894.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5-vrNwIG7GRztj0kvUHCzxj8J6IM4xI0DaUKKFQo5Siw",
       "pdfPath": "reports/53894.pdf",
@@ -698913,7 +699271,7 @@
         "تاريخ النشر": "03/09/2026"
       },
       "firstSeenAt": "2026-09-22T12:12:58Z",
-      "lastSeenInListingAt": "2026-09-23T05:26:22Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
       "image": "images/53924.jpg",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJRZgCgkY-At-g4nr5V6gUxrPfeOzWh2-lbjnMWNf60qA",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da53OZLBiOaZqOZ5iK62kp9Q-TNkmmZ77qLwOXaCv8DCvA",
@@ -698959,7 +699317,7 @@
         "تاريخ النشر": "22/09/2026"
       },
       "firstSeenAt": "2026-09-22T12:12:58Z",
-      "lastSeenInListingAt": "2026-09-23T05:26:22Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7UXaTCwz0gxqSlSh2A3RLMwUlnUEwFnZZIWg1HJjcJhw",
       "pdfPath": "reports/53905.pdf",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJjJJIRKb0fAprn9s4xg7TqVVycm4RSeSBH2F7LUGepvo",
@@ -699096,7 +699454,7 @@
         "تاريخ النشر": "22/09/2026"
       },
       "firstSeenAt": "2026-09-22T19:21:55Z",
-      "lastSeenInListingAt": "2026-09-23T05:26:22Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
       "image": "images/53951.jpg",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJ0pjEN0XMu0LObf5kv_pH2d1WEoUEoY3QDHkfnUB1R5M",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5aJyK6Sp749enpX2-EVW_6zEQKoNKIxovpDpSCUAXeOg",
@@ -699123,7 +699481,6 @@
       "newspaperIssue": "21194",
       "publishedAt": "26/08/2026",
       "endDate": "2026-09-27 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53554",
       "details": {
@@ -701111,7 +701468,8 @@
           "village_id": 251,
           "village_name": "ساكب"
         }
-      }
+      },
+      "image": "images/53554.jpg"
     },
     {
       "id": 53582,
@@ -701252,8 +701610,573 @@
           "village_id": 1,
           "village_name": "عمان"
         }
-      }
+      },
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4UxFUG5692Fr7jqIPGD7RMvx43vFOnJJ8mGjz8skuzNA"
+    },
+    {
+      "id": 53962,
+      "caseId": 16004185,
+      "category": "أُخرى",
+      "header": "رقم المزاد :(53962)/ 12-11-1955-2026-سجل عام أُخرى - 2026/09/24 تنفيذ مادبا",
+      "court": "تنفيذ مادبا",
+      "caseNumber": "ا 12-11-1955-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "24/09/2026 08:00:00",
+      "announcementEnd": "28/09/2026 13:00:00",
+      "startingAmount": "1988.50",
+      "estimatedValue": "3977",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الغد",
+      "newspaperIssue": "7914",
+      "publishedAt": "23/09/2026",
+      "endDate": "2026-09-28 13:00:00",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu05vlj_v_JwN7CVz9XmLAnSY&auction=53962",
+      "details": {
+        "الإسم": "موجودات محل تجاري",
+        "النوع": "",
+        "المحكمة / الدائرة": "تنفيذ مادبا",
+        "رقم الدعوى": "ا 12-11-1955-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "24/09/2026 08:00:00",
+        "تاريخ انتهاء الاعلان": "28/09/2026 13:00:00",
+        "القيمة الابتدائية للمزاد": "1988.50 دينار اردني",
+        "القيمة التقديرية": "3977 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الغد",
+        "العدد": "7914",
+        "تاريخ النشر": "23/09/2026"
+      },
+      "firstSeenAt": "2026-09-23T12:27:57Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
+      "image": "images/53962.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJzjUc5dqE7GbTxkMVey4KS0vDf_9oz5rPuhv1HZFA3zA"
+    },
+    {
+      "id": 53787,
+      "caseId": 15990938,
+      "category": "مركبة",
+      "header": "رقم المزاد :(53787)/ 10-11-6116-2026-سجل عام مركبة - 2026/09/11 تنفيذ الزرقاء",
+      "court": "تنفيذ الزرقاء",
+      "caseNumber": "ا 10-11-6116-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "11/09/2026 00:00:00",
+      "announcementEnd": "23/09/2026 15:34:32",
+      "startingAmount": "7000",
+      "estimatedValue": "14000",
+      "currentAmount": "14050",
+      "minIncrement": "50 دينار اردني",
+      "numBids": "43",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "20288",
+      "publishedAt": "10/09/2026",
+      "endDate": "2026-09-23 15:34:32",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=53787",
+      "details": {
+        "نوع المركبة": "هوندا",
+        "سنة الصنع": "2023",
+        "اللون": "تركوازي ميتالك",
+        "رقم الشاصي": "***",
+        "رقم اللوحة": "47 - 22488",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "0",
+        "نوع الوقود": "كهرباء",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "ساحة حجز اللجون ( الكرك - اللجون)",
+        "سعة المحرك": "0",
+        "المحكمة / الدائرة": "تنفيذ الزرقاء",
+        "رقم الدعوى": "ا 10-11-6116-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "11/09/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "23/09/2026 15:34:32",
+        "القيمة الابتدائية للمزاد": "7000 دينار اردني",
+        "القيمة التقديرية": "14000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "50 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "20288",
+        "تاريخ النشر": "10/09/2026"
+      },
+      "firstSeenAt": "2026-09-23T12:27:57Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z"
+    },
+    {
+      "id": 53794,
+      "caseId": 15632690,
+      "category": "مركبة",
+      "header": "رقم المزاد :(53794)/ 19-11-28-2026-سجل عام مركبة - 2026/09/17 تنفيذ عين الباشا",
+      "court": "تنفيذ عين الباشا",
+      "caseNumber": "ا 19-11-28-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "17/09/2026 00:00:00",
+      "announcementEnd": "23/09/2026 15:35:06",
+      "startingAmount": "1500",
+      "estimatedValue": "3000",
+      "currentAmount": "6070",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "74",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "20294",
+      "publishedAt": "16/09/2026",
+      "endDate": "2026-09-23 15:35:06",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=53794",
+      "details": {
+        "نوع المركبة": "كيا نيرو",
+        "سنة الصنع": "2018",
+        "اللون": "أسود",
+        "رقم الشاصي": "0000",
+        "رقم اللوحة": "46 - 25804",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "000",
+        "نوع الوقود": "هجينية (هايبرد)",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "ساحة حجز ام العمد (البلقاء - ام العمد)",
+        "سعة المحرك": "1332",
+        "المحكمة / الدائرة": "تنفيذ عين الباشا",
+        "رقم الدعوى": "ا 19-11-28-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "17/09/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "23/09/2026 15:35:06",
+        "القيمة الابتدائية للمزاد": "1500 دينار اردني",
+        "القيمة التقديرية": "3000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "20294",
+        "تاريخ النشر": "16/09/2026"
+      },
+      "firstSeenAt": "2026-09-23T12:27:57Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
+      "image": "images/53794.jpg"
+    },
+    {
+      "id": 53749,
+      "caseId": 8136911,
+      "category": "مركبة",
+      "header": "رقم المزاد :(53749)/ 15-11-3559-2017-سجل عام مركبة - 2026/09/23 تنفيذ اربد",
+      "court": "تنفيذ اربد",
+      "caseNumber": "ا 15-11-3559-2017-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "23/09/2026 08:00:00",
+      "announcementEnd": "23/09/2026 22:00:00",
+      "startingAmount": "150",
+      "estimatedValue": "300",
+      "currentAmount": "0",
+      "minIncrement": "10 دينار اردني",
+      "numBids": "0",
+      "newspaper": "الجريدة الرسمية",
+      "newspaperIssue": "0",
+      "publishedAt": "15/09/2026",
+      "endDate": "2026-09-23 22:00:00",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=53749",
+      "details": {
+        "نوع المركبة": "هواندي افانتي",
+        "سنة الصنع": "2000",
+        "اللون": "أسود",
+        "رقم الشاصي": "0",
+        "رقم اللوحة": "17 - 15104",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "",
+        "نوع الوقود": "بنزين",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "كراج الحموري (اربد)",
+        "سعة المحرك": "",
+        "المحكمة / الدائرة": "تنفيذ اربد",
+        "رقم الدعوى": "ا 15-11-3559-2017-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "23/09/2026 08:00:00",
+        "تاريخ انتهاء الاعلان": "23/09/2026 22:00:00",
+        "القيمة الابتدائية للمزاد": "150 دينار اردني",
+        "القيمة التقديرية": "300 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "10 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "الجريدة الرسمية",
+        "العدد": "0",
+        "تاريخ النشر": "15/09/2026"
+      },
+      "firstSeenAt": "2026-09-23T12:27:57Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
+      "image": "images/53749.jpg"
+    },
+    {
+      "id": 53731,
+      "caseId": 13524020,
+      "category": "مركبة",
+      "header": "رقم المزاد :(53731)/ 15-11-11717-2023-سجل عام مركبة - 2026/09/23 تنفيذ اربد",
+      "court": "تنفيذ اربد",
+      "caseNumber": "ا 15-11-11717-2023-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "23/09/2026 08:00:00",
+      "announcementEnd": "23/09/2026 23:00:00",
+      "startingAmount": "2500",
+      "estimatedValue": "5000",
+      "currentAmount": "4380",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "3",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "20292",
+      "publishedAt": "14/09/2026",
+      "endDate": "2026-09-23 23:00:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=53731",
+      "details": {
+        "نوع المركبة": "هونداي سوناتا",
+        "سنة الصنع": "2014",
+        "اللون": "أسود",
+        "رقم الشاصي": "0",
+        "رقم اللوحة": "36 - 57912",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "",
+        "نوع الوقود": "هجينية (هايبرد)",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "ساحة حجز الشونة الشمالية (اربد - الشونة الشمالية)",
+        "سعة المحرك": "",
+        "المحكمة / الدائرة": "تنفيذ اربد",
+        "رقم الدعوى": "ا 15-11-11717-2023-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "23/09/2026 08:00:00",
+        "تاريخ انتهاء الاعلان": "23/09/2026 23:00:00",
+        "القيمة الابتدائية للمزاد": "2500 دينار اردني",
+        "القيمة التقديرية": "5000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "20292",
+        "تاريخ النشر": "14/09/2026"
+      },
+      "firstSeenAt": "2026-09-23T12:27:57Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z"
+    },
+    {
+      "id": 53968,
+      "caseId": 15707317,
+      "category": "مركبة",
+      "header": "رقم المزاد :(53968)/ 5-11-6069-2026-سجل عام مركبة - 2026/09/17 تنفيذ عمان",
+      "court": "تنفيذ عمان",
+      "caseNumber": "ا 5-11-6069-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "17/09/2026 00:00:00",
+      "announcementEnd": "24/09/2026 11:00:00",
+      "startingAmount": "24000",
+      "estimatedValue": "48000",
+      "currentAmount": "0",
+      "minIncrement": "100 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "0",
+      "publishedAt": "16/09/2026",
+      "endDate": "2026-09-24 11:00:00",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=53968",
+      "details": {
+        "نوع المركبة": "مرسيدس",
+        "سنة الصنع": "2011",
+        "اللون": "أسود",
+        "رقم الشاصي": "WDB934033IL511694",
+        "رقم اللوحة": "60 - 63416",
+        "صفة المركبة": "عمومي",
+        "رقم المحرك": "---",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "ساحة حجز الموقر (عمان- الموقر- بجانب مستودعات الأمن العام)",
+        "سعة المحرك": "11946",
+        "المحكمة / الدائرة": "تنفيذ عمان",
+        "رقم الدعوى": "ا 5-11-6069-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "17/09/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "24/09/2026 11:00:00",
+        "القيمة الابتدائية للمزاد": "24000 دينار اردني",
+        "القيمة التقديرية": "48000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "100 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "0",
+        "تاريخ النشر": "16/09/2026"
+      },
+      "firstSeenAt": "2026-09-23T12:27:57Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
+      "image": "images/53968.jpg"
+    },
+    {
+      "id": 53912,
+      "caseId": 15643376,
+      "category": "مركبة",
+      "header": "رقم المزاد :(53912)/ 5-11-1580-2026-سجل عام مركبة - 2026/09/18 تنفيذ عمان",
+      "court": "تنفيذ عمان",
+      "caseNumber": "ا 5-11-1580-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "18/09/2026 00:00:00",
+      "announcementEnd": "24/09/2026 11:10:00",
+      "startingAmount": "7000",
+      "estimatedValue": "14000",
+      "currentAmount": "0",
+      "minIncrement": "50 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "0",
+      "publishedAt": "17/09/2026",
+      "endDate": "2026-09-24 11:10:00",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=53912",
+      "details": {
+        "نوع المركبة": "شفر ليت",
+        "سنة الصنع": "2023",
+        "اللون": "ابيض",
+        "رقم الشاصي": "LSGKL8R29PW081370",
+        "رقم اللوحة": "49 - 14537",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "****",
+        "نوع الوقود": "كهرباء",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "ساحة حجز الشونة الشمالية (اربد - الشونة الشمالية)",
+        "سعة المحرك": "0",
+        "المحكمة / الدائرة": "تنفيذ عمان",
+        "رقم الدعوى": "ا 5-11-1580-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "18/09/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "24/09/2026 11:10:00",
+        "القيمة الابتدائية للمزاد": "7000 دينار اردني",
+        "القيمة التقديرية": "14000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "50 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "0",
+        "تاريخ النشر": "17/09/2026"
+      },
+      "firstSeenAt": "2026-09-23T12:27:57Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
+      "image": "images/53912.jpg"
+    },
+    {
+      "id": 53914,
+      "caseId": 15198571,
+      "category": "مركبة",
+      "header": "رقم المزاد :(53914)/ 5-11-24618-2025-سجل عام مركبة - 2026/09/04 تنفيذ عمان",
+      "court": "تنفيذ عمان",
+      "caseNumber": "ا 5-11-24618-2025-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "04/09/2026 00:00:00",
+      "announcementEnd": "24/09/2026 11:30:00",
+      "startingAmount": "400",
+      "estimatedValue": "800",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "0",
+      "publishedAt": "03/09/2026",
+      "endDate": "2026-09-24 11:30:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=53914",
+      "details": {
+        "نوع المركبة": "بيجو",
+        "سنة الصنع": "2002",
+        "اللون": "ابيض",
+        "رقم الشاصي": "VF38B6FZF81530510",
+        "رقم اللوحة": "14 - 79162",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "PSA6FZ10LT100686239",
+        "نوع الوقود": "بنزين",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "ساحة حجز اللجون ( الكرك - اللجون)",
+        "سعة المحرك": "2000",
+        "المحكمة / الدائرة": "تنفيذ عمان",
+        "رقم الدعوى": "ا 5-11-24618-2025-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "04/09/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "24/09/2026 11:30:00",
+        "القيمة الابتدائية للمزاد": "400 دينار اردني",
+        "القيمة التقديرية": "800 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "0",
+        "تاريخ النشر": "03/09/2026"
+      },
+      "firstSeenAt": "2026-09-23T12:27:57Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z"
+    },
+    {
+      "id": 53917,
+      "caseId": 10924297,
+      "category": "مركبة",
+      "header": "رقم المزاد :(53917)/ 5-11-15135-2020-سجل عام مركبة - 2026/09/10 تنفيذ عمان",
+      "court": "تنفيذ عمان",
+      "caseNumber": "ا 5-11-15135-2020-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان اعادة مزايدة / المادة 97 ب",
+      "announcementSerial": 1,
+      "announcementStart": "10/09/2026 00:00:00",
+      "announcementEnd": "24/09/2026 11:50:00",
+      "startingAmount": "5500",
+      "estimatedValue": "11000",
+      "currentAmount": "0",
+      "minIncrement": "50 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "0",
+      "publishedAt": "09/09/2026",
+      "endDate": "2026-09-24 11:50:00",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=53917",
+      "details": {
+        "نوع المركبة": "فورد فيوجن",
+        "سنة الصنع": "2017",
+        "اللون": "سلفر",
+        "رقم الشاصي": "3FA6POKU9HR181905",
+        "رقم اللوحة": "23 - 31096",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "HR181905",
+        "نوع الوقود": "هجينية (هايبرد)",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "ساحة حجز الموقر (عمان- الموقر- بجانب مستودعات الأمن العام)",
+        "سعة المحرك": "2000",
+        "المحكمة / الدائرة": "تنفيذ عمان",
+        "رقم الدعوى": "ا 5-11-15135-2020-سجل عام",
+        "الإعلان": "اعلان اعادة مزايدة / المادة 97 ب",
+        "تاريخ بداية الاعلان": "10/09/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "24/09/2026 11:50:00",
+        "القيمة الابتدائية للمزاد": "5500 دينار اردني",
+        "القيمة التقديرية": "11000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "50 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "0",
+        "تاريخ النشر": "09/09/2026"
+      },
+      "firstSeenAt": "2026-09-23T12:27:57Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
+      "image": "images/53917.jpg"
+    },
+    {
+      "id": 53981,
+      "caseId": 14742751,
+      "category": "مركبة",
+      "header": "رقم المزاد :(53981)/ 5-11-45585-2024-سجل عام مركبة - 2026/09/04 تنفيذ عمان",
+      "court": "تنفيذ عمان",
+      "caseNumber": "ا 5-11-45585-2024-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "04/09/2026 00:00:00",
+      "announcementEnd": "24/09/2026 12:10:00",
+      "startingAmount": "8250",
+      "estimatedValue": "16500",
+      "currentAmount": "0",
+      "minIncrement": "50 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "0",
+      "publishedAt": "03/09/2026",
+      "endDate": "2026-09-24 12:10:00",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=53981",
+      "details": {
+        "نوع المركبة": "تويوتا .",
+        "سنة الصنع": "2023",
+        "اللون": "لؤلؤي ميتاليك",
+        "رقم الشاصي": "LVGD31358PG007833",
+        "رقم اللوحة": "42 - 60686",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "0",
+        "نوع الوقود": "كهرباء",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "ساحة حجز ام العمد (البلقاء - ام العمد)",
+        "سعة المحرك": "",
+        "المحكمة / الدائرة": "تنفيذ عمان",
+        "رقم الدعوى": "ا 5-11-45585-2024-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "04/09/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "24/09/2026 12:10:00",
+        "القيمة الابتدائية للمزاد": "8250 دينار اردني",
+        "القيمة التقديرية": "16500 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "50 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "0",
+        "تاريخ النشر": "03/09/2026"
+      },
+      "firstSeenAt": "2026-09-23T12:27:57Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z",
+      "image": "images/53981.jpg"
+    },
+    {
+      "id": 53927,
+      "caseId": 14944367,
+      "category": "مركبة",
+      "header": "رقم المزاد :(53927)/ 5-11-8097-2025-سجل عام مركبة - 2026/09/16 تنفيذ عمان",
+      "court": "تنفيذ عمان",
+      "caseNumber": "ا 5-11-8097-2025-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "16/09/2026 00:00:00",
+      "announcementEnd": "24/09/2026 12:30:00",
+      "startingAmount": "250",
+      "estimatedValue": "500",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "0",
+      "publishedAt": "15/09/2026",
+      "endDate": "2026-09-24 12:30:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=53927",
+      "details": {
+        "نوع المركبة": "دايو",
+        "سنة الصنع": "1997",
+        "اللون": "اخضر",
+        "رقم الشاصي": "KLATA69YDVB026599",
+        "رقم اللوحة": "16 - 28612",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "X16SZR02GK9628",
+        "نوع الوقود": "بنزين",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "ساحة حجز ام العمد (البلقاء - ام العمد)",
+        "سعة المحرك": "1600",
+        "المحكمة / الدائرة": "تنفيذ عمان",
+        "رقم الدعوى": "ا 5-11-8097-2025-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "16/09/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "24/09/2026 12:30:00",
+        "القيمة الابتدائية للمزاد": "250 دينار اردني",
+        "القيمة التقديرية": "500 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "0",
+        "تاريخ النشر": "15/09/2026"
+      },
+      "firstSeenAt": "2026-09-23T12:27:57Z",
+      "lastSeenInListingAt": "2026-09-23T12:27:57Z"
     }
   ],
-  "lastRunAt": "2026-09-23 05:44:50"
+  "lastRunAt": "2026-09-23 12:44:26"
 }
