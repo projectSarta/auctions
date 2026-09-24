@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-09-24 06:51:29",
+  "scrapedAt": "2026-09-24 13:32:47",
   "source": "https://auctions.moj.gov.jo/index.aspx",
   "totalScraped": 4500,
   "pageLimit": 0,
@@ -190241,7 +190241,9 @@
           "village_id": 261,
           "village_name": "الرمثا"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5IJCKfOOCEc0qd50FGJE0oFzfBr7C-TtZe5P2GRUVrVw",
+      "pdfPath": "reports/49403.pdf"
     },
     {
       "id": 49495,
@@ -268966,7 +268968,9 @@
           "village_id": 70,
           "village_name": "الخطابية"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da51vGYE4hZW00ZaNoU93U-LsOxmT2_2aVSSSw3zfxcpPg",
+      "pdfPath": "reports/48835.pdf"
     },
     {
       "id": 51539,
@@ -366618,7 +366622,9 @@
           "village_id": 206,
           "village_name": "كفر جايز"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5O6mK6wJ63Mt5dpzRLMafOo2X1vio3_-1E6hnj0Sghww",
+      "pdfPath": "reports/51842.pdf"
     },
     {
       "id": 46188,
@@ -703261,7 +703267,9 @@
       },
       "firstSeenAt": "2026-09-23T19:26:00Z",
       "lastSeenInListingAt": "2026-09-23T19:26:00Z",
-      "image": "images/53950.jpg"
+      "image": "images/53950.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da46UL4Hr14D1oloKtHcgYo7S_TrRvAL0NLz7u5VYwCYAA",
+      "pdfPath": "reports/53950.pdf"
     },
     {
       "id": 53965,
@@ -705311,7 +705319,9 @@
           "village_id": 381,
           "village_name": "الغباوي"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4Rbj7u6gT7wPoCOlKQz10HdwRxJYsJJGFsPIl_ukfI_A",
+      "pdfPath": "reports/53323.pdf"
     },
     {
       "id": 53324,
@@ -705554,7 +705564,9 @@
           "village_id": 112,
           "village_name": "الجبيهه"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4yMZ2VZeXaiVhpbL1kPpoN-j22yOU-z24w_RaDfAMblQ",
+      "pdfPath": "reports/53324.pdf"
     },
     {
       "id": 53325,
@@ -705683,7 +705695,9 @@
           "village_name": "الغباوي"
         }
       },
-      "image": "images/53325.jpg"
+      "image": "images/53325.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7C92IQUYND0xieJDijukLzv0axmW1qkyYOVZHwPCX55Q",
+      "pdfPath": "reports/53325.pdf"
     },
     {
       "id": 53328,
@@ -708865,7 +708879,6 @@
       "newspaperIssue": "20277",
       "publishedAt": "30/08/2026",
       "endDate": "2026-09-29 15:00:00",
-      "image": "",
       "notes": "كامل حصص المحكوم عليه في قطعة الارض رقم 34 حوض 5 ام خروبة اراضي سيحان التابعة لمديرية اراضي السلط مساحتها 3497 متر تحتوي بناء عظم من طابق تسوية وارضي وأول تم تقدير قيمة الارض وما عليها بمبلغ 140000 دينار كما ورد في تقرير الخبرة .",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53385",
       "details": {
@@ -708993,7 +709006,8 @@
           "village_id": 403,
           "village_name": "سيحان"
         }
-      }
+      },
+      "image": "images/53385.jpg"
     },
     {
       "id": 53386,
@@ -709134,7 +709148,9 @@
           "village_id": 174,
           "village_name": "البارحه"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4JLQJQwLmUnd9oTELAbq_ZN22XH6isHF3xUSBkujc4OA",
+      "pdfPath": "reports/53386.pdf"
     },
     {
       "id": 53466,
@@ -709880,7 +709896,6 @@
       "newspaperIssue": "0",
       "publishedAt": "15/09/2026",
       "endDate": "2026-09-24 13:50:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=53897",
       "details": {
@@ -709909,7 +709924,8 @@
         "تاريخ النشر": "15/09/2026"
       },
       "firstSeenAt": "2026-09-24T00:13:43Z",
-      "lastSeenInListingAt": "2026-09-24T00:13:43Z"
+      "lastSeenInListingAt": "2026-09-24T00:13:43Z",
+      "image": "images/53897.jpg"
     },
     {
       "id": 53949,
@@ -710276,5 +710292,5 @@
       "image": "images/53768.jpg"
     }
   ],
-  "lastRunAt": "2026-09-24 06:52:23"
+  "lastRunAt": "2026-09-24 13:33:36"
 }
