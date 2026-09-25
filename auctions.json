@@ -348429,7 +348429,9 @@
           "village_id": 261,
           "village_name": "الرمثا"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4qWozTkUknTIS4Si_JHicliqF-gqPGQvKdEj0iPCq1Tw",
+      "pdfPath": "reports/41760.pdf"
     },
     {
       "id": 52392,
@@ -498656,7 +498658,9 @@
           "village_name": "البتراوي"
         }
       },
-      "image": "images/42847.jpg"
+      "image": "images/42847.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4S8a4tCcBQKDybeTVUMUOZ72b-lTH2TK9Ll54RdXJn0Q",
+      "pdfPath": "reports/42847.pdf"
     },
     {
       "id": 42759,
@@ -710519,5 +710523,5 @@
       "image": "images/53926.jpg"
     }
   ],
-  "lastRunAt": "2026-09-25 05:54:28"
+  "lastRunAt": "2026-09-25 12:31:05"
 }
