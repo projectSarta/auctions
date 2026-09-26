@@ -562826,7 +562826,9 @@
           "village_id": 504,
           "village_name": "الدامخي"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da45TukAXZ9NpGiBGFKreLkQIV3NKjezGbeOyuZSFeGNdQ",
+      "pdfPath": "reports/52671.pdf"
     },
     {
       "id": 52672,
@@ -703378,7 +703380,9 @@
       },
       "firstSeenAt": "2026-09-23T19:26:00Z",
       "lastSeenInListingAt": "2026-09-26T18:57:02Z",
-      "image": "images/53959.jpg"
+      "image": "images/53959.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5Bb7bOLTboAVvQrvs8aj4z7q9JbboV63Ha8mHPYn_K1g",
+      "pdfPath": "reports/53959.pdf"
     },
     {
       "id": 53966,
@@ -708628,7 +708632,9 @@
           "village_id": 451,
           "village_name": "بريقة"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4AwFfURQAJ7jM5tBmreATv1lA1QnDgt4EQMhAA5UYOjQ",
+      "pdfPath": "reports/53050.pdf"
     },
     {
       "id": 47344,
@@ -711470,5 +711476,5 @@
       "image": "images/54017.jpg"
     }
   ],
-  "lastRunAt": "2026-09-26 19:08:55"
+  "lastRunAt": "2026-09-26 21:48:58"
 }
