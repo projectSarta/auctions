@@ -712758,7 +712758,6 @@
       "newspaperIssue": "0",
       "publishedAt": "12/08/2026",
       "endDate": "2026-09-29 10:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=54000",
       "details": {
@@ -712787,7 +712786,8 @@
         "تاريخ النشر": "12/08/2026"
       },
       "firstSeenAt": "2026-09-28T21:28:16Z",
-      "lastSeenInListingAt": "2026-09-28T21:28:16Z"
+      "lastSeenInListingAt": "2026-09-28T21:28:16Z",
+      "image": "images/54000.jpg"
     },
     {
       "id": 48359,
@@ -712914,7 +712914,6 @@
       "newspaperIssue": "0",
       "publishedAt": "12/08/2026",
       "endDate": "2026-09-29 10:40:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=54001",
       "details": {
@@ -712943,7 +712942,8 @@
         "تاريخ النشر": "12/08/2026"
       },
       "firstSeenAt": "2026-09-28T21:28:16Z",
-      "lastSeenInListingAt": "2026-09-28T21:28:16Z"
+      "lastSeenInListingAt": "2026-09-28T21:28:16Z",
+      "image": "images/54001.jpg"
     },
     {
       "id": 53999,
@@ -713154,5 +713154,5 @@
       "image": "images/54004.jpg"
     }
   ],
-  "lastRunAt": "2026-09-28 21:46:03"
+  "lastRunAt": "2026-09-29 01:28:01"
 }
