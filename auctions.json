@@ -1,9 +1,9 @@
 {
-  "scrapedAt": "2026-10-01 01:02:53",
+  "scrapedAt": "2026-10-01 07:54:48",
   "source": "https://auctions.moj.gov.jo/index.aspx",
   "totalScraped": 4626,
   "pageLimit": 0,
-  "inProgress": true,
+  "inProgress": false,
   "categories": [
     {
       "token": "4qy8OuhsH9jUT7LUpUd0vgTIHx4qwtzJBsfviXhuz8j6Ht9U78JeLm9XVD2AcY4D1ojcWsBjK8kD_Sndyoqb_UXPceoK3yJilkjyc0tzRz0",
@@ -720208,7 +720208,6 @@
       "newspaperIssue": "21200",
       "publishedAt": "01/09/2026",
       "endDate": "2026-10-01 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=47367",
       "details": {
@@ -720240,7 +720239,10 @@
         "village": 631,
         "block": 12,
         "plot": 743
-      }
+      },
+      "image": "images/47367.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6IanLG8r-b86vG5RhdwcfWtWso6E5J4Gfq5MuZ4FJKTg",
+      "pdfPath": "reports/47367.pdf"
     },
     {
       "id": 44570,
@@ -720806,7 +720808,6 @@
       "newspaperIssue": "21200",
       "publishedAt": "01/09/2026",
       "endDate": "2026-10-01 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53418",
       "details": {
@@ -720838,7 +720839,8 @@
         "village": 189,
         "block": 26,
         "plot": 8
-      }
+      },
+      "image": "images/53418.jpg"
     },
     {
       "id": 48220,
@@ -721459,7 +721461,6 @@
       "newspaperIssue": "2026,20281",
       "publishedAt": "03/09/2026",
       "endDate": "2026-10-03 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53503",
       "details": {
@@ -723385,7 +723386,8 @@
           "village_id": 504,
           "village_name": "الدامخي"
         }
-      }
+      },
+      "image": "images/53503.jpg"
     },
     {
       "id": 53660,
@@ -723730,7 +723732,9 @@
         "village": 234,
         "block": 2,
         "plot": 17
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7DBUe3xRqK2RTEjgTWs1MQKVI-rFWH8nnvbIf73Oiigg",
+      "pdfPath": "reports/53663.pdf"
     },
     {
       "id": 53664,
@@ -724111,7 +724115,6 @@
       "newspaperIssue": "20280",
       "publishedAt": "02/09/2026",
       "endDate": "2026-10-04 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53666",
       "details": {
@@ -724243,7 +724246,8 @@
           "village_id": 255,
           "village_name": "كفر خل"
         }
-      }
+      },
+      "image": "images/53666.jpg"
     },
     {
       "id": 53454,
@@ -726260,7 +726264,6 @@
       "newspaperIssue": "21201",
       "publishedAt": "02/09/2026",
       "endDate": "2026-10-04 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53450",
       "details": {
@@ -726348,7 +726351,8 @@
           "village_id": 39,
           "village_name": "بريك"
         }
-      }
+      },
+      "image": "images/53450.jpg"
     },
     {
       "id": 53451,
@@ -730001,7 +730005,6 @@
       "newspaperIssue": "2026,20281",
       "publishedAt": "03/09/2026",
       "endDate": "2026-10-04 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53573",
       "details": {
@@ -730111,7 +730114,8 @@
           "village_id": 504,
           "village_name": "الدامخي"
         }
-      }
+      },
+      "image": "images/53573.jpg"
     },
     {
       "id": 53571,
@@ -731011,7 +731015,6 @@
       "newspaperIssue": "7897",
       "publishedAt": "06/09/2026",
       "endDate": "2026-10-06 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53596",
       "details": {
@@ -731351,7 +731354,8 @@
           "village_id": 75,
           "village_name": "الفيحاء"
         }
-      }
+      },
+      "image": "images/53596.jpg"
     },
     {
       "id": 53610,
@@ -731523,7 +731527,6 @@
       "newspaperIssue": "2026,7879",
       "publishedAt": "06/09/2026",
       "endDate": "2026-10-06 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53620",
       "details": {
@@ -731617,7 +731620,8 @@
           "village_id": 502,
           "village_name": "الثنيه"
         }
-      }
+      },
+      "image": "images/53620.jpg"
     },
     {
       "id": 53667,
@@ -732320,7 +732324,6 @@
       "newspaperIssue": "7897",
       "publishedAt": "06/09/2026",
       "endDate": "2026-10-06 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53732",
       "details": {
@@ -732510,7 +732513,8 @@
           "village_id": 127,
           "village_name": "ماركا"
         }
-      }
+      },
+      "image": "images/53732.jpg"
     },
     {
       "id": 53535,
@@ -732875,7 +732879,6 @@
       "newspaperIssue": "20284",
       "publishedAt": "06/09/2026",
       "endDate": "2026-10-06 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53570",
       "details": {
@@ -732997,7 +733000,8 @@
           "village_id": 124,
           "village_name": "عين الباشا"
         }
-      }
+      },
+      "image": "images/53570.jpg"
     },
     {
       "id": 53575,
@@ -733959,7 +733963,6 @@
       "newspaperIssue": "20279",
       "publishedAt": "01/09/2026",
       "endDate": "2026-10-01 15:00:00",
-      "image": "",
       "notes": "الشقة وتوابعها عدا سطحها",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=53862",
       "details": {
@@ -733994,7 +733997,8 @@
         "village": 557,
         "block": 19,
         "plot": 238
-      }
+      },
+      "image": "images/53862.jpg"
     },
     {
       "id": 54079,
@@ -734040,5 +734044,5 @@
       "image": "images/54079.jpg"
     }
   ],
-  "lastRunAt": "2026-10-01 01:23:41"
+  "lastRunAt": "2026-10-01 07:55:47"
 }
