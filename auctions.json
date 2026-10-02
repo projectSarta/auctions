@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-10-01 15:10:44",
+  "scrapedAt": "2026-10-02 02:20:25",
   "source": "https://auctions.moj.gov.jo/index.aspx",
   "totalScraped": 4626,
   "pageLimit": 0,
@@ -490570,7 +490570,9 @@
           "village_id": 363,
           "village_name": "الكمشه"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5E1kEo25fLyHYt9en_ttlsfJiZtc7BnwVPjg0PRMAdRA",
+      "pdfPath": "reports/20655.pdf"
     },
     {
       "id": 20657,
@@ -734054,5 +734056,5 @@
       "image": "images/54079.jpg"
     }
   ],
-  "lastRunAt": "2026-10-01 20:44:12"
+  "lastRunAt": "2026-10-02 02:21:14"
 }
