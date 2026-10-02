@@ -502537,7 +502537,9 @@
           "village_name": "نتل"
         }
       },
-      "image": "images/52288.jpg"
+      "image": "images/52288.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6amzyABSV6cRJYIVA90Q9gXZQp7V2XgaEYjogOuJ1qGQ",
+      "pdfPath": "reports/52288.pdf"
     },
     {
       "id": 52922,
@@ -595858,7 +595860,9 @@
           "village_name": "خربة الهلالية"
         }
       },
-      "image": "images/49027.jpg"
+      "image": "images/49027.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da74Pj4bw0k46zKmYWtU0UsnfllprYgOnEvo-ayxOOGtsQ",
+      "pdfPath": "reports/49027.pdf"
     },
     {
       "id": 52826,
@@ -630071,7 +630075,9 @@
           "village_id": 126,
           "village_name": "ياجوز"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7eabVn79uUTFtfaafmqqEyrVa3fvSyexGdKQNr8VAY3A",
+      "pdfPath": "reports/53103.pdf"
     },
     {
       "id": 53204,
@@ -720074,7 +720080,9 @@
       },
       "firstSeenAt": "2026-09-29T20:22:04Z",
       "lastSeenInListingAt": "2026-09-29T20:22:04Z",
-      "image": "images/53815.jpg"
+      "image": "images/53815.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7sbpfZ7TeXclgpIuFAALK-ZEB6AmkwTcxzRFibHkkjKA",
+      "pdfPath": "reports/53815.pdf"
     },
     {
       "id": 53875,
@@ -734056,5 +734064,5 @@
       "image": "images/54079.jpg"
     }
   ],
-  "lastRunAt": "2026-10-02 02:21:14"
+  "lastRunAt": "2026-10-02 10:15:54"
 }
