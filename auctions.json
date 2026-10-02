@@ -723809,7 +723809,9 @@
         "village": 234,
         "block": 1,
         "plot": 286
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5vJFicuyct1OCNxPDWWupEr-0HSxJwUUER6nSeQC8w2g",
+      "pdfPath": "reports/53664.pdf"
     },
     {
       "id": 53665,
@@ -724112,7 +724114,9 @@
           "village_id": 234,
           "village_name": "جرش"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da403YrXq6SrhyrH3po6zVqHlP3uRbiRmn2twn7fC2aJtA",
+      "pdfPath": "reports/53665.pdf"
     },
     {
       "id": 53666,
@@ -724267,7 +724271,9 @@
           "village_name": "كفر خل"
         }
       },
-      "image": "images/53666.jpg"
+      "image": "images/53666.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4spsImpg_Xg0-c6YamFzQJ1IEcxo-eMSnueJ-IHRZDYQ",
+      "pdfPath": "reports/53666.pdf"
     },
     {
       "id": 53454,
@@ -724322,7 +724328,9 @@
         "village": 383,
         "block": 8,
         "plot": 749
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4CNlLyYgvECcq4zWDtGWTVIJw7zhdKxT2K4sYWzmWReg",
+      "pdfPath": "reports/53454.pdf"
     },
     {
       "id": 52770,
@@ -726261,7 +726269,9 @@
           "village_id": 41,
           "village_name": "حواره"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5236KQRyjUkgZtd_NkpcEeLkNzS3A8cJdl510ew8CugQ",
+      "pdfPath": "reports/52770.pdf"
     },
     {
       "id": 53450,
@@ -726372,7 +726382,9 @@
           "village_name": "بريك"
         }
       },
-      "image": "images/53450.jpg"
+      "image": "images/53450.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4PYz_pZ9iD5SM-UWWFjCHcfbK_ivbzC6bKFw7ESa1NOg",
+      "pdfPath": "reports/53450.pdf"
     },
     {
       "id": 53451,
@@ -727102,7 +727114,9 @@
           "village_name": "القطرانة"
         }
       },
-      "image": "images/53511.jpg"
+      "image": "images/53511.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5K6Lej96W4RFUiFjVvBWUgpL7b1PSsNVaDEgZEA9AyGw",
+      "pdfPath": "reports/53511.pdf"
     },
     {
       "id": 53514,
@@ -729845,7 +729859,9 @@
           "village_id": 463,
           "village_name": "خربة المطوى"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7E624ESZUcBrWEMP5kqF0jWDg5WEnWDD9mbk1d55lqGQ",
+      "pdfPath": "reports/53514.pdf"
     },
     {
       "id": 53558,
@@ -730002,7 +730018,9 @@
           "village_id": 124,
           "village_name": "عين الباشا"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6jYgPcqN05sHWAWofJz4XoEeFSvjpXlMGgTSos0PKD5g",
+      "pdfPath": "reports/53558.pdf"
     },
     {
       "id": 53573,
@@ -730135,7 +730153,9 @@
           "village_name": "الدامخي"
         }
       },
-      "image": "images/53573.jpg"
+      "image": "images/53573.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7mdP3iNGdn98Le-iz1LSUu3ta1ofQ70N-ctMm_beKmpg",
+      "pdfPath": "reports/53573.pdf"
     },
     {
       "id": 53571,
@@ -730574,7 +730594,9 @@
           "village_id": 504,
           "village_name": "الدامخي"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5bcZUztOT5_zJ5RP6--X6IaqrV8OFo5fyu1PJGGFgAYg",
+      "pdfPath": "reports/53501.pdf"
     },
     {
       "id": 53849,
@@ -730781,7 +730803,9 @@
           "village_id": 1,
           "village_name": "عمان"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da527ewG2vi8DwvlrQP6VhKb4fd86JVxT81IYHMHYdRIgA",
+      "pdfPath": "reports/53849.pdf"
     },
     {
       "id": 46903,
@@ -731524,7 +731548,9 @@
           "village_id": 1,
           "village_name": "عمان"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7IddhHwT9ueQtuzpykH8hdDt76taWI-SIa245Q6ndMww",
+      "pdfPath": "reports/53610.pdf"
     },
     {
       "id": 53620,
@@ -731641,7 +731667,9 @@
           "village_name": "الثنيه"
         }
       },
-      "image": "images/53620.jpg"
+      "image": "images/53620.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da76x57KDhks7PzyinjhqwxQZNbWyOZZFXtAhnZ8JQHZUA",
+      "pdfPath": "reports/53620.pdf"
     },
     {
       "id": 53667,
@@ -731862,7 +731890,9 @@
           "village_id": 234,
           "village_name": "جرش"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da54YO7O5FBANIIkpAI4SlCx4uJIYXjD0IwBe8jQiwwvIA",
+      "pdfPath": "reports/53667.pdf"
     },
     {
       "id": 53531,
@@ -732011,7 +732041,9 @@
           "village_id": 171,
           "village_name": "اربد"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da60OwKI7Y0kOb5WgsrlNCfePVAsuAzKbivCSH85AvMXgA",
+      "pdfPath": "reports/53531.pdf"
     },
     {
       "id": 52797,
@@ -732164,7 +732196,9 @@
           "village_name": "البارحه"
         }
       },
-      "image": "images/52797.jpg"
+      "image": "images/52797.jpg",
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4gwncWPnglb_xCJMV1R0LpmJ1mGxhFbe_ZGapR4hNisw",
+      "pdfPath": "reports/52797.pdf"
     },
     {
       "id": 53504,
@@ -734064,5 +734098,5 @@
       "image": "images/54079.jpg"
     }
   ],
-  "lastRunAt": "2026-10-02 10:15:54"
+  "lastRunAt": "2026-10-02 20:29:33"
 }
