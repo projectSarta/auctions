@@ -602846,7 +602846,8 @@
       "lastSeenInListingAt": "2026-10-01T00:57:22Z",
       "image": "images/53321.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5idiimQUgr2Ni6P1CgEnf3yMyue8brNGugKwlN1pUzJw",
-      "pdfPath": "reports/53321.pdf"
+      "pdfPath": "reports/53321.pdf",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfbI69KPKhxL0S2nq60ZEp94e1Jln6H2eEu_JXLHcAljj2heztVnAlwe1iRRLo4s4hX-IB_ci26Rw9zVEXyBGitI"
     },
     {
       "id": 53327,
@@ -718142,7 +718143,8 @@
       "lastSeenInListingAt": "2026-10-01T00:57:22Z",
       "image": "images/54019.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da45bcoZCYAOAo5PivX1Zq5eJT0k_cmf-0yDqhfy4VRW9g",
-      "pdfPath": "reports/54019.pdf"
+      "pdfPath": "reports/54019.pdf",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJ9cYfFWnsZ6NFSLe_BwYxpTHcbyIK_hal3rh_RXH0YLw"
     },
     {
       "id": 53919,
@@ -719974,7 +719976,8 @@
       "lastSeenInListingAt": "2026-10-01T00:57:22Z",
       "image": "images/53992.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7DcqYWPOpGRjPo_B-h007WlFNlzMn7CxlVtyFtrSq5KA",
-      "pdfPath": "reports/53992.pdf"
+      "pdfPath": "reports/53992.pdf",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfbI69KPKhxL0S2nq60ZEp94e1Jln6H2eEu_JXLHcAljjRYjuOSqmapCJ7Lr44vGStQjymoYw6AdQvfmWbNdFaTM"
     },
     {
       "id": 54052,
@@ -720082,7 +720085,8 @@
       "lastSeenInListingAt": "2026-09-29T20:22:04Z",
       "image": "images/53815.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7sbpfZ7TeXclgpIuFAALK-ZEB6AmkwTcxzRFibHkkjKA",
-      "pdfPath": "reports/53815.pdf"
+      "pdfPath": "reports/53815.pdf",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfbI69KPKhxL0S2nq60ZEp94e1Jln6H2eEu_JXLHcAljjXJ1QUmSW1fY1Rx4ZjCNuDM9GyzwaAVQzsiaTCEAZKTA"
     },
     {
       "id": 53875,
@@ -723462,7 +723466,9 @@
         "village": 243,
         "block": 3,
         "plot": 724
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7QzV8blayLIZvmlIJ8pCWEJAitm8VqplyENjdJweRmQg",
+      "pdfPath": "reports/53660.pdf"
     },
     {
       "id": 53662,
@@ -723697,7 +723703,9 @@
           "village_id": 244,
           "village_name": "بليلا"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6ouTOvBdft1-DZcwuEqE9TKX-KBDT3aO2nr8H1JaQvVg",
+      "pdfPath": "reports/53662.pdf"
     },
     {
       "id": 53663,
@@ -726499,7 +726507,9 @@
           "village_id": 39,
           "village_name": "بريك"
         }
-      }
+      },
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7R22wc0cZwvAzeG7C6P9v_9bgj1BIn6UfMkqm2sgkJEQ",
+      "pdfPath": "reports/53451.pdf"
     },
     {
       "id": 53690,
@@ -734095,8 +734105,9 @@
       },
       "firstSeenAt": "2026-10-01T00:57:22Z",
       "lastSeenInListingAt": "2026-10-01T00:57:22Z",
-      "image": "images/54079.jpg"
+      "image": "images/54079.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJo6d2bcXfe_mDjxvCLEgdqTlkhyEV5HihySu26_zrdMI"
     }
   ],
-  "lastRunAt": "2026-10-02 20:29:33"
+  "lastRunAt": "2026-10-03 01:06:10"
 }
