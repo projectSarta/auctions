@@ -1,9 +1,9 @@
 {
-    "scrapedAt":  "2026-10-05 12:38:46",
+    "scrapedAt":  "2026-10-05 12:59:51",
     "source":  "https://auctions.moj.gov.jo/index.aspx",
     "totalScraped":  4806,
     "pageLimit":  0,
-    "inProgress":  false,
+    "inProgress":  true,
     "categories":  [
                        {
                            "token":  "4qy8OuhsH9jUT7LUpUd0vgTIHx4qwtzJBsfviXhuz8j6Ht9U78JeLm9XVD2AcY4D1ojcWsBjK8kD_Sndyoqb_UXPceoK3yJilkjyc0tzRz0",
@@ -13,12 +13,12 @@
                        {
                            "token":  "4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE",
                            "name":  "أرض/ مجمع",
-                           "totalCount":  1305
+                           "totalCount":  1304
                        },
                        {
                            "token":  "4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc",
                            "name":  "شقة/ مكتب",
-                           "totalCount":  612
+                           "totalCount":  613
                        },
                        {
                            "token":  "4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu05vlj_v_JwN7CVz9XmLAnSY",
@@ -112128,13 +112128,13 @@
                      {
                          "id":  50112,
                          "category":  "مركبة",
-                         "header":  "رقم المزاد :(50112)/ 13-11-1938-2020-سجل عام مركبة - 2026/08/20 تنفيذ الرصيفة",
+                         "header":  "رقم المزاد :(50112)/ 13-11-1938-2020-سجل عام مركبة - 2026/09/22 تنفيذ الرصيفة",
                          "court":  "تنفيذ الرصيفة",
                          "caseNumber":  "ا 13-11-1938-2020-سجل عام",
                          "status":  "قيد التنفيذ",
                          "announcement":  "اعلان بيع",
-                         "announcementStart":  "20/08/2026 00:00:00",
-                         "announcementEnd":  "20/09/2026 14:35:00",
+                         "announcementStart":  "22/09/2026 00:00:00",
+                         "announcementEnd":  "21/10/2026 14:35:00",
                          "startingAmount":  "1",
                          "estimatedValue":  "400",
                          "currentAmount":  "0",
@@ -112174,19 +112174,19 @@
                          "caseId":  10983129,
                          "image":  "images/50112.jpg",
                          "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DTL0qpdhEfiOZ4DaGEQ4b-9Qa7rN2iVy_hi0broDebw",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
-                         "announcementSerial":  6
+                         "lastSeenInListingAt":  "2026-10-05T09:56:10Z",
+                         "announcementSerial":  7
                      },
                      {
                          "id":  50115,
                          "category":  "مركبة",
-                         "header":  "رقم المزاد :13-11-2078-2022-سجل عام مركبة - 2026/07/08 تنفيذ الرصيفة",
+                         "header":  "رقم المزاد :(50115)/ 13-11-2078-2022-سجل عام مركبة - 2026/09/17 تنفيذ الرصيفة",
                          "court":  "تنفيذ الرصيفة",
                          "caseNumber":  "ا 13-11-2078-2022-سجل عام",
                          "status":  "قيد التنفيذ",
                          "announcement":  "اعلان بيع",
-                         "announcementStart":  "08/07/2026 00:00:00",
-                         "announcementEnd":  "06/08/2026 14:40:00",
+                         "announcementStart":  "17/09/2026 00:00:00",
+                         "announcementEnd":  "16/10/2026 14:40:00",
                          "startingAmount":  "1",
                          "estimatedValue":  "250",
                          "currentAmount":  "0",
@@ -112226,7 +112226,8 @@
                          "caseId":  12770915,
                          "image":  "images/50115.jpg",
                          "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DTL0qpdhEfiOZ4DaGEQ4b-9Qa7rN2iVy_hi0broDebw",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:56:03Z",
+                         "announcementSerial":  7
                      },
                      {
                          "id":  49811,
@@ -113369,13 +113370,13 @@
                      {
                          "id":  48607,
                          "category":  "مركبة",
-                         "header":  "رقم المزاد :(48607)/ 28-11-605-2020-سجل عام مركبة - 2026/09/14 تنفيذ بني عبيد",
+                         "header":  "رقم المزاد :(48607)/ 28-11-605-2020-سجل عام مركبة - 2026/09/30 تنفيذ بني عبيد",
                          "court":  "تنفيذ بني عبيد",
                          "caseNumber":  "ا 28-11-605-2020-سجل عام",
                          "status":  "قيد التنفيذ",
                          "announcement":  "اعلان اعادة مزايدة / المادة 97 ب",
-                         "announcementStart":  "14/09/2026 08:00:00",
-                         "announcementEnd":  "14/09/2026 14:30:00",
+                         "announcementStart":  "30/09/2026 08:00:00",
+                         "announcementEnd":  "30/09/2026 15:00:00",
                          "startingAmount":  "400",
                          "estimatedValue":  "800",
                          "currentAmount":  "0",
@@ -113413,9 +113414,9 @@
                                          "تاريخ النشر":  "05/05/2026"
                                      },
                          "image":  "images/48607.jpg",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:56:19Z",
                          "caseId":  10826236,
-                         "announcementSerial":  13,
+                         "announcementSerial":  14,
                          "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5wercl769zWbah33dSc3Kvk3-CFVOQIIcRxnsEsYm_Xw",
                          "pdfPath":  "reports/48607.pdf"
                      },
@@ -113967,13 +113968,13 @@
                      {
                          "id":  49197,
                          "category":  "مركبة",
-                         "header":  "رقم المزاد :13-11-3213-2021-سجل عام مركبة - 2026/07/29 تنفيذ الرصيفة",
+                         "header":  "رقم المزاد :(49197)/ 13-11-3213-2021-سجل عام مركبة - 2026/09/04 تنفيذ الرصيفة",
                          "court":  "تنفيذ الرصيفة",
                          "caseNumber":  "ا 13-11-3213-2021-سجل عام",
                          "status":  "قيد التنفيذ",
                          "announcement":  "اعلان بيع",
-                         "announcementStart":  "29/07/2026 00:00:00",
-                         "announcementEnd":  "27/08/2026 14:40:00",
+                         "announcementStart":  "04/09/2026 00:00:00",
+                         "announcementEnd":  "04/10/2026 14:40:00",
                          "startingAmount":  "1",
                          "estimatedValue":  "450",
                          "currentAmount":  "0",
@@ -114013,8 +114014,9 @@
                          "image":  "images/49197.jpg",
                          "caseId":  12006391,
                          "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da77vrxn9AZxPtwsOz4h1X7BhGAbiRMwFQPdJGFPQDMLBw",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
-                         "detailUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfbI69KPKhxL0S2nq60ZEp94e1Jln6H2eEu_JXLHcAljjb30UU7TkRQ5rJHa52Z9DPaIv2iVjh9SsxbJt0Zmu2Vg"
+                         "lastSeenInListingAt":  "2026-10-05T09:56:19Z",
+                         "detailUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfbI69KPKhxL0S2nq60ZEp94e1Jln6H2eEu_JXLHcAljjb30UU7TkRQ5rJHa52Z9DPaIv2iVjh9SsxbJt0Zmu2Vg",
+                         "announcementSerial":  9
                      },
                      {
                          "id":  50819,
@@ -116409,13 +116411,13 @@
                      {
                          "id":  39317,
                          "category":  "مركبة",
-                         "header":  "رقم المزاد :13-11-63-2023-سجل عام مركبة - 2026/06/11 تنفيذ الرصيفة",
+                         "header":  "رقم المزاد :(39317)/ 13-11-63-2023-سجل عام مركبة - 2026/09/17 تنفيذ الرصيفة",
                          "court":  "تنفيذ الرصيفة",
                          "caseNumber":  "ا 13-11-63-2023-سجل عام",
                          "status":  "قيد التنفيذ",
                          "announcement":  "اعلان بيع",
-                         "announcementStart":  "04/05/2026 00:00:00",
-                         "announcementEnd":  "12/07/2026 14:40:00",
+                         "announcementStart":  "17/09/2026 00:00:00",
+                         "announcementEnd":  "18/10/2026 14:40:00",
                          "startingAmount":  "1",
                          "estimatedValue":  "1000",
                          "currentAmount":  "0",
@@ -116454,8 +116456,9 @@
                                      },
                          "image":  "images/39317.jpg",
                          "caseId":  12902449,
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
-                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5tpQZAsagmuKv4EffTwgWuCBAQTExcRRIMHyQI4UB4qQ"
+                         "lastSeenInListingAt":  "2026-10-05T09:56:10Z",
+                         "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5tpQZAsagmuKv4EffTwgWuCBAQTExcRRIMHyQI4UB4qQ",
+                         "announcementSerial":  15
                      },
                      {
                          "id":  45993,
@@ -188399,13 +188402,13 @@
                      {
                          "id":  46009,
                          "category":  "مركبة",
-                         "header":  "رقم المزاد :3-11-3988-2024-سجل عام مركبة - 2026/01/21 تنفيذ عمان / قسم شرق عمان",
+                         "header":  "رقم المزاد :(46009)/ 3-11-3988-2024-سجل عام مركبة - 2026/09/16 تنفيذ عمان / قسم شرق عمان",
                          "court":  "تنفيذ عمان / قسم شرق عمان",
                          "caseNumber":  "ا 3-11-3988-2024-سجل عام",
                          "status":  "قيد التنفيذ",
                          "announcement":  "اعلان اعادة مزايدة / المادة 97 ب",
-                         "announcementStart":  "21/01/2026 00:00:00",
-                         "announcementEnd":  "01/04/2026 15:00:00",
+                         "announcementStart":  "16/09/2026 00:00:00",
+                         "announcementEnd":  "06/10/2026 14:00:00",
                          "startingAmount":  "3250",
                          "estimatedValue":  "6500",
                          "currentAmount":  "3330",
@@ -188445,7 +188448,8 @@
                          "caseId":  14519156,
                          "image":  "images/46009.jpg",
                          "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DTL0qpdhEfiOZ4DaGEQ4b-9Qa7rN2iVy_hi0broDebw",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:58:16Z",
+                         "announcementSerial":  5
                      },
                      {
                          "id":  49825,
@@ -193292,18 +193296,18 @@
                      {
                          "id":  48468,
                          "category":  "مركبة",
-                         "header":  "رقم المزاد :5-11-30649-2025-سجل عام مركبة - 2026/01/09 تنفيذ عمان",
+                         "header":  "رقم المزاد :(48468)/ 5-11-30649-2025-سجل عام مركبة - 2026/09/28 تنفيذ عمان",
                          "court":  "تنفيذ عمان",
                          "caseNumber":  "ا 5-11-30649-2025-سجل عام",
                          "status":  "قيد التنفيذ",
                          "announcement":  "اعلان بيع",
-                         "announcementStart":  "09/01/2026 00:00:00",
-                         "announcementEnd":  "27/01/2026 10:50:00",
+                         "announcementStart":  "28/09/2026 00:00:00",
+                         "announcementEnd":  "08/10/2026 11:30:00",
                          "startingAmount":  "7000",
                          "estimatedValue":  "14000",
-                         "currentAmount":  "0",
+                         "currentAmount":  "8651",
                          "minIncrement":  "50 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "4",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "20053",
                          "publishedAt":  "08/01/2026",
@@ -193336,7 +193340,9 @@
                                          "تاريخ النشر":  "08/01/2026"
                                      },
                          "image":  "images/48468.jpg",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:48Z",
+                         "caseId":  15294106,
+                         "announcementSerial":  3
                      },
                      {
                          "id":  46314,
@@ -213949,13 +213955,13 @@
                          "id":  50926,
                          "caseId":  15230362,
                          "category":  "مركبة",
-                         "header":  "رقم المزاد :3-11-4860-2025-سجل عام مركبة - 2026/03/03 تنفيذ عمان / قسم شرق عمان",
+                         "header":  "رقم المزاد :(50926)/ 3-11-4860-2025-سجل عام مركبة - 2026/09/16 تنفيذ عمان / قسم شرق عمان",
                          "court":  "تنفيذ عمان / قسم شرق عمان",
                          "caseNumber":  "ا 3-11-4860-2025-سجل عام",
                          "status":  "قيد التنفيذ",
-                         "announcement":  "اعلان بيع",
-                         "announcementStart":  "03/03/2026 00:00:00",
-                         "announcementEnd":  "13/05/2026 14:35:00",
+                         "announcement":  "اعلان اعادة مزايدة / المادة 97 ب",
+                         "announcementStart":  "16/09/2026 00:00:00",
+                         "announcementEnd":  "06/10/2026 14:05:00",
                          "startingAmount":  "1350",
                          "estimatedValue":  "2700",
                          "currentAmount":  "0",
@@ -213993,7 +213999,8 @@
                                          "العدد":  "20106",
                                          "تاريخ النشر":  "02/03/2026"
                                      },
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:29Z",
+                         "announcementSerial":  3
                      },
                      {
                          "id":  49129,
@@ -286598,13 +286605,13 @@
                          "id":  47949,
                          "caseId":  12837165,
                          "category":  "مركبة",
-                         "header":  "رقم المزاد :12-11-2919-2022-سجل عام مركبة - 2026/05/19 تنفيذ مادبا",
+                         "header":  "رقم المزاد :(47949)/ 12-11-2919-2022-سجل عام مركبة - 2026/10/04 تنفيذ مادبا",
                          "court":  "تنفيذ مادبا",
                          "caseNumber":  "ا 12-11-2919-2022-سجل عام",
                          "status":  "قيد التنفيذ",
                          "announcement":  "اعلان بيع",
-                         "announcementStart":  "19/05/2026 08:00:00",
-                         "announcementEnd":  "04/06/2026 13:00:00",
+                         "announcementStart":  "04/10/2026 08:00:00",
+                         "announcementEnd":  "08/10/2026 13:00:00",
                          "startingAmount":  "900",
                          "estimatedValue":  "1800",
                          "currentAmount":  "1520",
@@ -286643,7 +286650,8 @@
                                          "تاريخ النشر":  "18/05/2026"
                                      },
                          "firstSeenAt":  "2026-07-01T07:50:48Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:48Z",
+                         "announcementSerial":  3
                      },
                      {
                          "id":  51239,
@@ -299861,13 +299869,13 @@
                          "id":  52131,
                          "caseId":  15309781,
                          "category":  "مركبة",
-                         "header":  "رقم المزاد :5-11-32206-2025-سجل عام مركبة - 2026/06/22 تنفيذ عمان",
+                         "header":  "رقم المزاد :(52131)/ 5-11-32206-2025-سجل عام مركبة - 2026/09/17 تنفيذ عمان",
                          "court":  "تنفيذ عمان",
                          "caseNumber":  "ا 5-11-32206-2025-سجل عام",
                          "status":  "قيد التنفيذ",
                          "announcement":  "اعلان بيع",
-                         "announcementStart":  "22/06/2026 00:00:00",
-                         "announcementEnd":  "07/07/2026 10:30:00",
+                         "announcementStart":  "17/09/2026 00:00:00",
+                         "announcementEnd":  "06/10/2026 12:30:00",
                          "startingAmount":  "1000",
                          "estimatedValue":  "2000",
                          "currentAmount":  "0",
@@ -299905,8 +299913,9 @@
                                          "تاريخ النشر":  "21/06/2026"
                                      },
                          "firstSeenAt":  "2026-07-05T05:05:13Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
-                         "image":  "images/52131.jpg"
+                         "lastSeenInListingAt":  "2026-10-05T09:58:16Z",
+                         "image":  "images/52131.jpg",
+                         "announcementSerial":  2
                      },
                      {
                          "id":  52132,
@@ -314050,13 +314059,13 @@
                          "id":  51528,
                          "caseId":  15300405,
                          "category":  "مركبة",
-                         "header":  "رقم المزاد :3-11-6008-2025-سجل عام مركبة - 2026/03/19 تنفيذ عمان / قسم شرق عمان",
+                         "header":  "رقم المزاد :(51528)/ 3-11-6008-2025-سجل عام مركبة - 2026/09/16 تنفيذ عمان / قسم شرق عمان",
                          "court":  "تنفيذ عمان / قسم شرق عمان",
                          "caseNumber":  "ا 3-11-6008-2025-سجل عام",
                          "status":  "قيد التنفيذ",
-                         "announcement":  "اعلان بيع",
-                         "announcementStart":  "19/03/2026 00:00:00",
-                         "announcementEnd":  "17/06/2026 14:10:00",
+                         "announcement":  "اعلان اعادة مزايدة / المادة 97 ب",
+                         "announcementStart":  "16/09/2026 00:00:00",
+                         "announcementEnd":  "06/10/2026 14:10:00",
                          "startingAmount":  "1750",
                          "estimatedValue":  "3500",
                          "currentAmount":  "0",
@@ -314095,7 +314104,8 @@
                                          "تاريخ النشر":  "18/03/2026"
                                      },
                          "firstSeenAt":  "2026-07-07T07:50:20Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:29Z",
+                         "announcementSerial":  3
                      },
                      {
                          "id":  51627,
@@ -314152,13 +314162,13 @@
                          "id":  51625,
                          "caseId":  15334693,
                          "category":  "مركبة",
-                         "header":  "رقم المزاد :5-11-34297-2025-سجل عام مركبة - 2026/06/04 تنفيذ عمان",
+                         "header":  "رقم المزاد :(51625)/ 5-11-34297-2025-سجل عام مركبة - 2026/10/02 تنفيذ عمان",
                          "court":  "تنفيذ عمان",
                          "caseNumber":  "ا 5-11-34297-2025-سجل عام",
                          "status":  "قيد التنفيذ",
                          "announcement":  "اعلان بيع",
-                         "announcementStart":  "04/06/2026 00:00:00",
-                         "announcementEnd":  "17/06/2026 13:20:00",
+                         "announcementStart":  "02/10/2026 00:00:00",
+                         "announcementEnd":  "13/10/2026 14:30:00",
                          "startingAmount":  "375",
                          "estimatedValue":  "750",
                          "currentAmount":  "0",
@@ -314197,7 +314207,8 @@
                                          "تاريخ النشر":  "03/06/2026"
                                      },
                          "firstSeenAt":  "2026-07-07T07:50:20Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:56:03Z",
+                         "announcementSerial":  2
                      },
                      {
                          "id":  36259,
@@ -318345,13 +318356,13 @@
                          "id":  52050,
                          "caseId":  11387709,
                          "category":  "مركبة",
-                         "header":  "رقم المزاد :(52050)/ 32-11-277-2021-سجل عام مركبة - 2026/08/16 تنفيذ معان",
+                         "header":  "رقم المزاد :(52050)/ 32-11-277-2021-سجل عام مركبة - 2026/09/25 تنفيذ معان",
                          "court":  "تنفيذ معان",
                          "caseNumber":  "ا 32-11-277-2021-سجل عام",
                          "status":  "قيد التنفيذ",
                          "announcement":  "اعلان بيع",
-                         "announcementStart":  "16/08/2026 00:00:00",
-                         "announcementEnd":  "14/09/2026 15:00:00",
+                         "announcementStart":  "25/09/2026 00:00:00",
+                         "announcementEnd":  "24/10/2026 15:00:00",
                          "startingAmount":  "700",
                          "estimatedValue":  "1400",
                          "currentAmount":  "0",
@@ -318389,11 +318400,11 @@
                                          "تاريخ النشر":  "30/06/2026"
                                      },
                          "firstSeenAt":  "2026-07-07T08:35:58Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:56:10Z",
                          "image":  "images/52050.jpg",
                          "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4oogLwsf6urMvJbOUy47pQohiIX9KUqUuLELH3YX3E7g",
                          "pdfPath":  "reports/52050.pdf",
-                         "announcementSerial":  2
+                         "announcementSerial":  3
                      },
                      {
                          "id":  52086,
@@ -607758,18 +607769,18 @@
                          "id":  53321,
                          "caseId":  9841751,
                          "category":  "مركبة",
-                         "header":  "رقم المزاد :(53321)/ 1-11-736-2019-سجل عام مركبة - 2026/08/24 تنفيذ عمان / قسم شمال عمان",
+                         "header":  "رقم المزاد :(53321)/ 1-11-736-2019-سجل عام مركبة - 2026/09/18 تنفيذ عمان / قسم شمال عمان",
                          "court":  "تنفيذ عمان / قسم شمال عمان",
                          "caseNumber":  "ا 1-11-736-2019-سجل عام",
                          "status":  "قيد التنفيذ",
                          "announcement":  "اعلان بيع",
-                         "announcementStart":  "24/08/2026 00:00:00",
-                         "announcementEnd":  "13/09/2026 14:00:00",
+                         "announcementStart":  "18/09/2026 00:00:00",
+                         "announcementEnd":  "04/10/2026 14:00:00",
                          "startingAmount":  "1600",
                          "estimatedValue":  "3200",
-                         "currentAmount":  "0",
+                         "currentAmount":  "1600",
                          "minIncrement":  "50 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "1",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "20270",
                          "publishedAt":  "23/08/2026",
@@ -607802,11 +607813,12 @@
                                          "تاريخ النشر":  "23/08/2026"
                                      },
                          "firstSeenAt":  "2026-08-27T14:56:34Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:56:19Z",
                          "image":  "images/53321.jpg",
                          "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5idiimQUgr2Ni6P1CgEnf3yMyue8brNGugKwlN1pUzJw",
                          "pdfPath":  "reports/53321.pdf",
-                         "detailUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfbI69KPKhxL0S2nq60ZEp94e1Jln6H2eEu_JXLHcAljj2heztVnAlwe1iRRLo4s4hX-IB_ci26Rw9zVEXyBGitI"
+                         "detailUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfbI69KPKhxL0S2nq60ZEp94e1Jln6H2eEu_JXLHcAljj2heztVnAlwe1iRRLo4s4hX-IB_ci26Rw9zVEXyBGitI",
+                         "announcementSerial":  2
                      },
                      {
                          "id":  53327,
@@ -607865,13 +607877,13 @@
                          "id":  53241,
                          "caseId":  12173484,
                          "category":  "مركبة",
-                         "header":  "رقم المزاد :(53241)/ 13-11-511-2022-سجل عام مركبة - 2026/08/18 تنفيذ الرصيفة",
+                         "header":  "رقم المزاد :(53241)/ 13-11-511-2022-سجل عام مركبة - 2026/09/18 تنفيذ الرصيفة",
                          "court":  "تنفيذ الرصيفة",
                          "caseNumber":  "ا 13-11-511-2022-سجل عام",
                          "status":  "قيد التنفيذ",
                          "announcement":  "اعلان بيع",
-                         "announcementStart":  "18/08/2026 00:00:00",
-                         "announcementEnd":  "16/09/2026 14:40:00",
+                         "announcementStart":  "18/09/2026 00:00:00",
+                         "announcementEnd":  "18/10/2026 14:40:00",
                          "startingAmount":  "1",
                          "estimatedValue":  "500",
                          "currentAmount":  "0",
@@ -607909,10 +607921,11 @@
                                          "تاريخ النشر":  "17/08/2026"
                                      },
                          "firstSeenAt":  "2026-08-27T14:56:34Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:56:10Z",
                          "image":  "images/53241.jpg",
                          "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6jxzEgyYascrvktWItrOgDpyyWgwUOKpLEpXbr67uyZA",
-                         "pdfPath":  "reports/53241.pdf"
+                         "pdfPath":  "reports/53241.pdf",
+                         "announcementSerial":  2
                      },
                      {
                          "id":  53197,
@@ -607971,13 +607984,13 @@
                          "id":  53195,
                          "caseId":  13982429,
                          "category":  "مركبة",
-                         "header":  "رقم المزاد :(53195)/ 32-11-1569-2023-سجل عام مركبة - 2026/08/20 تنفيذ معان",
+                         "header":  "رقم المزاد :(53195)/ 32-11-1569-2023-سجل عام مركبة - 2026/09/25 تنفيذ معان",
                          "court":  "تنفيذ معان",
                          "caseNumber":  "ا 32-11-1569-2023-سجل عام",
                          "status":  "قيد التنفيذ",
                          "announcement":  "اعلان بيع",
-                         "announcementStart":  "20/08/2026 00:00:00",
-                         "announcementEnd":  "18/09/2026 15:00:00",
+                         "announcementStart":  "25/09/2026 00:00:00",
+                         "announcementEnd":  "24/10/2026 15:00:00",
                          "startingAmount":  "250",
                          "estimatedValue":  "500",
                          "currentAmount":  "0",
@@ -608015,10 +608028,11 @@
                                          "تاريخ النشر":  "19/08/2026"
                                      },
                          "firstSeenAt":  "2026-08-27T14:56:34Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:56:10Z",
                          "image":  "images/53195.jpg",
                          "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6Mav7qC-1bo-x0DVc0-KjAOVHTBLp4e2cLbs6jFbU-Gg",
-                         "pdfPath":  "reports/53195.pdf"
+                         "pdfPath":  "reports/53195.pdf",
+                         "announcementSerial":  2
                      },
                      {
                          "id":  53296,
@@ -655692,14 +655706,14 @@
                          "id":  53413,
                          "caseId":  15750964,
                          "category":  "مركبة",
-                         "header":  "رقم المزاد :(53413)/ 3-11-1917-2026-سجل عام مركبة - 2026/08/24 تنفيذ عمان / قسم شرق عمان",
+                         "header":  "رقم المزاد :(53413)/ 3-11-1917-2026-سجل عام مركبة - 2026/09/23 تنفيذ عمان / قسم شرق عمان",
                          "court":  "تنفيذ عمان / قسم شرق عمان",
                          "caseNumber":  "ا 3-11-1917-2026-سجل عام",
                          "status":  "قيد التنفيذ",
-                         "announcement":  "اعلان بيع",
-                         "announcementSerial":  1,
-                         "announcementStart":  "24/08/2026 00:00:00",
-                         "announcementEnd":  "09/09/2026 14:55:00",
+                         "announcement":  "اعلان اعادة مزايدة / المادة 97 ب",
+                         "announcementSerial":  2,
+                         "announcementStart":  "23/09/2026 00:00:00",
+                         "announcementEnd":  "06/10/2026 14:25:00",
                          "startingAmount":  "4350",
                          "estimatedValue":  "5800",
                          "currentAmount":  "0",
@@ -655737,7 +655751,7 @@
                                          "تاريخ النشر":  "23/08/2026"
                                      },
                          "firstSeenAt":  "2026-09-08T07:18:21Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:55:29Z",
                          "image":  "images/53413.jpg"
                      },
                      {
@@ -683438,14 +683452,14 @@
                          "id":  53448,
                          "caseId":  15117404,
                          "category":  "مركبة",
-                         "header":  "رقم المزاد :(53448)/ 3-11-3758-2025-سجل عام مركبة - 2026/08/17 تنفيذ عمان / قسم شرق عمان",
+                         "header":  "رقم المزاد :(53448)/ 3-11-3758-2025-سجل عام مركبة - 2026/09/23 تنفيذ عمان / قسم شرق عمان",
                          "court":  "تنفيذ عمان / قسم شرق عمان",
                          "caseNumber":  "ا 3-11-3758-2025-سجل عام",
                          "status":  "قيد التنفيذ",
-                         "announcement":  "اعلان بيع",
-                         "announcementSerial":  1,
-                         "announcementStart":  "17/08/2026 00:00:00",
-                         "announcementEnd":  "16/09/2026 14:50:00",
+                         "announcement":  "اعلان اعادة مزايدة / المادة 97 ب",
+                         "announcementSerial":  2,
+                         "announcementStart":  "23/09/2026 00:00:00",
+                         "announcementEnd":  "07/10/2026 14:50:00",
                          "startingAmount":  "2250",
                          "estimatedValue":  "3000",
                          "currentAmount":  "0",
@@ -683483,7 +683497,7 @@
                                          "تاريخ النشر":  "16/08/2026"
                                      },
                          "firstSeenAt":  "2026-09-13T14:00:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:55:35Z",
                          "image":  "images/53448.jpg",
                          "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6i1gKimHrQSD0evQp5pywWaa7YzfOVAv2fsGM3fuLOJA",
                          "pdfPath":  "reports/53448.pdf"
@@ -698438,7 +698452,7 @@
                                          "تاريخ النشر":  "08/09/2026"
                                      },
                          "firstSeenAt":  "2026-09-13T14:29:25Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:55:35Z",
                          "image":  "images/53671.jpg",
                          "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da76vfVLMiG8z6wvWrJ_lUvAAvUrA1NJ5wglg6bDQk9kOQ",
                          "pdfPath":  "reports/53671.pdf",
@@ -723318,7 +723332,7 @@
                                          "تاريخ النشر":  "22/09/2026"
                                      },
                          "firstSeenAt":  "2026-09-29T20:22:04Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:53:54Z",
                          "image":  "images/53929.jpg"
                      },
                      {
@@ -723424,7 +723438,7 @@
                                          "تاريخ النشر":  "22/09/2026"
                                      },
                          "firstSeenAt":  "2026-09-29T20:22:04Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:53:54Z",
                          "image":  "images/53931.jpg"
                      },
                      {
@@ -723529,7 +723543,7 @@
                                          "تاريخ النشر":  "22/09/2026"
                                      },
                          "firstSeenAt":  "2026-09-29T20:22:04Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:53:54Z"
                      },
                      {
                          "id":  53935,
@@ -723580,7 +723594,7 @@
                                          "تاريخ النشر":  "22/09/2026"
                                      },
                          "firstSeenAt":  "2026-09-29T20:22:04Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:53:54Z",
                          "image":  "images/53935.jpg"
                      },
                      {
@@ -723736,7 +723750,7 @@
                                          "تاريخ النشر":  "21/09/2026"
                                      },
                          "firstSeenAt":  "2026-09-29T20:22:04Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:53:54Z",
                          "image":  "images/54065.png"
                      },
                      {
@@ -723788,7 +723802,7 @@
                                          "تاريخ النشر":  "10/09/2026"
                                      },
                          "firstSeenAt":  "2026-09-29T20:22:04Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:53:54Z",
                          "image":  "images/53756.jpg"
                      },
                      {
@@ -724360,7 +724374,7 @@
                                          "تاريخ النشر":  "02/09/2026"
                                      },
                          "firstSeenAt":  "2026-09-29T20:22:04Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:56:19Z",
                          "image":  "images/54062.jpg"
                      },
                      {
@@ -724374,12 +724388,12 @@
                          "announcement":  "اعلان بيع",
                          "announcementSerial":  1,
                          "announcementStart":  "23/09/2026 00:00:00",
-                         "announcementEnd":  "30/09/2026 15:00:00",
+                         "announcementEnd":  "30/09/2026 15:11:13",
                          "startingAmount":  "2500",
                          "estimatedValue":  "5000",
-                         "currentAmount":  "0",
+                         "currentAmount":  "6290",
                          "minIncrement":  "20 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "23",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "20300",
                          "publishedAt":  "22/09/2026",
@@ -724412,7 +724426,7 @@
                                          "تاريخ النشر":  "22/09/2026"
                                      },
                          "firstSeenAt":  "2026-09-29T20:22:04Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:56:19Z",
                          "image":  "images/53921.jpg"
                      },
                      {
@@ -724426,12 +724440,12 @@
                          "announcement":  "اعلان بيع",
                          "announcementSerial":  1,
                          "announcementStart":  "30/09/2026 08:00:00",
-                         "announcementEnd":  "30/09/2026 15:00:00",
+                         "announcementEnd":  "30/09/2026 15:37:51",
                          "startingAmount":  "2500",
                          "estimatedValue":  "5000",
-                         "currentAmount":  "0",
+                         "currentAmount":  "6775",
                          "minIncrement":  "20 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "62",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "20294",
                          "publishedAt":  "16/09/2026",
@@ -724464,7 +724478,7 @@
                                          "تاريخ النشر":  "16/09/2026"
                                      },
                          "firstSeenAt":  "2026-09-29T20:22:04Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:56:19Z",
                          "image":  "images/53813.jpg"
                      },
                      {
@@ -724620,7 +724634,7 @@
                                          "تاريخ النشر":  "22/09/2026"
                                      },
                          "firstSeenAt":  "2026-09-29T20:22:04Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:56:19Z",
                          "image":  "images/54036.jpg",
                          "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7Pz3xtWpRYJ96KEIArxX0QZFcaTuXdAi7qVSe4_FJddg",
                          "pdfPath":  "reports/54036.pdf"
@@ -724636,12 +724650,12 @@
                          "announcement":  "اعلان بيع",
                          "announcementSerial":  1,
                          "announcementStart":  "23/09/2026 00:00:00",
-                         "announcementEnd":  "01/10/2026 15:00:00",
+                         "announcementEnd":  "01/10/2026 15:20:12",
                          "startingAmount":  "2500",
                          "estimatedValue":  "5000",
-                         "currentAmount":  "0",
+                         "currentAmount":  "4080",
                          "minIncrement":  "20 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "37",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "20300",
                          "publishedAt":  "22/09/2026",
@@ -724674,7 +724688,7 @@
                                          "تاريخ النشر":  "22/09/2026"
                                      },
                          "firstSeenAt":  "2026-09-29T20:22:04Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:56:19Z",
                          "image":  "images/54039.jpg",
                          "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6HJZ7vc-sR9-7XOq5LBmBNAWa3ppXSsAxc0pd8f59f-g",
                          "pdfPath":  "reports/54039.pdf"
@@ -724690,12 +724704,12 @@
                          "announcement":  "اعلان بيع",
                          "announcementSerial":  1,
                          "announcementStart":  "23/09/2026 00:00:00",
-                         "announcementEnd":  "01/10/2026 15:00:00",
+                         "announcementEnd":  "01/10/2026 15:37:27",
                          "startingAmount":  "1400",
                          "estimatedValue":  "2800",
-                         "currentAmount":  "0",
+                         "currentAmount":  "2515",
                          "minIncrement":  "20 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "28",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "20300",
                          "publishedAt":  "22/09/2026",
@@ -724728,7 +724742,7 @@
                                          "تاريخ النشر":  "22/09/2026"
                                      },
                          "firstSeenAt":  "2026-09-29T20:22:04Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:56:19Z",
                          "image":  "images/53989.jpg",
                          "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6YrP7Y8CjjsBbeIftKUnOJy55QONOVnH4PzidAgSpphQ",
                          "pdfPath":  "reports/53989.pdf"
@@ -725050,7 +725064,7 @@
                                          "تاريخ النشر":  "16/09/2026"
                                      },
                          "firstSeenAt":  "2026-09-29T20:22:04Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:38:44Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:59:51Z",
                          "image":  "images/53815.jpg",
                          "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7sbpfZ7TeXclgpIuFAALK-ZEB6AmkwTcxzRFibHkkjKA",
                          "pdfPath":  "reports/53815.pdf",
@@ -739617,12 +739631,12 @@
                          "announcement":  "اعلان بيع",
                          "announcementSerial":  1,
                          "announcementStart":  "01/10/2026 00:00:00",
-                         "announcementEnd":  "05/10/2026 12:00:00",
+                         "announcementEnd":  "05/10/2026 12:20:36",
                          "startingAmount":  "1150",
                          "estimatedValue":  "2300",
-                         "currentAmount":  "1170",
+                         "currentAmount":  "2711.432",
                          "minIncrement":  "20 دينار اردني",
-                         "numBids":  "2",
+                         "numBids":  "33",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "20301",
                          "publishedAt":  "30/09/2026",
@@ -739655,7 +739669,7 @@
                                          "تاريخ النشر":  "30/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-03T06:01:52Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:56:10Z",
                          "image":  "images/54085.jpg",
                          "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da70DcG5GK6ZuvqS8_Ibo3pqetpYW-PJ83KNzdaQqwJYog",
                          "pdfPath":  "reports/54085.pdf"
@@ -739671,16 +739685,16 @@
                          "announcement":  "اعلان بيع",
                          "announcementSerial":  1,
                          "announcementStart":  "28/09/2026 00:00:00",
-                         "announcementEnd":  "05/10/2026 12:39:36",
+                         "announcementEnd":  "05/10/2026 12:47:06",
                          "startingAmount":  "3300",
                          "estimatedValue":  "6600",
-                         "currentAmount":  "4300",
+                         "currentAmount":  "4540",
                          "minIncrement":  "20 دينار اردني",
-                         "numBids":  "14",
+                         "numBids":  "20",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "20305",
                          "publishedAt":  "27/09/2026",
-                         "endDate":  "2026-10-05 12:39:36",
+                         "endDate":  "2026-10-05 12:47:06",
                          "notes":  "",
                          "sourceUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY\u0026auction=54086",
                          "details":  {
@@ -739709,7 +739723,7 @@
                                          "تاريخ النشر":  "27/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-03T06:01:52Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:38:44Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:56:10Z",
                          "image":  "images/54086.jpg",
                          "detailUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfbI69KPKhxL0S2nq60ZEp94e1Jln6H2eEu_JXLHcAljjp05GjaqqkI5Mnq9-HEkRJKvdDAUFb6RlFFvPCQELVlE"
                      },
@@ -739762,7 +739776,7 @@
                                          "تاريخ النشر":  "27/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-03T06:01:52Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:38:44Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:59:51Z",
                          "image":  "images/54137.jpg",
                          "detailUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfbI69KPKhxL0S2nq60ZEp94e1Jln6H2eEu_JXLHcAljjGHVsENku5dATFxsuNthdJkgNAUN9e6QvXxgGDtsr4-U",
                          "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7izeP3jrl9Kp7f-rEo2JJIePxLZ0ssvi_eLJuScqySkA",
@@ -739817,7 +739831,7 @@
                                          "تاريخ النشر":  "01/10/2026"
                                      },
                          "firstSeenAt":  "2026-10-03T06:01:52Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:38:44Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:59:51Z",
                          "image":  "images/54126.jpg",
                          "detailUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfbI69KPKhxL0S2nq60ZEp94e1Jln6H2eEu_JXLHcAljjiHKo0Xuaij8vucMU7RvSweVWa1ZSeZ545lvXpyHYWyU"
                      },
@@ -739870,7 +739884,7 @@
                                          "تاريخ النشر":  "30/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-03T06:01:52Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:38:44Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:59:51Z",
                          "image":  "images/54139.jpg",
                          "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7VIHGQ6rzSo1weUPcldc8q9LZk5BSQEmPmwTnDo3cS2Q",
                          "pdfPath":  "reports/54139.pdf"
@@ -741092,7 +741106,7 @@
                                          "تاريخ النشر":  "01/10/2026"
                                      },
                          "firstSeenAt":  "2026-10-03T22:00:24Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:38:44Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:59:51Z",
                          "image":  "images/54127.jpg",
                          "detailUrl":  "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfbI69KPKhxL0S2nq60ZEp94e1Jln6H2eEu_JXLHcAljj-b_hRjem1vhsnw6Iw31XMuvHMJsvVYL9Ih7qAsHmRJY"
                      },
@@ -741145,7 +741159,7 @@
                                          "تاريخ النشر":  "30/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-03T22:00:24Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:38:44Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:59:51Z",
                          "image":  "images/54096.jpg",
                          "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5I23mdzBhqgb04ClcnTAbaysCdRb0_YuxqDw8VwgLHbQ",
                          "pdfPath":  "reports/54096.pdf"
@@ -741199,7 +741213,7 @@
                                          "تاريخ النشر":  "30/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-03T22:00:24Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:38:44Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:59:51Z",
                          "image":  "images/54098.jpg"
                      },
                      {
@@ -741251,7 +741265,7 @@
                                          "تاريخ النشر":  "24/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-03T22:00:24Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:38:44Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:59:51Z",
                          "image":  "images/54145.jpg",
                          "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7dKl-m-otolFhqkWDZ8IXS5auD0lRLBeyxgnDlyZDILQ",
                          "pdfPath":  "reports/54145.pdf"
@@ -741305,7 +741319,7 @@
                                          "تاريخ النشر":  "23/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-03T22:00:24Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:38:44Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:59:51Z",
                          "image":  "images/54146.jpg",
                          "reportUrl":  "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da54JyG8G1mJDpkGZdYJfFj6vd6MutTRdf3P_LOo-0V_rg",
                          "pdfPath":  "reports/54146.pdf"
@@ -741359,7 +741373,7 @@
                                          "تاريخ النشر":  "23/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-03T22:00:24Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:59:51Z",
                          "image":  "images/54147.jpg"
                      },
                      {
@@ -741411,7 +741425,7 @@
                                          "تاريخ النشر":  "23/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-03T22:00:24Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:58:10Z",
                          "image":  "images/54148.jpg"
                      },
                      {
@@ -741428,9 +741442,9 @@
                          "announcementEnd":  "06/10/2026 10:40:00",
                          "startingAmount":  "3000",
                          "estimatedValue":  "6000",
-                         "currentAmount":  "0",
+                         "currentAmount":  "3400.021",
                          "minIncrement":  "20 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "7",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "0",
                          "publishedAt":  "22/09/2026",
@@ -741463,7 +741477,7 @@
                                          "تاريخ النشر":  "22/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-03T22:00:24Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:58:10Z",
                          "image":  "images/54149.jpg"
                      },
                      {
@@ -741480,9 +741494,9 @@
                          "announcementEnd":  "06/10/2026 10:50:00",
                          "startingAmount":  "1500",
                          "estimatedValue":  "3000",
-                         "currentAmount":  "0",
+                         "currentAmount":  "2350",
                          "minIncrement":  "20 دينار اردني",
-                         "numBids":  "0",
+                         "numBids":  "1",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "0",
                          "publishedAt":  "20/09/2026",
@@ -741515,7 +741529,7 @@
                                          "تاريخ النشر":  "20/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-03T22:00:24Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:58:10Z",
                          "image":  "images/54150.jpg"
                      },
                      {
@@ -741567,7 +741581,7 @@
                                          "تاريخ النشر":  "20/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-03T22:00:24Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z",
+                         "lastSeenInListingAt":  "2026-10-05T09:58:10Z",
                          "image":  "images/54151.jpg"
                      },
                      {
@@ -753203,7 +753217,7 @@
                                          "تاريخ النشر":  "20/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:58:10Z"
                      },
                      {
                          "id":  54153,
@@ -753255,7 +753269,7 @@
                                          "تاريخ النشر":  "24/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:58:10Z"
                      },
                      {
                          "id":  54154,
@@ -753307,7 +753321,7 @@
                                          "تاريخ النشر":  "17/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:58:10Z"
                      },
                      {
                          "id":  54155,
@@ -753359,7 +753373,7 @@
                                          "تاريخ النشر":  "17/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:58:10Z"
                      },
                      {
                          "id":  54156,
@@ -753411,7 +753425,7 @@
                                          "تاريخ النشر":  "17/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:58:10Z"
                      },
                      {
                          "id":  54157,
@@ -753463,7 +753477,7 @@
                                          "تاريخ النشر":  "17/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:58:10Z"
                      },
                      {
                          "id":  54158,
@@ -753515,7 +753529,7 @@
                                          "تاريخ النشر":  "16/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:58:16Z"
                      },
                      {
                          "id":  54159,
@@ -753567,7 +753581,7 @@
                                          "تاريخ النشر":  "16/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:58:16Z"
                      },
                      {
                          "id":  54160,
@@ -753619,7 +753633,7 @@
                                          "تاريخ النشر":  "23/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:58:16Z"
                      },
                      {
                          "id":  54161,
@@ -753671,7 +753685,7 @@
                                          "تاريخ النشر":  "23/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:58:16Z"
                      },
                      {
                          "id":  54162,
@@ -753723,7 +753737,7 @@
                                          "تاريخ النشر":  "21/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:58:16Z"
                      },
                      {
                          "id":  54163,
@@ -753775,7 +753789,7 @@
                                          "تاريخ النشر":  "19/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:58:16Z"
                      },
                      {
                          "id":  54164,
@@ -753827,7 +753841,7 @@
                                          "تاريخ النشر":  "29/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:58:16Z"
                      },
                      {
                          "id":  54165,
@@ -753879,7 +753893,7 @@
                                          "تاريخ النشر":  "29/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:58:16Z"
                      },
                      {
                          "id":  54166,
@@ -753931,7 +753945,7 @@
                                          "تاريخ النشر":  "20/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:29Z"
                      },
                      {
                          "id":  54167,
@@ -753983,7 +753997,7 @@
                                          "تاريخ النشر":  "30/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:29Z"
                      },
                      {
                          "id":  54122,
@@ -754035,7 +754049,7 @@
                                          "تاريخ النشر":  "30/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:29Z"
                      },
                      {
                          "id":  54168,
@@ -754087,7 +754101,7 @@
                                          "تاريخ النشر":  "20/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:29Z"
                      },
                      {
                          "id":  54202,
@@ -754139,7 +754153,7 @@
                                          "تاريخ النشر":  "04/10/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:29Z"
                      },
                      {
                          "id":  54081,
@@ -754155,9 +754169,9 @@
                          "announcementEnd":  "06/10/2026 15:00:00",
                          "startingAmount":  "4400",
                          "estimatedValue":  "8800",
-                         "currentAmount":  "5280",
+                         "currentAmount":  "5300",
                          "minIncrement":  "20 دينار اردني",
-                         "numBids":  "34",
+                         "numBids":  "35",
                          "newspaper":  "جريدة الرأي",
                          "newspaperIssue":  "20300",
                          "publishedAt":  "22/09/2026",
@@ -754191,7 +754205,7 @@
                                          "تاريخ النشر":  "22/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:29Z"
                      },
                      {
                          "id":  54191,
@@ -754243,7 +754257,7 @@
                                          "تاريخ النشر":  "05/10/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:29Z"
                      },
                      {
                          "id":  54192,
@@ -754295,7 +754309,7 @@
                                          "تاريخ النشر":  "05/10/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:35Z"
                      },
                      {
                          "id":  54070,
@@ -754347,7 +754361,7 @@
                                          "تاريخ النشر":  "08/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:35Z"
                      },
                      {
                          "id":  54075,
@@ -754399,7 +754413,7 @@
                                          "تاريخ النشر":  "08/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:35Z"
                      },
                      {
                          "id":  54077,
@@ -754451,7 +754465,7 @@
                                          "تاريخ النشر":  "28/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:35Z"
                      },
                      {
                          "id":  54188,
@@ -754503,7 +754517,7 @@
                                          "تاريخ النشر":  "14/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:35Z"
                      },
                      {
                          "id":  54066,
@@ -754555,7 +754569,7 @@
                                          "تاريخ النشر":  "22/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:35Z"
                      },
                      {
                          "id":  54080,
@@ -754607,7 +754621,7 @@
                                          "تاريخ النشر":  "23/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:35Z"
                      },
                      {
                          "id":  54069,
@@ -754659,7 +754673,7 @@
                                          "تاريخ النشر":  "23/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:35Z"
                      },
                      {
                          "id":  54068,
@@ -754711,7 +754725,7 @@
                                          "تاريخ النشر":  "22/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:42Z"
                      },
                      {
                          "id":  54072,
@@ -754763,7 +754777,7 @@
                                          "تاريخ النشر":  "23/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:42Z"
                      },
                      {
                          "id":  54041,
@@ -754815,7 +754829,7 @@
                                          "تاريخ النشر":  "23/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:42Z"
                      },
                      {
                          "id":  53825,
@@ -754867,7 +754881,7 @@
                                          "تاريخ النشر":  "16/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:42Z"
                      },
                      {
                          "id":  54027,
@@ -754919,7 +754933,7 @@
                                          "تاريخ النشر":  "23/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:42Z"
                      },
                      {
                          "id":  54170,
@@ -754971,7 +754985,7 @@
                                          "تاريخ النشر":  "24/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:42Z"
                      },
                      {
                          "id":  54183,
@@ -755023,7 +755037,7 @@
                                          "تاريخ النشر":  "17/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:42Z"
                      },
                      {
                          "id":  54184,
@@ -755075,7 +755089,7 @@
                                          "تاريخ النشر":  "23/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:42Z"
                      },
                      {
                          "id":  54198,
@@ -755127,7 +755141,7 @@
                                          "تاريخ النشر":  "23/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:42Z"
                      },
                      {
                          "id":  54199,
@@ -755179,7 +755193,7 @@
                                          "تاريخ النشر":  "27/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:42Z"
                      },
                      {
                          "id":  54195,
@@ -755231,7 +755245,7 @@
                                          "تاريخ النشر":  "01/10/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:48Z"
                      },
                      {
                          "id":  54078,
@@ -755283,7 +755297,7 @@
                                          "تاريخ النشر":  "23/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:48Z"
                      },
                      {
                          "id":  54201,
@@ -755335,7 +755349,7 @@
                                          "تاريخ النشر":  "04/10/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:48Z"
                      },
                      {
                          "id":  54200,
@@ -755387,7 +755401,7 @@
                                          "تاريخ النشر":  "28/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:48Z"
                      },
                      {
                          "id":  54112,
@@ -755439,7 +755453,7 @@
                                          "تاريخ النشر":  "26/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:53:54Z"
                      },
                      {
                          "id":  54030,
@@ -755491,7 +755505,7 @@
                                          "تاريخ النشر":  "24/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:53:54Z"
                      },
                      {
                          "id":  54032,
@@ -755543,7 +755557,7 @@
                                          "تاريخ النشر":  "24/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:56Z"
                      },
                      {
                          "id":  54114,
@@ -755595,7 +755609,7 @@
                                          "تاريخ النشر":  "26/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:48Z"
                      },
                      {
                          "id":  54135,
@@ -755647,7 +755661,7 @@
                                          "تاريخ النشر":  "30/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:48Z"
                      },
                      {
                          "id":  54115,
@@ -755699,7 +755713,7 @@
                                          "تاريخ النشر":  "26/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:56Z"
                      },
                      {
                          "id":  54025,
@@ -755751,7 +755765,7 @@
                                          "تاريخ النشر":  "24/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:56Z"
                      },
                      {
                          "id":  54196,
@@ -755803,7 +755817,7 @@
                                          "تاريخ النشر":  "05/10/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:56Z"
                      },
                      {
                          "id":  54187,
@@ -755855,7 +755869,7 @@
                                          "تاريخ النشر":  "04/10/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:56Z"
                      },
                      {
                          "id":  54040,
@@ -755907,7 +755921,7 @@
                                          "تاريخ النشر":  "22/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:56Z"
                      },
                      {
                          "id":  54038,
@@ -755959,7 +755973,7 @@
                                          "تاريخ النشر":  "23/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:56Z"
                      },
                      {
                          "id":  54051,
@@ -756011,7 +756025,7 @@
                                          "تاريخ النشر":  "27/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:56:03Z"
                      },
                      {
                          "id":  54205,
@@ -756063,7 +756077,7 @@
                                          "تاريخ النشر":  "04/10/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:56Z"
                      },
                      {
                          "id":  54076,
@@ -756115,7 +756129,7 @@
                                          "تاريخ النشر":  "27/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:53:54Z"
                      },
                      {
                          "id":  54169,
@@ -756167,7 +756181,7 @@
                                          "تاريخ النشر":  "01/10/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:56:03Z"
                      },
                      {
                          "id":  54207,
@@ -756219,7 +756233,7 @@
                                          "تاريخ النشر":  "04/10/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:55:56Z"
                      },
                      {
                          "id":  54173,
@@ -756271,7 +756285,7 @@
                                          "تاريخ النشر":  "29/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:56:03Z"
                      },
                      {
                          "id":  54129,
@@ -756323,7 +756337,7 @@
                                          "تاريخ النشر":  "01/10/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:56:03Z"
                      },
                      {
                          "id":  54206,
@@ -756375,7 +756389,7 @@
                                          "تاريخ النشر":  "05/10/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:56:03Z"
                      },
                      {
                          "id":  54103,
@@ -756427,7 +756441,7 @@
                                          "تاريخ النشر":  "28/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:56:03Z"
                      },
                      {
                          "id":  54142,
@@ -756479,7 +756493,7 @@
                                          "تاريخ النشر":  "29/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:56:03Z"
                      },
                      {
                          "id":  54141,
@@ -756531,7 +756545,7 @@
                                          "تاريخ النشر":  "29/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:56:03Z"
                      },
                      {
                          "id":  54171,
@@ -756583,7 +756597,7 @@
                                          "تاريخ النشر":  "23/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:56:10Z"
                      },
                      {
                          "id":  53983,
@@ -756635,7 +756649,7 @@
                                          "تاريخ النشر":  "23/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:56:10Z"
                      },
                      {
                          "id":  54107,
@@ -756687,7 +756701,7 @@
                                          "تاريخ النشر":  "23/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:56:10Z"
                      },
                      {
                          "id":  54180,
@@ -756739,7 +756753,7 @@
                                          "تاريخ النشر":  "27/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:56:19Z"
                      },
                      {
                          "id":  54018,
@@ -756791,7 +756805,7 @@
                                          "تاريخ النشر":  "20/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:53:54Z"
                      },
                      {
                          "id":  54015,
@@ -756843,7 +756857,7 @@
                                          "تاريخ النشر":  "22/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:53:54Z"
                      },
                      {
                          "id":  54014,
@@ -756895,7 +756909,7 @@
                                          "تاريخ النشر":  "03/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:53:54Z"
                      },
                      {
                          "id":  54013,
@@ -756947,7 +756961,7 @@
                                          "تاريخ النشر":  "03/09/2026"
                                      },
                          "firstSeenAt":  "2026-10-05T09:33:09Z",
-                         "lastSeenInListingAt":  "2026-10-05T09:33:09Z"
+                         "lastSeenInListingAt":  "2026-10-05T09:53:54Z"
                      }
                  ]
 }
