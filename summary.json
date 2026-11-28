@@ -1,15 +1,15 @@
 {
-    "generatedAt":  "2026-11-27T23:45:54Z",
-    "dataScrapedAt":  "2026-11-27 23:45:39",
+    "generatedAt":  "2026-11-28T22:40:35Z",
+    "dataScrapedAt":  "2026-11-28 22:40:26",
     "totals":  {
-                   "all":  6279,
-                   "active":  328
+                   "all":  6304,
+                   "active":  357
                },
-    "endingIn24h":  1,
-    "endingInWeek":  256,
-    "reAnnounced":  174,
+    "endingIn24h":  83,
+    "endingInWeek":  282,
+    "reAnnounced":  177,
     "withReport":  81,
-    "withMap":  214,
+    "withMap":  216,
     "categories":  [
                        {
                            "name":  "شركة / علامة تجارية",
@@ -18,12 +18,12 @@
                        },
                        {
                            "name":  "أرض/ مجمع",
-                           "active":  133,
+                           "active":  135,
                            "total":  2280
                        },
                        {
                            "name":  "شقة/ مكتب",
-                           "active":  119,
+                           "active":  121,
                            "total":  1309
                        },
                        {
@@ -33,37 +33,11 @@
                        },
                        {
                            "name":  "مركبة",
-                           "active":  61,
-                           "total":  2277
+                           "active":  86,
+                           "total":  2302
                        }
                    ],
     "closingSoon":  [
-                        {
-                            "id":  52673,
-                            "category":  "أرض/ مجمع",
-                            "court":  "تنفيذ الكرك",
-                            "place":  "الدامخي · اراضي الكرك",
-                            "endDate":  "2026-11-28 15:00:00",
-                            "estimatedValue":  10000,
-                            "currentAmount":  6000,
-                            "numBids":  2,
-                            "serial":  3,
-                            "hasReport":  true,
-                            "hasMap":  true
-                        },
-                        {
-                            "id":  55148,
-                            "category":  "مركبة",
-                            "court":  "تنفيذ عمان / قسم شمال عمان",
-                            "place":  "",
-                            "endDate":  "2026-11-29 14:00:00",
-                            "estimatedValue":  8300,
-                            "currentAmount":  0,
-                            "numBids":  0,
-                            "serial":  1,
-                            "hasReport":  false,
-                            "hasMap":  false
-                        },
                         {
                             "id":  55340,
                             "category":  "أُخرى",
@@ -71,6 +45,32 @@
                             "place":  "",
                             "endDate":  "2026-11-29 14:00:00",
                             "estimatedValue":  4000,
+                            "currentAmount":  0,
+                            "numBids":  0,
+                            "serial":  1,
+                            "hasReport":  false,
+                            "hasMap":  false
+                        },
+                        {
+                            "id":  55423,
+                            "category":  "مركبة",
+                            "court":  "تنفيذ عمان / قسم شمال عمان",
+                            "place":  "",
+                            "endDate":  "2026-11-29 14:00:00",
+                            "estimatedValue":  17000,
+                            "currentAmount":  0,
+                            "numBids":  0,
+                            "serial":  1,
+                            "hasReport":  false,
+                            "hasMap":  false
+                        },
+                        {
+                            "id":  55342,
+                            "category":  "مركبة",
+                            "court":  "تنفيذ عمان / قسم شمال عمان",
+                            "place":  "",
+                            "endDate":  "2026-11-29 14:00:00",
+                            "estimatedValue":  1000,
                             "currentAmount":  0,
                             "numBids":  0,
                             "serial":  1,
@@ -91,12 +91,12 @@
                             "hasMap":  false
                         },
                         {
-                            "id":  54967,
-                            "category":  "أُخرى",
+                            "id":  55148,
+                            "category":  "مركبة",
                             "court":  "تنفيذ عمان / قسم شمال عمان",
                             "place":  "",
                             "endDate":  "2026-11-29 14:00:00",
-                            "estimatedValue":  17788,
+                            "estimatedValue":  8300,
                             "currentAmount":  0,
                             "numBids":  0,
                             "serial":  1,
@@ -104,14 +104,14 @@
                             "hasMap":  false
                         },
                         {
-                            "id":  54288,
+                            "id":  55069,
                             "category":  "مركبة",
                             "court":  "تنفيذ عمان / قسم شمال عمان",
                             "place":  "",
                             "endDate":  "2026-11-29 14:00:00",
-                            "estimatedValue":  5000,
-                            "currentAmount":  2500,
-                            "numBids":  1,
+                            "estimatedValue":  14000,
+                            "currentAmount":  0,
+                            "numBids":  0,
                             "serial":  1,
                             "hasReport":  false,
                             "hasMap":  false
