@@ -1,7 +1,7 @@
 window.AUCTION_DATA = {
-  "scrapedAt": "2026-11-28 22:40:26",
+  "scrapedAt": "2026-11-29 22:42:56",
   "source": "https://auctions.moj.gov.jo/index.aspx",
-  "totalScraped": 6304,
+  "totalScraped": 6322,
   "pageLimit": 0,
   "inProgress": false,
   "categories": [
@@ -13,22 +13,22 @@ window.AUCTION_DATA = {
     {
       "token": "4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE",
       "name": "أرض/ مجمع",
-      "totalCount": 1333
+      "totalCount": 1335
     },
     {
       "token": "4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc",
       "name": "شقة/ مكتب",
-      "totalCount": 576
+      "totalCount": 580
     },
     {
       "token": "4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu05vlj_v_JwN7CVz9XmLAnSY",
       "name": "أُخرى",
-      "totalCount": 109
+      "totalCount": 111
     },
     {
       "token": "4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY",
       "name": "مركبة",
-      "totalCount": 373
+      "totalCount": 362
     }
   ],
   "auctions": [
@@ -6030,7 +6030,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/07/2026"
       },
       "firstSeenAt": "2026-08-04T17:30:16Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:00Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:13Z",
       "image": "images/20658.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -7243,7 +7243,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "12/10/2026"
       },
       "firstSeenAt": "2026-10-23T18:58:24Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:47Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 62,
@@ -7747,7 +7747,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:40:01Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:52Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:16Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 1,
@@ -8941,7 +8941,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:39:52Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:33Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:42Z",
       "aradiPlot": {
         "status": "ok",
         "village": 434,
@@ -9446,7 +9446,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "07/09/2026"
       },
       "firstSeenAt": "2026-10-04T19:03:07Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:33Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:42Z",
       "aradiPlot": {
         "status": "ok",
         "village": 192,
@@ -26004,7 +26004,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/08/2026"
       },
       "firstSeenAt": "2026-09-06T17:58:47Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:05Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 164,
@@ -32269,7 +32269,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/07/2026"
       },
       "firstSeenAt": "2026-08-11T22:33:19Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:05Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:25Z",
       "image": "images/35910.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -32647,7 +32647,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/07/2026"
       },
       "firstSeenAt": "2026-08-11T22:33:19Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:05Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 474,
@@ -32928,7 +32928,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/07/2026"
       },
       "firstSeenAt": "2026-08-13T22:38:24Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:05Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:13Z",
       "image": "images/35921.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -35017,7 +35017,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/07/2026"
       },
       "firstSeenAt": "2026-08-13T22:38:24Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:05Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 474,
@@ -38968,7 +38968,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/07/2026"
       },
       "firstSeenAt": "2026-08-13T22:38:24Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:05Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:13Z",
       "image": "images/35926.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -39241,7 +39241,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/07/2026"
       },
       "firstSeenAt": "2026-08-13T22:38:24Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:12Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:13Z",
       "image": "images/35927.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -39514,7 +39514,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/07/2026"
       },
       "firstSeenAt": "2026-08-13T22:38:24Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:12Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 474,
@@ -39787,7 +39787,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/07/2026"
       },
       "firstSeenAt": "2026-08-13T22:38:24Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:12Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:13Z",
       "image": "images/35929.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -40060,7 +40060,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/07/2026"
       },
       "firstSeenAt": "2026-08-13T22:38:24Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:12Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:13Z",
       "image": "images/35931.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -40333,7 +40333,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/07/2026"
       },
       "firstSeenAt": "2026-08-11T22:33:19Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:12Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:20Z",
       "image": "images/35932.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -40757,7 +40757,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/07/2026"
       },
       "firstSeenAt": "2026-08-07T00:45:36Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:47Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:16Z",
       "image": "images/36018.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -44067,7 +44067,7 @@ window.AUCTION_DATA = {
         "العدد": "7702",
         "تاريخ النشر": "12/02/2026"
       },
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "caseId": 12933646,
       "announcementSerial": 8,
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPri5iAFAhJcI8fMBjUvoYDL7lv4CQGxExARAee5O66MeM",
@@ -50606,7 +50606,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/07/2026"
       },
       "firstSeenAt": "2026-07-07T07:54:58Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:26Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:30Z",
       "image": "images/38013.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4wOdtGvkaXcMIgwv7pQAwlSEZH6awW_mNf1bsnxSDGxw",
       "pdfPath": "reports/38013.pdf",
@@ -51194,7 +51194,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/10/2026"
       },
       "firstSeenAt": "2026-10-23T18:57:49Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:26Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:25Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4lVZAUsXk98kncFNq2agvcMi46d4Ds_4N4Llw-m4rMhw",
       "aradiPlot": {
         "status": "ok",
@@ -54354,7 +54354,7 @@ window.AUCTION_DATA = {
       },
       "image": "images/39317.jpg",
       "caseId": 12902449,
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5tpQZAsagmuKv4EffTwgWuCBAQTExcRRIMHyQI4UB4qQ",
       "announcementSerial": 16,
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfbI69KPKhxL0S2nq60ZEp94e1Jln6H2eEu_JXLHcAljja-kpTP-wASqTn96Yg55L0mtRMz1_kwdMMzi2bdTTb5I"
@@ -72892,7 +72892,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:39:52Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:33Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:42Z",
       "aradiPlot": {
         "status": "ok",
         "village": 129,
@@ -73214,7 +73214,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:39:52Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:33Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:42Z",
       "aradiPlot": {
         "status": "ok",
         "village": 423,
@@ -76499,7 +76499,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:55:16Z",
-      "lastSeenInListingAt": "2026-11-15T14:55:16Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 182,
@@ -78946,7 +78946,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/11/2026"
       },
       "firstSeenAt": "2026-11-03T13:41:48Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:26Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:37Z",
       "aradiPlot": {
         "status": "ok",
         "village": 373,
@@ -79131,7 +79131,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "30/05/2026"
       },
       "firstSeenAt": "2026-07-01T07:50:48Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "announcementSerial": 7,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da76Y-vOnwreLk4LwLtGKv8sl1Giys600LP5N0H32ZOloQ",
       "pdfPath": "reports/42259.pdf"
@@ -79183,7 +79183,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/10/2026"
       },
       "firstSeenAt": "2026-10-23T18:57:00Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:52Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:16Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 432,
@@ -79341,7 +79341,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:39:52Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:33Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:55Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 166,
@@ -84722,7 +84722,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "28/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6ud52A1PLRUcaJuEPEVhsW3fmNuekMoR0Q4uyW1a7kCw",
       "pdfPath": "reports/42593.pdf",
       "aradiPlot": {
@@ -99067,7 +99067,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:39:47Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:26Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:37Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 644,
@@ -99122,7 +99122,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:39:47Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:26Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:37Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 644,
@@ -99487,7 +99487,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:40:07Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:52Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:00Z",
       "aradiPlot": {
         "status": "ok",
         "village": 62,
@@ -104173,7 +104173,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "25/06/2026"
       },
       "firstSeenAt": "2026-07-16T11:21:08Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:26Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:37Z",
       "image": "images/44586.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4FhfFLgq2Ec76nkHG2OnqvSDUAHaAUtNikXIHwFDxYug",
       "pdfPath": "reports/44586.pdf",
@@ -105436,7 +105436,7 @@ window.AUCTION_DATA = {
       "image": "images/44825.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q",
       "pdfPath": "reports/44825.pdf",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "announcementSerial": 5,
       "aradiPlot": {
         "status": "ok",
@@ -107586,7 +107586,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "13/09/2026"
       },
       "firstSeenAt": "2026-09-22T12:12:58Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/44868.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da44TJt08vhW3HcZpnUdm7EKMceDXvF0FLL-JgaqCxTgoQ",
       "pdfPath": "reports/44868.pdf"
@@ -112711,7 +112711,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "04/08/2026"
       },
       "firstSeenAt": "2026-08-20T16:25:25Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/45389.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -115313,7 +115313,7 @@ window.AUCTION_DATA = {
       },
       "image": "images/45751.jpg",
       "caseId": 13232257,
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "announcementSerial": 8,
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJHVl6MakReJpBIUL6nKIUsEBNPGnflLRPKMmPAK7C-44"
     },
@@ -115501,7 +115501,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/08/2026"
       },
       "firstSeenAt": "2026-08-18T02:14:22Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/45787.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5swH--ixQOepOjL81KB5P2tUwEj_C1kab4TlycZLmDLg",
       "pdfPath": "reports/45787.pdf",
@@ -120888,7 +120888,7 @@ window.AUCTION_DATA = {
       "caseId": 14205032,
       "image": "images/46344.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da60zl4OE3pW0rACx1N8IIwo3wDElq99PaRyPDv0eVhaIQ",
-      "lastSeenInListingAt": "2026-11-28T22:00:40Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:55Z",
       "announcementSerial": 5,
       "aradiPlot": {
         "status": "ok",
@@ -121115,7 +121115,7 @@ window.AUCTION_DATA = {
       "caseId": 14205309,
       "image": "images/46346.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da60zl4OE3pW0rACx1N8IIwo3wDElq99PaRyPDv0eVhaIQ",
-      "lastSeenInListingAt": "2026-11-28T22:00:40Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:49Z",
       "announcementSerial": 5,
       "aradiPlot": {
         "status": "ok",
@@ -132624,7 +132624,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "30/05/2026"
       },
       "firstSeenAt": "2026-07-01T07:50:48Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "announcementSerial": 4
     },
     {
@@ -149661,7 +149661,7 @@ window.AUCTION_DATA = {
       },
       "caseId": 11959980,
       "image": "images/47231.jpg",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "announcementSerial": 4,
       "aradiPlot": {
         "status": "ok",
@@ -151255,7 +151255,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/08/2026"
       },
       "firstSeenAt": "2026-10-05T15:07:17Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:18Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:30Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 200,
@@ -152588,14 +152588,14 @@ window.AUCTION_DATA = {
       "id": 47367,
       "caseId": 13126714,
       "category": "أرض/ مجمع",
-      "header": "رقم المزاد :(47367)/ 32-11-633-2023-سجل عام أرض/ مجمع - 2026/09/02 تنفيذ معان",
+      "header": "رقم المزاد :(47367)/ 32-11-633-2023-سجل عام أرض/ مجمع - 2026/11/20 تنفيذ معان",
       "court": "تنفيذ معان",
       "caseNumber": "ا 32-11-633-2023-سجل عام",
       "status": "قيد التنفيذ",
-      "announcement": "الاعلان الاول",
-      "announcementSerial": 2,
-      "announcementStart": "02/09/2026 00:00:00",
-      "announcementEnd": "01/10/2026 15:00:00",
+      "announcement": "اعلان احالة مؤقتة",
+      "announcementSerial": 3,
+      "announcementStart": "20/11/2026 00:00:00",
+      "announcementEnd": "04/12/2026 15:00:00",
       "startingAmount": "14575",
       "estimatedValue": "29150",
       "currentAmount": "15000",
@@ -152604,7 +152604,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الدستور",
       "newspaperIssue": "21200",
       "publishedAt": "01/09/2026",
-      "endDate": "2026-10-01 15:00:00",
+      "endDate": "2026-12-04 15:00:00",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=47367",
       "details": {
@@ -152630,7 +152630,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/09/2026"
       },
       "firstSeenAt": "2026-10-01T00:57:22Z",
-      "lastSeenInListingAt": "2026-11-15T14:47:20Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:23Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 631,
@@ -158175,7 +158175,7 @@ window.AUCTION_DATA = {
       "image": "images/47672.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7Tawej00M7lEB7_ADis2jJMywtiepfJoV2zhIDHumhzw",
       "pdfPath": "reports/47672.pdf",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "announcementSerial": 3,
       "aradiPlot": {
         "status": "ok",
@@ -164477,7 +164477,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/03/2026"
       },
       "image": "images/48056.jpg",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "caseId": 15399353,
       "announcementSerial": 5,
       "aradiPlot": {
@@ -164978,7 +164978,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/03/2026"
       },
       "image": "images/48058.jpg",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "caseId": 15399353,
       "announcementSerial": 5,
       "aradiPlot": {
@@ -167426,7 +167426,7 @@ window.AUCTION_DATA = {
         "العدد": "20976",
         "تاريخ النشر": "08/01/2026"
       },
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/48178.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -174907,7 +174907,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "29/03/2026"
       },
       "image": "images/48463.jpg",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "caseId": 14505836,
       "announcementSerial": 3,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6PxK3_Rj0Lby2J7ZZbCVZy1CIoKW-vQgYtPKsxji3RpA",
@@ -181154,7 +181154,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/05/2026"
       },
       "image": "images/48607.jpg",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "caseId": 10826236,
       "announcementSerial": 15,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5wercl769zWbah33dSc3Kvk3-CFVOQIIcRxnsEsYm_Xw",
@@ -191386,7 +191386,7 @@ window.AUCTION_DATA = {
       "image": "images/48759.png",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DvhfRa_fsWYVPl_SJrn6VO_o8CFkxZ3ROm4d8lon11A",
       "pdfPath": "reports/48759.pdf",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJ4WwUd5eDnZbyzJbgIvHbvaT0ELlVAprbPVYJQMzkGoE",
       "announcementSerial": 3
     },
@@ -193560,13 +193560,13 @@ window.AUCTION_DATA = {
       "id": 48835,
       "caseId": 15251602,
       "category": "أرض/ مجمع",
-      "header": "رقم المزاد :(48835)/ 12-11-1961-2025-سجل عام أرض/ مجمع - 2026/10/19 تنفيذ مادبا",
+      "header": "رقم المزاد :(48835)/ 12-11-1961-2025-سجل عام أرض/ مجمع - 2026/11/25 تنفيذ مادبا",
       "court": "تنفيذ مادبا",
       "caseNumber": "ا 12-11-1961-2025-سجل عام",
       "status": "قيد التنفيذ",
-      "announcement": "اعلان احالة مؤقتة",
-      "announcementStart": "19/10/2026 08:00:00",
-      "announcementEnd": "02/11/2026 15:00:00",
+      "announcement": "اعلان احالة قطعية",
+      "announcementStart": "25/11/2026 08:00:00",
+      "announcementEnd": "04/12/2026 15:00:00",
       "startingAmount": "51300",
       "estimatedValue": "102600",
       "currentAmount": "90000",
@@ -193575,7 +193575,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الرأي",
       "newspaperIssue": "20189",
       "publishedAt": "03/06/2026",
-      "endDate": "2026-11-02 15:00:00",
+      "endDate": "2026-12-04 15:00:00",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=48835",
       "details": {
@@ -193602,7 +193602,7 @@ window.AUCTION_DATA = {
       },
       "firstSeenAt": "2026-06-29T06:01:20Z",
       "image": "images/48835.jpg",
-      "lastSeenInListingAt": "2026-11-15T14:44:30Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:23Z",
       "aradiPlot": {
         "status": "ok",
         "village": 70,
@@ -193871,7 +193871,7 @@ window.AUCTION_DATA = {
       },
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da51vGYE4hZW00ZaNoU93U-LsOxmT2_2aVSSSw3zfxcpPg",
       "pdfPath": "reports/48835.pdf",
-      "announcementSerial": 5
+      "announcementSerial": 6
     },
     {
       "id": 48839,
@@ -194099,7 +194099,7 @@ window.AUCTION_DATA = {
         "العدد": "21004",
         "تاريخ النشر": "05/02/2026"
       },
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "caseId": 15093914,
       "announcementSerial": 2,
       "aradiPlot": {
@@ -205976,7 +205976,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الرأي",
       "newspaperIssue": "20263",
       "publishedAt": "16/08/2026",
-      "endDate": "2026-11-21 15:00:00",
+      "endDate": "2026-12-04 15:00:00",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=49151",
       "details": {
@@ -206002,7 +206002,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/08/2026"
       },
       "firstSeenAt": "2026-09-11T18:59:23Z",
-      "lastSeenInListingAt": "2026-11-15T14:52:57Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 74,
@@ -206105,7 +206105,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الرأي",
       "newspaperIssue": "20263",
       "publishedAt": "16/08/2026",
-      "endDate": "2026-11-21 15:00:00",
+      "endDate": "2026-12-04 15:00:00",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=49153",
       "details": {
@@ -206131,7 +206131,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/08/2026"
       },
       "firstSeenAt": "2026-09-11T18:59:23Z",
-      "lastSeenInListingAt": "2026-11-20T22:00:23Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/49153.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -206254,14 +206254,14 @@ window.AUCTION_DATA = {
       "id": 49158,
       "caseId": 15507882,
       "category": "أرض/ مجمع",
-      "header": "رقم المزاد :(49158)/ 49-11-20-2025-سجل الانابات أرض/ مجمع - 2026/10/23 تنفيذ ذيبان",
+      "header": "رقم المزاد :(49158)/ 49-11-20-2025-سجل الانابات أرض/ مجمع - 2026/11/25 تنفيذ ذيبان",
       "court": "تنفيذ ذيبان",
       "caseNumber": "ا 49-11-20-2025-سجل الانابات",
       "status": "قيد التنفيذ",
-      "announcement": "اعلان فرق شاسع",
-      "announcementSerial": 4,
-      "announcementStart": "23/10/2026 08:00:00",
-      "announcementEnd": "21/11/2026 15:00:00",
+      "announcement": "اعلان احالة قطعية",
+      "announcementSerial": 5,
+      "announcementStart": "25/11/2026 08:00:00",
+      "announcementEnd": "04/12/2026 15:00:00",
       "startingAmount": "6506",
       "estimatedValue": "13012",
       "currentAmount": "7000",
@@ -206270,7 +206270,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الرأي",
       "newspaperIssue": "20263",
       "publishedAt": "16/08/2026",
-      "endDate": "2026-11-21 15:00:00",
+      "endDate": "2026-12-04 15:00:00",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=49158",
       "details": {
@@ -206296,7 +206296,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/08/2026"
       },
       "firstSeenAt": "2026-09-11T18:59:23Z",
-      "lastSeenInListingAt": "2026-11-20T22:00:23Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:23Z",
       "image": "images/49158.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -207473,7 +207473,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "11/02/2026"
       },
       "caseId": 15236557,
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/49182.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6p0CP6by8VoWApRiJciXfPJsLuVnQmPyxEnDKFc1xKoA",
       "pdfPath": "reports/49182.pdf",
@@ -208558,7 +208558,7 @@ window.AUCTION_DATA = {
       "image": "images/49197.jpg",
       "caseId": 12006391,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da77vrxn9AZxPtwsOz4h1X7BhGAbiRMwFQPdJGFPQDMLBw",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfbI69KPKhxL0S2nq60ZEp94e1Jln6H2eEu_JXLHcAljjb30UU7TkRQ5rJHa52Z9DPaIv2iVjh9SsxbJt0Zmu2Vg",
       "announcementSerial": 11
     },
@@ -236424,7 +236424,7 @@ window.AUCTION_DATA = {
       },
       "caseId": 10430704,
       "image": "images/49624.jpg",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5jv5IbLEyoZfBk6fS0EcI0AJMxIWiaK2qoQbbxKRRm7A",
       "pdfPath": "reports/49624.pdf"
     },
@@ -237186,7 +237186,7 @@ window.AUCTION_DATA = {
       },
       "caseId": 14548454,
       "image": "images/49673.jpg",
-      "lastSeenInListingAt": "2026-11-15T14:40:13Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:23Z",
       "aradiPlot": {
         "status": "ok",
         "village": 392,
@@ -257025,7 +257025,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "29/03/2026"
       },
       "image": "images/50087.jpg",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrdsIL0cSRr5xAIdflsmniBuhmXByr_A7xhzaY84nPOjU",
       "caseId": 15577466,
       "announcementSerial": 3,
@@ -258197,7 +258197,7 @@ window.AUCTION_DATA = {
       "caseId": 12770915,
       "image": "images/50115.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DTL0qpdhEfiOZ4DaGEQ4b-9Qa7rN2iVy_hi0broDebw",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "announcementSerial": 8,
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfbI69KPKhxL0S2nq60ZEp94e1Jln6H2eEu_JXLHcAljjArS8aUV0fRm4OEzrGTVY6lrLjD92Fr0CW7GYfDXz1OQ"
     },
@@ -259270,7 +259270,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/04/2026"
       },
       "image": "images/50137.jpg",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 173,
@@ -260822,7 +260822,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "30/06/2026"
       },
       "firstSeenAt": "2026-07-26T22:58:37Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:40Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:49Z",
       "image": "images/50153.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6U9njQb_pw2VlW0jYSsl_q2cjv9ocHsFWyH6F7fnjJ7w",
       "pdfPath": "reports/50153.pdf",
@@ -262207,7 +262207,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:40:13Z",
-      "lastSeenInListingAt": "2026-11-15T14:40:13Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:23Z",
       "aradiPlot": {
         "status": "ok",
         "village": 444,
@@ -266216,7 +266216,7 @@ window.AUCTION_DATA = {
       },
       "caseId": 15653714,
       "image": "images/50223.jpg",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "announcementSerial": 2,
       "aradiPlot": {
         "status": "ok",
@@ -273994,7 +273994,7 @@ window.AUCTION_DATA = {
       "caseId": 10758287,
       "image": "images/50286.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da60zl4OE3pW0rACx1N8IIwo3wDElq99PaRyPDv0eVhaIQ",
-      "lastSeenInListingAt": "2026-11-28T22:00:33Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:42Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 189,
@@ -277060,7 +277060,7 @@ window.AUCTION_DATA = {
       "caseId": 14205210,
       "image": "images/50299.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da60zl4OE3pW0rACx1N8IIwo3wDElq99PaRyPDv0eVhaIQ",
-      "lastSeenInListingAt": "2026-11-28T22:00:40Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:49Z",
       "announcementSerial": 4,
       "aradiPlot": {
         "status": "ok",
@@ -278511,7 +278511,7 @@ window.AUCTION_DATA = {
       },
       "image": "images/50305.jpg",
       "caseId": 6165908,
-      "lastSeenInListingAt": "2026-11-28T22:00:52Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7EPzBs4PrURnRkRmDMVJZ90ZL9vTup8fprX1e-eoRD7A",
       "pdfPath": "reports/50305.pdf",
       "aradiPlot": {
@@ -280112,7 +280112,7 @@ window.AUCTION_DATA = {
       },
       "caseId": 14539278,
       "image": "images/50331.jpg",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7l6OkAmL5xKay2thQFi1uXnxdpTvo8c-QawzgC1W349w",
       "aradiPlot": {
         "status": "ok",
@@ -280281,7 +280281,7 @@ window.AUCTION_DATA = {
       },
       "caseId": 14539278,
       "image": "images/50332.jpg",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7ltQXw8-AqFIUf44yya5i_i-Eb7xZ-eQHgLtjSFTx5hQ",
       "aradiPlot": {
         "status": "ok",
@@ -286475,7 +286475,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "12/04/2026"
       },
       "caseId": 15507727,
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/50395.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6IOMLB64mMC_pWEE6dEbQgCT5oeBwQedlU_PuvtNwO3A",
       "pdfPath": "reports/50395.pdf",
@@ -286873,7 +286873,7 @@ window.AUCTION_DATA = {
       },
       "image": "images/50404.jpg",
       "caseId": 15317044,
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "announcementSerial": 2,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4OfC14oUcUXLoV7qUieUv-11qDrMRsIECdgnxiKB4iCQ",
       "pdfPath": "reports/50404.pdf"
@@ -325722,7 +325722,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/04/2026"
       },
       "image": "images/50691.jpg",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "caseId": 15718851,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5dYcb1IsBUInRYf5rEPgAmYumXOPVZhQNxfCiqbxFg7A",
       "pdfPath": "reports/50691.pdf",
@@ -325965,7 +325965,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/04/2026"
       },
       "image": "images/50696.jpg",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "caseId": 14237289,
       "announcementSerial": 2
     },
@@ -352736,7 +352736,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/05/2026"
       },
       "caseId": 15247218,
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "announcementSerial": 4,
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJb-14PN_pp2Ls-FnMFwiwqc3T4NogqYmSacQ7ALnOcLQ"
     },
@@ -357976,7 +357976,7 @@ window.AUCTION_DATA = {
         "العدد": "20171",
         "تاريخ النشر": "10/05/2026"
       },
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/51000.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6_waOdBDrnrUAt_NsO-wv5I3oJeCVzwHMYd8UkkE4MMA",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJPK4lAkEEURG9dbPXdo-MNIjGAmLRIibp2Eyawo7--PM",
@@ -364822,7 +364822,7 @@ window.AUCTION_DATA = {
       "firstSeenAt": "2026-06-14T20:28:40Z",
       "image": "images/51100.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7_e9jdEkaNpmUV2KHRf46OiDG7w7mJa-U2ZVQnyjReRw",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 171,
@@ -375407,7 +375407,7 @@ window.AUCTION_DATA = {
       "image": "images/51165.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6yPsSGJX80lx4VDjIkbYrfmx_n5VZiYOIbqGZidE4gZQ",
       "pdfPath": "reports/51165.pdf",
-      "lastSeenInListingAt": "2026-11-15T14:40:07Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 119,
@@ -382818,7 +382818,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "13/05/2026"
       },
       "firstSeenAt": "2026-06-06T05:06:49Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 51205,
@@ -396331,7 +396331,7 @@ window.AUCTION_DATA = {
       "image": "images/51230.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6yPsSGJX80lx4VDjIkbYrfmx_n5VZiYOIbqGZidE4gZQ",
       "pdfPath": "reports/51230.pdf",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:37Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 1297,
@@ -413427,7 +413427,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/06/2026"
       },
       "firstSeenAt": "2026-07-07T07:50:20Z",
-      "lastSeenInListingAt": "2026-11-15T14:40:13Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:16Z",
       "image": "images/51472.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -414967,7 +414967,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/05/2026"
       },
       "firstSeenAt": "2026-06-18T21:37:41Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJxqo8aKPkqWTB2zwHqgP538_AR2BX0wnlo6DLeMthZQc",
       "announcementSerial": 2
     },
@@ -418167,7 +418167,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/06/2026"
       },
       "firstSeenAt": "2026-07-07T15:18:51Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:18Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:30Z",
       "image": "images/51553.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -422330,7 +422330,7 @@ window.AUCTION_DATA = {
       "firstSeenAt": "2026-06-13T20:20:02Z",
       "image": "images/51608.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5RO_mrlChyOMROXgyz64ElxUYqBaxkebL2cAoN2HUgqw",
-      "lastSeenInListingAt": "2026-11-28T21:59:33Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:09Z",
       "announcementSerial": 3,
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vgTIHx4qwtzJBsfviXhuz8j6Ht9U78JeLm9XVD2AcY4D1ojcWsBjK8kD_Sndyoqb_W0saW4r3lxWeUpZyQY_iEEk8Djrcox-SihbyEW7Q3gtJ03sWIZy9oR4lnZpNh-PUJyJvCl1Y074M3VvGU4OQyw"
     },
@@ -425976,7 +425976,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "14/06/2026"
       },
       "firstSeenAt": "2026-07-07T07:50:20Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/51684.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da55iFweHxkjPGCrHg4_nTbP_u645fB9I2oPeux-7I_1ow",
       "aradiPlot": {
@@ -426222,7 +426222,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "11/06/2026"
       },
       "firstSeenAt": "2026-07-07T08:41:41Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:52Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:00Z",
       "image": "images/51690.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7bKexNpHXPsUrSmRz1fZU-FuBOFqHtYfHdcLv9sR6sLA",
       "pdfPath": "reports/51690.pdf",
@@ -435527,7 +435527,7 @@ window.AUCTION_DATA = {
       },
       "firstSeenAt": "2026-06-19T06:29:30Z",
       "image": "images/51722.jpg",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6yFCACJtSunVfLyfoH46kXPlkNW6qsnQeymWlddLXuUg",
       "pdfPath": "reports/51722.pdf",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJbztshTx37a3Se1rmXDZAzJBNNpONHvVdIOwdbnuQ5Gc",
@@ -438374,7 +438374,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "14/06/2026"
       },
       "firstSeenAt": "2026-07-07T07:50:20Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/51747.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5Kchqt98lY-VPNQMRp0cwVcDYgrFcV1cBUwdv5RzgC8A",
       "aradiPlot": {
@@ -450708,7 +450708,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/06/2026"
       },
       "firstSeenAt": "2026-07-07T07:54:58Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:05Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:20Z",
       "image": "images/51844.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da559Q1XcapnKqcxO7HkagYVC4cbeKfWLnZ2zATgnmn8ag",
       "pdfPath": "reports/51844.pdf",
@@ -459896,7 +459896,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/06/2026"
       },
       "firstSeenAt": "2026-07-07T07:50:20Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/51880.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5gxtOGXuKFpqR4mFAohntcOemae03vN8Vy5TcWuLjlHA",
       "aradiPlot": {
@@ -463955,7 +463955,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "21/06/2026"
       },
       "firstSeenAt": "2026-07-15T06:20:25Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:26Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:25Z",
       "image": "images/51885.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5HdQ1qY56Vs_LRH-xsQWqyLOtcCnKCpPfwWMFsIAGI9Q",
       "pdfPath": "reports/51885.pdf",
@@ -474224,7 +474224,7 @@ window.AUCTION_DATA = {
       },
       "firstSeenAt": "2026-06-29T06:10:02Z",
       "image": "images/51965.jpg",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6F3Al86sOcTbteHKo3KFIz2oDVDnPZ9zGDJtoAaShGcA",
       "pdfPath": "reports/51965.pdf",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJT-QIDOFMNK5aMGvLjAey8bNFHWHMYttu9_8vYyPUY4k",
@@ -474904,7 +474904,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/06/2026"
       },
       "firstSeenAt": "2026-07-07T08:42:29Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/51978.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6oFF40zzDzbzGlLLG_1jaOvL7zltEQdiJWr8QXOiI8og",
       "aradiPlot": {
@@ -481852,7 +481852,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "25/06/2026"
       },
       "firstSeenAt": "2026-07-16T11:20:43Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:40Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:49Z",
       "image": "images/52000.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4L-iOFTFMUus8iI2RGp6BQrelqIES1xwNgIh8foSRikQ",
       "pdfPath": "reports/52000.pdf",
@@ -496936,7 +496936,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الدستور",
       "newspaperIssue": "21137",
       "publishedAt": "30/06/2026",
-      "endDate": "2026-11-04 15:00:00",
+      "endDate": "2026-11-30 15:00:00",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=52069",
       "details": {
@@ -496965,7 +496965,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "30/06/2026"
       },
       "firstSeenAt": "2026-07-16T11:14:51Z",
-      "lastSeenInListingAt": "2026-11-15T14:56:33Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/52069.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5loo9-o7zJRiDs0EB0X14u1pOv3aUL03RLw2AIthqUjA",
       "aradiPlot": {
@@ -504848,7 +504848,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الدستور",
       "newspaperIssue": "2026,21132",
       "publishedAt": "25/06/2026",
-      "endDate": "2026-11-12 15:00:00",
+      "endDate": "2026-12-03 15:00:00",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=52129",
       "details": {
@@ -504874,7 +504874,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "25/06/2026"
       },
       "firstSeenAt": "2026-07-16T11:20:34Z",
-      "lastSeenInListingAt": "2026-11-15T14:42:13Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/52129.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da68AhJlj7wTXM1ZfdhE4sMUZzz32pPYFCLmsXbT3PGIlQ",
       "pdfPath": "reports/52129.pdf",
@@ -509578,7 +509578,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "25/06/2026"
       },
       "firstSeenAt": "2026-07-07T04:54:34Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/52169.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5thv9AJDWTyb82GeYjwNAnTPD6XavHW08Sjgj_IOOlYw",
       "announcementSerial": 2
@@ -543385,7 +543385,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "30/06/2026"
       },
       "firstSeenAt": "2026-07-07T08:35:58Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/52256.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4ww5ZIWy2JU5J0rCx5fwmrkBEUfanV7YtVGlJ2zdX4Ow",
       "announcementSerial": 2,
@@ -546465,7 +546465,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/07/2026"
       },
       "firstSeenAt": "2026-07-08T15:08:42Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/52277.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7WnCuceLXEbDHas33_V-urw6KrmcwgwV_z8TPLcp5ODA",
       "announcementSerial": 3
@@ -564562,7 +564562,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/07/2026"
       },
       "firstSeenAt": "2026-07-08T15:08:42Z",
-      "lastSeenInListingAt": "2026-11-28T21:59:33Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:09Z",
       "image": "images/52300.png",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7b-pfQ3bbnllFJEIJYOPUC0PmTDuhSSch0hJh7yZUkVw",
       "pdfPath": "reports/52300.pdf",
@@ -564611,7 +564611,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/07/2026"
       },
       "firstSeenAt": "2026-07-08T15:08:42Z",
-      "lastSeenInListingAt": "2026-11-28T21:59:33Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:09Z",
       "image": "images/52301.png",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7eUj-BFUMux5Z9kvzJQcyWs5pZs96M0IZueLQX72aF9g",
       "announcementSerial": 2,
@@ -583259,7 +583259,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/07/2026"
       },
       "firstSeenAt": "2026-08-08T19:23:13Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 355,
@@ -597218,7 +597218,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "12/07/2026"
       },
       "firstSeenAt": "2026-07-30T20:45:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 162,
@@ -608203,7 +608203,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/07/2026"
       },
       "firstSeenAt": "2026-08-02T16:47:13Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/52496.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -610379,7 +610379,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/07/2026"
       },
       "firstSeenAt": "2026-07-16T11:14:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/52499.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da73iWNprBpMU5J3_Ews9e-vmNuzQMI5k_1rP4KNm3dBkw",
       "announcementSerial": 2
@@ -613053,7 +613053,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "13/07/2026"
       },
       "firstSeenAt": "2026-07-18T16:52:02Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/52517.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6FwzrfsCTw4AlC-73CH4hq22A3hGfBqtxBgICTwNHJXw",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJtywoiranIrwvexRLpx6g06fLXrZyY5SJZMPyEi6F9MU",
@@ -621632,7 +621632,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/07/2026"
       },
       "firstSeenAt": "2026-07-30T03:53:18Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/52597.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -666025,7 +666025,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/07/2026"
       },
       "firstSeenAt": "2026-08-11T22:33:19Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/52759.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -666250,7 +666250,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/07/2026"
       },
       "firstSeenAt": "2026-08-09T16:21:35Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/52760.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -666924,7 +666924,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/07/2026"
       },
       "firstSeenAt": "2026-08-09T16:21:35Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/52764.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -669825,7 +669825,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/07/2026"
       },
       "firstSeenAt": "2026-08-09T16:21:35Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/52775.webp",
       "aradiPlot": {
         "status": "ok",
@@ -671161,7 +671161,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "13/09/2026"
       },
       "firstSeenAt": "2026-10-05T14:48:43Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:52Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 187,
@@ -673528,7 +673528,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الرأي",
       "newspaperIssue": "20244",
       "publishedAt": "28/07/2026",
-      "endDate": "2026-08-10 15:00:00",
+      "endDate": "2026-12-10 15:00:00",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu05vlj_v_JwN7CVz9XmLAnSY&auction=52806",
       "details": {
@@ -673548,7 +673548,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "28/07/2026"
       },
       "firstSeenAt": "2026-07-31T04:42:18Z",
-      "lastSeenInListingAt": "2026-11-15T15:02:43Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/52806.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5Mj60LvXL-9zrtT1HoSOplLf28cgOxw2YZ9yz3uwu-Rw",
       "announcementSerial": 1
@@ -689433,7 +689433,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/08/2026"
       },
       "firstSeenAt": "2026-08-20T16:25:25Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 171,
@@ -712965,7 +712965,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/08/2026"
       },
       "firstSeenAt": "2026-08-12T20:02:19Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53037.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5e_qvOh9wJzQtbnV49EEK45SWN0kJBFnx4fbWHay_eTQ",
       "pdfPath": "reports/53037.pdf",
@@ -720566,7 +720566,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/08/2026"
       },
       "firstSeenAt": "2026-09-01T18:59:47Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 92,
@@ -721281,7 +721281,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/08/2026"
       },
       "firstSeenAt": "2026-08-12T20:02:19Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53071.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5uXcNmfvI8mjNu7jpW68d7fp5bhZzWJb39e3emucy5aA",
       "pdfPath": "reports/53071.pdf",
@@ -721333,7 +721333,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "12/08/2026"
       },
       "firstSeenAt": "2026-09-10T18:52:44Z",
-      "lastSeenInListingAt": "2026-11-26T23:28:07Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53072.jpg",
       "aradiPlot": {
         "status": "no-plot",
@@ -723060,13 +723060,13 @@ window.AUCTION_DATA = {
       "id": 53085,
       "caseId": 12518790,
       "category": "أرض/ مجمع",
-      "header": "رقم المزاد :(53085)/ 20-11-1592-2022-سجل عام أرض/ مجمع - 2026/09/29 تنفيذ عجلون",
+      "header": "رقم المزاد :(53085)/ 20-11-1592-2022-سجل عام أرض/ مجمع - 2026/11/19 تنفيذ عجلون",
       "court": "تنفيذ عجلون",
       "caseNumber": "ا 20-11-1592-2022-سجل عام",
       "status": "قيد التنفيذ",
-      "announcement": "الاعلان الاول",
-      "announcementStart": "29/09/2026 00:00:00",
-      "announcementEnd": "28/10/2026 15:00:00",
+      "announcement": "اعلان احالة مؤقتة",
+      "announcementStart": "19/11/2026 00:00:00",
+      "announcementEnd": "03/12/2026 15:00:00",
       "startingAmount": "47630.40",
       "estimatedValue": "95261",
       "currentAmount": "62630",
@@ -723075,7 +723075,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الغد",
       "newspaperIssue": "7470",
       "publishedAt": "10/08/2026",
-      "endDate": "2026-10-28 15:00:00",
+      "endDate": "2026-12-03 15:00:00",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53085",
       "details": {
@@ -723101,7 +723101,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/08/2026"
       },
       "firstSeenAt": "2026-09-06T17:58:47Z",
-      "lastSeenInListingAt": "2026-11-15T14:45:01Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:07Z",
       "image": "images/53085.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -723337,7 +723337,7 @@ window.AUCTION_DATA = {
           "village_name": "عنجرة"
         }
       },
-      "announcementSerial": 2,
+      "announcementSerial": 3,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da74mZK26ceqYHkfvLJz4JlJbLXQfMeFT_PJ95k2U9NPNA",
       "pdfPath": "reports/53085.pdf"
     },
@@ -726192,7 +726192,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/08/2026"
       },
       "firstSeenAt": "2026-09-08T07:18:21Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 92,
@@ -740961,7 +740961,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/08/2026"
       },
       "firstSeenAt": "2026-08-21T02:18:38Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "announcementSerial": 1
     },
     {
@@ -747159,7 +747159,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/08/2026"
       },
       "firstSeenAt": "2026-08-23T19:20:38Z",
-      "lastSeenInListingAt": "2026-11-28T21:59:33Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:09Z",
       "image": "images/53240.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4Wc4evVq_7Ifx9rfrwKzc3oCIfsiI3a5CjDTwopay8uQ",
       "pdfPath": "reports/53240.pdf",
@@ -747269,7 +747269,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "19/08/2026"
       },
       "firstSeenAt": "2026-09-13T14:00:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53242.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6QA0M9e9hvaQP_L4lYM0qjutSJ5SrR-494J_V7F2VM6g",
       "pdfPath": "reports/53242.pdf",
@@ -748595,7 +748595,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/08/2026"
       },
       "firstSeenAt": "2026-08-23T22:12:52Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "announcementSerial": 1
     },
     {
@@ -748701,7 +748701,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "19/08/2026"
       },
       "firstSeenAt": "2026-09-13T14:00:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53268.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4cDzoLn72gV0hrDBc4G-Lk_LFMFvizk9D8vJq-Rzc-aA",
       "pdfPath": "reports/53268.pdf",
@@ -750925,7 +750925,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "19/08/2026"
       },
       "firstSeenAt": "2026-08-23T22:12:52Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53281.png",
       "announcementSerial": 1
     },
@@ -756647,7 +756647,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/08/2026"
       },
       "firstSeenAt": "2026-09-01T18:59:47Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53322.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6ZBF94cW-mFKCG9Ygg3Cpnc25eJK-d9wp7IL-f4U2Jjg",
       "pdfPath": "reports/53322.pdf",
@@ -761320,7 +761320,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/08/2026"
       },
       "firstSeenAt": "2026-09-08T07:18:21Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJMkpQT3HJJhg_kCU5HAJnEgPgK05IRGG9cbq0ITgxOII"
     },
     {
@@ -761736,7 +761736,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/09/2026"
       },
       "firstSeenAt": "2026-10-11T01:01:22Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 53352,
@@ -762138,7 +762138,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/08/2026"
       },
       "firstSeenAt": "2026-09-08T07:18:21Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 53366,
@@ -771886,7 +771886,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/08/2026"
       },
       "firstSeenAt": "2026-09-01T18:59:47Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53408.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6yH9uXbnYJc_aUR0U8Ey7wA_BNwXYNNmexgr61vRtdCA",
       "pdfPath": "reports/53408.pdf",
@@ -772964,7 +772964,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/09/2026"
       },
       "firstSeenAt": "2026-09-01T18:59:47Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53421.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6k8H_mCq7sDx0XlQOAY8xd5JcVNhGwViZ9PJyHuWoL-A",
       "pdfPath": "reports/53421.pdf",
@@ -773392,7 +773392,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "30/08/2026"
       },
       "firstSeenAt": "2026-09-13T14:29:25Z",
-      "lastSeenInListingAt": "2026-11-15T14:55:16Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53428.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da488tNttuucyVm70EomeA4eadi74p4Un7juQC5v1pHOOg",
       "pdfPath": "reports/53428.pdf",
@@ -776476,7 +776476,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/09/2026"
       },
       "firstSeenAt": "2026-09-25T19:47:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53442.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4P4tNLolRSg7lpz4vCz1MKdZqKA1d44n82zLfK0wKFcQ",
       "pdfPath": "reports/53442.pdf",
@@ -776639,7 +776639,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "27/08/2026"
       },
       "firstSeenAt": "2026-09-13T14:29:25Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53445.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5M_yNTN_j6Zo6H6wjIhf5Jk7XylAaQT1CZ0qCJaBdOEw",
       "pdfPath": "reports/53445.pdf",
@@ -780576,7 +780576,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/08/2026"
       },
       "firstSeenAt": "2026-09-03T12:01:58Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53465.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7vYcGC7RC7Y9fZyipJFYX3tk33FH3-5-8E-Kk-JNLRaQ",
       "pdfPath": "reports/53465.pdf",
@@ -780980,7 +780980,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/09/2026"
       },
       "firstSeenAt": "2026-10-03T06:01:52Z",
-      "lastSeenInListingAt": "2026-11-27T23:00:04Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 120,
@@ -781698,7 +781698,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "13/08/2026"
       },
       "firstSeenAt": "2026-09-03T12:01:58Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53479.jpg",
       "announcementSerial": 1
     },
@@ -790037,7 +790037,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da47N_kFXXZIya1QbWC-pdTVLSZKy6BzVKsx4t5U63y5gg",
       "pdfPath": "reports/53527.pdf",
       "aradiPlot": {
@@ -792099,7 +792099,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "12/10/2026"
       },
       "firstSeenAt": "2026-10-24T17:39:38Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrHepIVO2fcPL42ALAtF4U1Qvgl4mTamcMj7feBMBKwXo",
       "aradiPlot": {
         "status": "no-plot",
@@ -799892,7 +799892,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "27/08/2026"
       },
       "firstSeenAt": "2026-09-23T05:26:22Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:40Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:42Z",
       "image": "images/53582.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -800031,7 +800031,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "07/09/2026"
       },
       "firstSeenAt": "2026-09-13T14:00:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 53584,
@@ -801067,7 +801067,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/09/2026"
       },
       "firstSeenAt": "2026-10-04T19:03:07Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 395,
@@ -801297,7 +801297,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/09/2026"
       },
       "firstSeenAt": "2026-10-03T22:00:24Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53591.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -801527,7 +801527,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/09/2026"
       },
       "firstSeenAt": "2026-10-03T22:00:24Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 395,
@@ -802990,7 +802990,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "07/09/2026"
       },
       "firstSeenAt": "2026-10-04T19:03:07Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:00Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:20Z",
       "aradiPlot": {
         "status": "ok",
         "village": 635,
@@ -803098,7 +803098,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "07/09/2026"
       },
       "firstSeenAt": "2026-10-04T19:03:07Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:12Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:20Z",
       "aradiPlot": {
         "status": "ok",
         "village": 635,
@@ -803210,7 +803210,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "07/09/2026"
       },
       "firstSeenAt": "2026-10-04T19:03:07Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:00Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:20Z",
       "aradiPlot": {
         "status": "ok",
         "village": 635,
@@ -803322,7 +803322,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "07/09/2026"
       },
       "firstSeenAt": "2026-10-04T19:03:07Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:00Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:20Z",
       "aradiPlot": {
         "status": "ok",
         "village": 635,
@@ -803434,7 +803434,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "07/09/2026"
       },
       "firstSeenAt": "2026-10-04T19:03:07Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:00Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:20Z",
       "aradiPlot": {
         "status": "ok",
         "village": 635,
@@ -803546,7 +803546,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "07/09/2026"
       },
       "firstSeenAt": "2026-10-04T19:03:07Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:00Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:20Z",
       "aradiPlot": {
         "status": "ok",
         "village": 635,
@@ -803662,7 +803662,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "07/09/2026"
       },
       "firstSeenAt": "2026-10-04T19:03:07Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:00Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:25Z",
       "aradiPlot": {
         "status": "ok",
         "village": 635,
@@ -803774,7 +803774,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "07/09/2026"
       },
       "firstSeenAt": "2026-10-04T19:03:07Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:00Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:25Z",
       "aradiPlot": {
         "status": "ok",
         "village": 635,
@@ -803880,7 +803880,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/09/2026"
       },
       "firstSeenAt": "2026-09-10T18:52:44Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53608.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4i9BFlivrEqrX6hETkRDW6agRcLE7K8lnTrSm2TxK3pw",
       "pdfPath": "reports/53608.pdf",
@@ -808325,7 +808325,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/09/2026"
       },
       "firstSeenAt": "2026-10-05T14:48:05Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:40Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:42Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4Z7TRRCawumPDGsestzRL8iJKBCvQPfc41a15ui5UcsA",
       "aradiPlot": {
         "status": "ok",
@@ -809400,7 +809400,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "07/09/2026"
       },
       "firstSeenAt": "2026-10-04T19:03:07Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:05Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:25Z",
       "aradiPlot": {
         "status": "ok",
         "village": 635,
@@ -809674,7 +809674,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "07/09/2026"
       },
       "firstSeenAt": "2026-10-01T00:57:22Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:05Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:25Z",
       "image": "images/53657.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -809786,7 +809786,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "07/09/2026"
       },
       "firstSeenAt": "2026-10-04T19:03:07Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:05Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:25Z",
       "aradiPlot": {
         "status": "ok",
         "village": 635,
@@ -814278,7 +814278,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/09/2026"
       },
       "firstSeenAt": "2026-09-13T14:00:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53681.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4Uom-zEd54QAioRZ_20cxIuSxfenkyfwAWKEL5lPtK5A",
       "pdfPath": "reports/53681.pdf",
@@ -814553,7 +814553,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/08/2026"
       },
       "firstSeenAt": "2026-09-13T14:29:25Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53686.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7VgyoevOmbMHrabNcw0LoL_wkSpyLROwav1h5GXJ9DzA",
       "pdfPath": "reports/53686.pdf",
@@ -814605,7 +814605,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/09/2026"
       },
       "firstSeenAt": "2026-09-13T14:00:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53687.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5hn5gS6CIxx8rZSosQ-SXvXewb53QibNvujcAH3w0dbQ",
       "pdfPath": "reports/53687.pdf",
@@ -815266,7 +815266,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/09/2026"
       },
       "firstSeenAt": "2026-10-05T14:41:26Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:26Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:25Z",
       "aradiPlot": {
         "status": "ok",
         "village": 447,
@@ -815538,7 +815538,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/09/2026"
       },
       "firstSeenAt": "2026-10-05T14:41:26Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:33Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:37Z",
       "aradiPlot": {
         "status": "ok",
         "village": 395,
@@ -822625,7 +822625,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "14/09/2026"
       },
       "firstSeenAt": "2026-10-05T14:48:50Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:33Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:42Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4s08RsnLAF2VfhRbNZn-hdXkmuzpqWhz51VXY0Ot863U",
       "aradiPlot": {
         "status": "ok",
@@ -825068,7 +825068,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الدستور",
       "newspaperIssue": "21213",
       "publishedAt": "14/09/2026",
-      "endDate": "2026-11-17 15:00:00",
+      "endDate": "2026-12-09 15:00:00",
       "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=53717",
@@ -825098,10 +825098,16 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "14/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-11-15T19:59:39Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6CFsGoRo9VuX0FyN_Y9sesbb1GCWsnN7U4kocVncelCQ",
       "pdfPath": "reports/53717.pdf",
-      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPruqPc9nrOD0Rf1w_grWzeBGHjGQLJrVH5_vVJIMBwDHQ"
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPruqPc9nrOD0Rf1w_grWzeBGHjGQLJrVH5_vVJIMBwDHQ",
+      "aradiPlot": {
+        "status": "no-plot",
+        "village": 75,
+        "block": 1,
+        "plot": 1788
+      }
     },
     {
       "id": 53718,
@@ -825296,7 +825302,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "07/09/2026"
       },
       "firstSeenAt": "2026-09-14T15:09:26Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53721.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6QqILNkX1HCaaINt4xc_bdv34aiDKquYcEfWt1-dzdyA",
       "pdfPath": "reports/53721.pdf",
@@ -826237,7 +826243,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/09/2026"
       },
       "firstSeenAt": "2026-09-18T11:58:40Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53735.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7X2UEfGmLWa0rssf-NqmFRMCJd8hWOu2klAfOTB6OPzw",
       "pdfPath": "reports/53735.pdf",
@@ -826337,7 +826343,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/09/2026"
       },
       "firstSeenAt": "2026-09-15T23:56:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53737.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5gC9U1olUy79PNpzZFlsLLWnomHx_b8ciJi_balah7EQ",
       "pdfPath": "reports/53737.pdf"
@@ -826770,7 +826776,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/09/2026"
       },
       "firstSeenAt": "2026-09-18T11:58:40Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53743.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5GooXW7aDWPWoLQRc93ZT8OrEQb5WkZ9nKtn92Zz-2CQ",
       "pdfPath": "reports/53743.pdf",
@@ -827109,7 +827115,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "27/08/2026"
       },
       "firstSeenAt": "2026-09-20T05:36:39Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:18Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:30Z",
       "image": "images/53746.jpg",
       "aradiPlot": {
         "status": "no-plot",
@@ -827312,7 +827318,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/09/2026"
       },
       "firstSeenAt": "2026-11-03T14:05:15Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 53749,
@@ -829987,7 +829993,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "14/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6exZWj3CINA8hp5jB9GqvgJabsHGuB_ci2ppGb8wu7sQ",
       "pdfPath": "reports/53763.pdf",
       "aradiPlot": {
@@ -830165,7 +830171,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "13/09/2026"
       },
       "firstSeenAt": "2026-09-15T23:56:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53764.png"
     },
     {
@@ -830651,7 +830657,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "13/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-11-27T23:00:04Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da55WkyLV4lVZvtymWGlZYoCKELHLqIANHBd0NOvx-rpsA",
       "pdfPath": "reports/53774.pdf",
       "aradiPlot": {
@@ -830821,7 +830827,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4qlWucZZvLd4BWHvd9MmRhtqLYIk7Xf9b0Wx5K05Z1xw",
       "pdfPath": "reports/53775.pdf",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPruKK3UeVAZu7INHx_nXwQVkPegFgX84C1BOSMgoD_6SU",
@@ -831124,7 +831130,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7XEkMbDnGQLQjkby83KMQNM8dPzn9SOCM82IzuRvagHw",
       "pdfPath": "reports/53777.pdf",
       "aradiPlot": {
@@ -831373,7 +831379,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7XEkMbDnGQLQjkby83KMQNYbSvRUiarefXkakkiFHMVQ",
       "pdfPath": "reports/53778.pdf",
       "aradiPlot": {
@@ -831622,7 +831628,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5nyqlby9AN7QHyUxr4hyDLyNEmq9TE-zI3Ai_M63a0xg",
       "pdfPath": "reports/53779.pdf",
       "aradiPlot": {
@@ -831871,7 +831877,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da603fPjHgaknUNv7X__xQaHJOCa5e2noAg-a4PWsmewJA",
       "pdfPath": "reports/53780.pdf",
       "aradiPlot": {
@@ -832120,7 +832126,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6R9wTHHgEVh0Kg3a8L5xHGryVWji2co-125bLm-T76Ug",
       "pdfPath": "reports/53781.pdf",
       "aradiPlot": {
@@ -832368,7 +832374,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5t8xIyWyBYq4bzDeatsxe2lQRPwag_FzFNgPMuKUWbZg",
       "pdfPath": "reports/53782.pdf",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrj2AQTgn4OIichKgqf7ZmvEqYUyXesfxJF1syGfQ8SJs",
@@ -832617,7 +832623,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4NPkYXZGu6UGKY7B21wM5ep5v94QHx309y00qFpXpUjg",
       "pdfPath": "reports/53783.pdf",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrs91hZx5rLLJRRF7lcjvyI_9KztfGrg6qt1h00eT5nMM",
@@ -832866,7 +832872,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6g2ynTGQ_K3bo6z7hH-knVbq36p5ht5Hd0rCMoqD_yZg",
       "pdfPath": "reports/53784.pdf",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrVY82Vucl4VbnuVcuT8T1tORAwMjzJE7NWK8t6spdmyg",
@@ -844571,7 +844577,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الرأي",
       "newspaperIssue": "20295",
       "publishedAt": "17/09/2026",
-      "endDate": "2026-10-18 15:00:00",
+      "endDate": "2026-12-13 15:00:00",
       "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=53826",
@@ -844601,8 +844607,118 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/09/2026"
       },
       "firstSeenAt": "2026-10-13T20:42:19Z",
-      "lastSeenInListingAt": "2026-11-15T14:57:43Z",
-      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrZEoUExX7NHaOt1uNzIdjFS8CdLZOknPlJxxhfMIBLzY"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrZEoUExX7NHaOt1uNzIdjFS8CdLZOknPlJxxhfMIBLzY",
+      "aradiPlot": {
+        "status": "ok",
+        "village": 119,
+        "block": 6,
+        "plot": 732,
+        "geometry": {
+          "coordinates": [
+            [
+              [
+                35.85400847070649,
+                31.991435094340233
+              ],
+              [
+                35.85356680941776,
+                31.991404024332592
+              ],
+              [
+                35.85353138237276,
+                31.9915717584484
+              ],
+              [
+                35.85376901663542,
+                31.99158426569537
+              ],
+              [
+                35.85400631713555,
+                31.991588740224984
+              ],
+              [
+                35.85400327288716,
+                31.991537518229876
+              ],
+              [
+                35.85400399203428,
+                31.99148621089065
+              ],
+              [
+                35.85400847070649,
+                31.991435094340233
+              ]
+            ]
+          ],
+          "type": "Polygon"
+        },
+        "properties": {
+          "area": 782.12168856,
+          "block_id": 6,
+          "block_name": "التلاع الغربي",
+          "department_id": 4,
+          "department_name": "اراضي شمال عمان",
+          "district_id": 1,
+          "district_name": "العاصمة",
+          "dls_key": "011900600000732",
+          "perimeter": 122.77477847831601,
+          "plot_id": 732,
+          "prices": [
+            [
+              "سكني",
+              "أ",
+              "مميز",
+              550
+            ],
+            [
+              "سكني",
+              "أ",
+              "جيد",
+              400
+            ],
+            [
+              "تجاري",
+              "معارض",
+              "مميز",
+              2000
+            ],
+            [
+              "تجاري",
+              "محلي سكن د",
+              "مميز",
+              1000
+            ],
+            [
+              "تجاري",
+              "عادي سكن ب",
+              "مميز",
+              2000
+            ],
+            [
+              "تجاري",
+              "عادي سكن ج",
+              "جيد",
+              1300
+            ],
+            [
+              "تجاري",
+              "محلي سكن أ",
+              "مميز",
+              1000
+            ],
+            [
+              "تجاري",
+              "مركزي",
+              "جيد",
+              1300
+            ]
+          ],
+          "type": "plot",
+          "village_id": 119,
+          "village_name": "تلاع العلي"
+        }
+      }
     },
     {
       "id": 53828,
@@ -846111,7 +846227,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/09/2026"
       },
       "firstSeenAt": "2026-10-05T14:41:26Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 109,
@@ -846587,7 +846703,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/09/2026"
       },
       "firstSeenAt": "2026-10-05T14:49:33Z",
-      "lastSeenInListingAt": "2026-11-15T14:40:07Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:07Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4vo4eRrn8MkKH3HL8APad7wF5UajXvT12TksaC0_sDj0",
       "aradiPlot": {
         "status": "ok",
@@ -846979,7 +847095,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/09/2026"
       },
       "firstSeenAt": "2026-10-05T14:49:25Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:52Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:00Z",
       "aradiPlot": {
         "status": "ok",
         "village": 668,
@@ -847285,7 +847401,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/09/2026"
       },
       "firstSeenAt": "2026-10-05T14:49:57Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:52Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:00Z",
       "aradiPlot": {
         "status": "ok",
         "village": 192,
@@ -848972,7 +849088,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/09/2026"
       },
       "firstSeenAt": "2026-09-22T12:12:58Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53907.jpg",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJaO4j_ukyMwnxop7Y5CTgGLvIKADwf0msYZfbIyUj2sk",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6kC9TRI42iB1bDQA0A7OK3e4Ghk3zOS1lhV-DQMVkWFg",
@@ -849850,7 +849966,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/09/2026"
       },
       "firstSeenAt": "2026-09-22T12:12:58Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53924.jpg",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJRZgCgkY-At-g4nr5V6gUxrPfeOzWh2-lbjnMWNf60qA",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da53OZLBiOaZqOZ5iK62kp9Q-TNkmmZ77qLwOXaCv8DCvA",
@@ -850763,7 +850879,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/09/2026"
       },
       "firstSeenAt": "2026-10-14T06:09:59Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 173,
@@ -851971,7 +852087,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/09/2026"
       },
       "firstSeenAt": "2026-09-22T19:21:55Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53951.jpg",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJ0pjEN0XMu0LObf5kv_pH2d1WEoUEoY3QDHkfnUB1R5M",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5aJyK6Sp749enpX2-EVW_6zEQKoNKIxovpDpSCUAXeOg",
@@ -858056,7 +858172,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/09/2026"
       },
       "firstSeenAt": "2026-09-23T12:27:57Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53962.jpg",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJzjUc5dqE7GbTxkMVey4KS0vDf_9oz5rPuhv1HZFA3zA",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5jQOB1nR7CXPWxnRD6g5tBc-5iqPOM0W6o1xwcg03lHQ",
@@ -858213,7 +858329,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/09/2026"
       },
       "firstSeenAt": "2026-09-23T19:26:00Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 53966,
@@ -858255,7 +858371,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/09/2026"
       },
       "firstSeenAt": "2026-09-23T19:26:00Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53966.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6d63yACeXo4G0T2JUzaTncwlHh8kE5woXAE3i3DfAB4Q",
       "pdfPath": "reports/53966.pdf",
@@ -858520,7 +858636,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/09/2026"
       },
       "firstSeenAt": "2026-10-05T14:50:18Z",
-      "lastSeenInListingAt": "2026-11-15T14:40:25Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:23Z",
       "aradiPlot": {
         "status": "ok",
         "village": 111,
@@ -859896,7 +860012,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/09/2026"
       },
       "firstSeenAt": "2026-09-25T19:47:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/53997.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5Ci9yBxQHwIFU1AlWC-ug-cFsaeu1crQhDEyDGBZa6WA",
       "pdfPath": "reports/53997.pdf",
@@ -860665,7 +860781,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "27/09/2026"
       },
       "firstSeenAt": "2026-09-29T20:22:04Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/54019.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da45bcoZCYAOAo5PivX1Zq5eJT0k_cmf-0yDqhfy4VRW9g",
       "pdfPath": "reports/54019.pdf",
@@ -860763,7 +860879,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/09/2026"
       },
       "firstSeenAt": "2026-09-27T12:44:30Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/54021.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7fbnlV8c9fMfjvEMOVEsWgXYkS0Hx8c_HftUjAeQU52A",
       "pdfPath": "reports/54021.pdf",
@@ -865665,7 +865781,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الغد",
       "newspaperIssue": "7911",
       "publishedAt": "20/09/2026",
-      "endDate": "2026-10-20 15:00:00",
+      "endDate": "2026-12-13 15:00:00",
       "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=54054",
@@ -865695,8 +865811,14 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/09/2026"
       },
       "firstSeenAt": "2026-10-14T06:09:59Z",
-      "lastSeenInListingAt": "2026-11-15T14:57:36Z",
-      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPr3jFn3ojGAyFijM2sQWUdNlIRQ9n-bdETUlxsDAS0sZs"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPr3jFn3ojGAyFijM2sQWUdNlIRQ9n-bdETUlxsDAS0sZs",
+      "aradiPlot": {
+        "status": "no-plot",
+        "village": 637,
+        "block": 19,
+        "plot": 277
+      }
     },
     {
       "id": 54055,
@@ -867282,7 +867404,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "27/09/2026"
       },
       "firstSeenAt": "2026-10-01T00:57:22Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/54079.jpg",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJo6d2bcXfe_mDjxvCLEgdqTlkhyEV5HihySu26_zrdMI",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7EgcnyWkYHIoCVvbgtXX5jsm7GUD4lKHSXJ0onhHp5rQ",
@@ -867925,7 +868047,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/09/2026"
       },
       "firstSeenAt": "2026-10-05T14:49:50Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:30Z",
       "aradiPlot": {
         "status": "ok",
         "village": 1,
@@ -868201,7 +868323,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/09/2026"
       },
       "firstSeenAt": "2026-10-14T06:09:59Z",
-      "lastSeenInListingAt": "2026-11-27T23:00:04Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPr5vyd2vK24zid5hb4mgKsSGKWOZpCcT8T_P2uaZ3co8c",
       "aradiPlot": {
         "status": "ok",
@@ -868478,7 +868600,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/09/2026"
       },
       "firstSeenAt": "2026-10-14T06:09:59Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrtdC-Ij2PYgQavl06Nr9Mj_Iw55kfy0c_ILewURTPuhM",
       "aradiPlot": {
         "status": "ok",
@@ -869226,7 +869348,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/09/2026"
       },
       "firstSeenAt": "2026-10-17T17:34:52Z",
-      "lastSeenInListingAt": "2026-11-15T14:55:16Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrUrm9ShRXr62DYXcINQ1lkqzf6474AYbtwKA7M0wLAGw",
       "aradiPlot": {
         "status": "no-plot",
@@ -869444,7 +869566,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "28/09/2026"
       },
       "firstSeenAt": "2026-10-24T17:39:38Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 62,
@@ -870491,7 +870613,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "27/09/2026"
       },
       "firstSeenAt": "2026-10-24T17:39:38Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrU5abD2RihY0K-I2s_b-CK9n9rW_lOZoRcH72zdYfvM4",
       "aradiPlot": {
         "status": "ok",
@@ -871538,7 +871660,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "29/09/2026"
       },
       "firstSeenAt": "2026-10-24T17:39:38Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrIsHoYhSvB4R41_LjpYinthGNuNNtpwlxBlQ3HSk3_KU",
       "aradiPlot": {
         "status": "ok",
@@ -872065,7 +872187,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الرأي",
       "newspaperIssue": "20307",
       "publishedAt": "29/09/2026",
-      "endDate": "2026-10-29 15:00:00",
+      "endDate": "2026-12-03 15:00:00",
       "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=54121",
@@ -872092,8 +872214,14 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "29/09/2026"
       },
       "firstSeenAt": "2026-10-05T15:02:41Z",
-      "lastSeenInListingAt": "2026-11-15T14:44:54Z",
-      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4E-ZerynMLFFOjUJZHeI3qxpfEgviA9iaLpZAdn2yssw"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4E-ZerynMLFFOjUJZHeI3qxpfEgviA9iaLpZAdn2yssw",
+      "aradiPlot": {
+        "status": "no-plot",
+        "village": 637,
+        "block": 31,
+        "plot": 3680
+      }
     },
     {
       "id": 54122,
@@ -872598,7 +872726,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "30/09/2026"
       },
       "firstSeenAt": "2026-10-04T19:03:07Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "image": "images/54132.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7HpQiD8A3lKovlBU5IsZoltTI0AV_oDheM7rF3bNBlew",
       "pdfPath": "reports/54132.pdf",
@@ -873090,7 +873218,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/10/2026"
       },
       "firstSeenAt": "2026-10-05T15:02:53Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:33Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:42Z",
       "aradiPlot": {
         "status": "ok",
         "village": 1,
@@ -877575,7 +877703,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "29/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 54175,
@@ -879164,14 +879292,14 @@ window.AUCTION_DATA = {
       "id": 54190,
       "caseId": 15666162,
       "category": "أرض/ مجمع",
-      "header": "رقم المزاد :(54190)/ 2-11-396-2026-سجل عام أرض/ مجمع - 2026/10/05 تنفيذ عمان / قسم جنوب عمان",
+      "header": "رقم المزاد :(54190)/ 2-11-396-2026-سجل عام أرض/ مجمع - 2026/11/19 تنفيذ عمان / قسم جنوب عمان",
       "court": "تنفيذ عمان / قسم جنوب عمان",
       "caseNumber": "ا 2-11-396-2026-سجل عام",
       "status": "قيد التنفيذ",
-      "announcement": "اعلان 30 يوم",
-      "announcementSerial": 1,
-      "announcementStart": "05/10/2026 00:00:00",
-      "announcementEnd": "03/11/2026 15:00:00",
+      "announcement": "اعلان احالة مؤقتة",
+      "announcementSerial": 2,
+      "announcementStart": "19/11/2026 00:00:00",
+      "announcementEnd": "03/12/2026 15:00:00",
       "startingAmount": "24183.50",
       "estimatedValue": "48367",
       "currentAmount": "36500",
@@ -879180,7 +879308,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الرأي",
       "newspaperIssue": "20312",
       "publishedAt": "04/10/2026",
-      "endDate": "2026-11-03 15:00:00",
+      "endDate": "2026-12-03 15:00:00",
       "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=54190",
@@ -879207,7 +879335,10 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "04/10/2026"
       },
       "firstSeenAt": "2026-10-05T15:02:58Z",
-      "lastSeenInListingAt": "2026-11-15T14:44:15Z"
+      "lastSeenInListingAt": "2026-11-29T22:03:07Z",
+      "aradiPlot": {
+        "status": "no-codes"
+      }
     },
     {
       "id": 54191,
@@ -879367,7 +879498,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "04/10/2026"
       },
       "firstSeenAt": "2026-10-24T17:39:38Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrYoK2zlkaQ1jfyjJfIomgfZzjJRo4W9f6Zd4HtqNttWY",
       "aradiPlot": {
         "status": "ok",
@@ -879497,7 +879628,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "04/10/2026"
       },
       "firstSeenAt": "2026-10-05T15:03:05Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:12Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:20Z",
       "aradiPlot": {
         "status": "ok",
         "village": 179,
@@ -880057,7 +880188,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "04/10/2026"
       },
       "firstSeenAt": "2026-10-05T15:02:58Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:47Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 130,
@@ -880313,7 +880444,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "04/10/2026"
       },
       "firstSeenAt": "2026-10-24T17:39:38Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 129,
@@ -881933,7 +882064,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "04/10/2026"
       },
       "firstSeenAt": "2026-10-24T17:39:38Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 1,
@@ -882194,7 +882325,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "30/09/2026"
       },
       "firstSeenAt": "2026-10-06T19:53:18Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJoQ5Q1wIloyyD83ZjFk5gtxOpflZDWFtVlXxvo2sAywc"
     },
     {
@@ -882786,7 +882917,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الدستور",
       "newspaperIssue": "27234",
       "publishedAt": "05/10/2026",
-      "endDate": "2026-11-04 15:00:00",
+      "endDate": "2026-12-07 15:00:00",
       "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=54247",
@@ -882816,8 +882947,186 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/10/2026"
       },
       "firstSeenAt": "2026-10-26T00:40:09Z",
-      "lastSeenInListingAt": "2026-11-15T14:56:41Z",
-      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrdhY6MAXiPt-TH66K94gv2OHPDrLe7fUcRlBnt5vy1v0"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrdhY6MAXiPt-TH66K94gv2OHPDrLe7fUcRlBnt5vy1v0",
+      "aradiPlot": {
+        "status": "ok",
+        "village": 330,
+        "block": 12,
+        "plot": 86,
+        "geometry": {
+          "coordinates": [
+            [
+              [
+                35.802775314625194,
+                32.68352187869096
+              ],
+              [
+                35.802129697471706,
+                32.683519939543736
+              ],
+              [
+                35.80210556491226,
+                32.68370274546912
+              ],
+              [
+                35.80230759038105,
+                32.68369988914755
+              ],
+              [
+                35.80249746262721,
+                32.683697204907276
+              ],
+              [
+                35.802798710786824,
+                32.68369295809421
+              ],
+              [
+                35.802775314625194,
+                32.68352187869096
+              ]
+            ]
+          ],
+          "type": "Polygon"
+        },
+        "properties": {
+          "area": 1231.9246227350002,
+          "block_id": 12,
+          "block_name": "الكساره",
+          "department_id": 15,
+          "department_name": "اراضي بني كنانة",
+          "district_id": 2,
+          "district_name": "اربد",
+          "dls_key": "033001200000086",
+          "perimeter": 165.067831948936,
+          "plot_id": 86,
+          "prices": [
+            [
+              "سكني",
+              "ب",
+              "ضعيف",
+              12
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ميري",
+              "مشاع",
+              8
+            ],
+            [
+              "سكني",
+              "شعبي",
+              "جيد",
+              15
+            ],
+            [
+              "سكني",
+              "شعبي",
+              "ضعيف",
+              12
+            ],
+            [
+              "سكني",
+              "شعبي",
+              "مشاع",
+              13
+            ],
+            [
+              "تجاري",
+              "مركزي",
+              "مميز",
+              20
+            ],
+            [
+              "تجاري",
+              "مركزي",
+              "جيد",
+              16
+            ],
+            [
+              "تجاري",
+              "مركزي",
+              "ضعيف",
+              10
+            ],
+            [
+              "تجاري",
+              "مركزي",
+              "مشاع",
+              14
+            ],
+            [
+              "تجاري",
+              "تجاري طولي",
+              "مميز",
+              20
+            ],
+            [
+              "تجاري",
+              "تجاري طولي",
+              "جيد",
+              18
+            ],
+            [
+              "تجاري",
+              "تجاري طولي",
+              "ضعيف",
+              12
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ملك",
+              "مميز",
+              15
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ملك",
+              "جيد",
+              12
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ملك",
+              "ضعيف",
+              10
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ملك",
+              "مشاع",
+              11
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ميري",
+              "مميز",
+              12
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ميري",
+              "جيد",
+              10
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ميري",
+              "ضعيف",
+              6
+            ],
+            [
+              "سكني",
+              "شعبي",
+              "مميز",
+              18
+            ]
+          ],
+          "type": "plot",
+          "village_id": 330,
+          "village_name": "كفرسوم"
+        }
+      }
     },
     {
       "id": 54248,
@@ -882964,7 +883273,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "27/09/2026"
       },
       "firstSeenAt": "2026-10-06T19:53:18Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJHipvnIppKhTAfePdfyXrr8828W_xCy5ibH3cQxnIcEU"
     },
     {
@@ -883226,7 +883535,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/10/2026"
       },
       "firstSeenAt": "2026-10-07T01:33:06Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 54256,
@@ -884078,7 +884387,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/10/2026"
       },
       "firstSeenAt": "2026-10-09T02:09:43Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJZj3pRs8G_TZaMOhm3gR5HprfqHwTTdYWb9VHw4rWXSM"
     },
     {
@@ -884428,7 +884737,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/10/2026"
       },
       "firstSeenAt": "2026-10-23T18:56:38Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:12Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:20Z",
       "aradiPlot": {
         "status": "ok",
         "village": 192,
@@ -885185,7 +885494,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/10/2026"
       },
       "firstSeenAt": "2026-10-23T18:56:38Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:18Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:25Z",
       "aradiPlot": {
         "status": "ok",
         "village": 129,
@@ -885657,7 +885966,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الرأي",
       "newspaperIssue": "20314",
       "publishedAt": "06/10/2026",
-      "endDate": "2026-11-29 14:00:00",
+      "endDate": "2026-11-29 14:00:01",
       "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=54288",
@@ -885687,7 +885996,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/10/2026"
       },
       "firstSeenAt": "2026-10-17T00:29:28Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfbI69KPKhxL0S2nq60ZEp94e1Jln6H2eEu_JXLHcAljjBdMidW8SQkk1kkVkwvtcrdjDDacyeXOKGIlMwxN2-8g"
     },
     {
@@ -886040,7 +886349,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/10/2026"
       },
       "firstSeenAt": "2026-10-09T02:09:43Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJ7YS1ZdiYZCFox7_HnRYUPAjFB_N6whKAQkSEwOQ1taU"
     },
     {
@@ -887225,7 +887534,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/10/2026"
       },
       "firstSeenAt": "2026-10-26T00:40:13Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrZ8cBCaoJ-jgpYtyiCZ3UeS4QQ5_UIq9ISvGv9aai1B4",
       "aradiPlot": {
         "status": "ok",
@@ -888994,7 +889303,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/10/2026"
       },
       "firstSeenAt": "2026-10-11T19:13:40Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJjQ4wYaNsDXxEZF2JMclSGnsNiMdJZBmegrqz-ki0r6A"
     },
     {
@@ -889038,7 +889347,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "04/10/2026"
       },
       "firstSeenAt": "2026-10-11T19:13:40Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJpUP80cHsEGwRxNxS2HdIDZbofmFQO2DpgsTPkP5VKOo"
     },
     {
@@ -890128,21 +890437,21 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "04/10/2026"
       },
       "firstSeenAt": "2026-10-13T20:24:39Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJcV_Ph1m3D3sI8uPsQ1MhuAXBmcNXCRz6JlAFAkYle34"
     },
     {
       "id": 54364,
       "caseId": 15712869,
       "category": "أرض/ مجمع",
-      "header": "رقم المزاد :(54364)/ 2-11-832-2026-سجل عام أرض/ مجمع - 2026/10/08 تنفيذ عمان / قسم جنوب عمان",
+      "header": "رقم المزاد :(54364)/ 2-11-832-2026-سجل عام أرض/ مجمع - 2026/11/19 تنفيذ عمان / قسم جنوب عمان",
       "court": "تنفيذ عمان / قسم جنوب عمان",
       "caseNumber": "ا 2-11-832-2026-سجل عام",
       "status": "قيد التنفيذ",
-      "announcement": "اعلان 30 يوم",
-      "announcementSerial": 1,
-      "announcementStart": "08/10/2026 00:00:00",
-      "announcementEnd": "08/11/2026 15:00:00",
+      "announcement": "اعلان احالة مؤقتة",
+      "announcementSerial": 2,
+      "announcementStart": "19/11/2026 00:00:00",
+      "announcementEnd": "03/12/2026 15:00:00",
       "startingAmount": "75000",
       "estimatedValue": "150000",
       "currentAmount": "75000",
@@ -890151,7 +890460,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الدستور",
       "newspaperIssue": "21236",
       "publishedAt": "07/10/2026",
-      "endDate": "2026-11-08 15:00:00",
+      "endDate": "2026-12-03 15:00:00",
       "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=54364",
@@ -890178,8 +890487,116 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "07/10/2026"
       },
       "firstSeenAt": "2026-10-23T18:57:16Z",
-      "lastSeenInListingAt": "2026-11-15T14:43:27Z",
-      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4t-fEqQQzF7lSwU6A5LiBwE1MHROilVUTeS3KXo-Bd8o"
+      "lastSeenInListingAt": "2026-11-29T22:03:07Z",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4t-fEqQQzF7lSwU6A5LiBwE1MHROilVUTeS3KXo-Bd8o",
+      "aradiPlot": {
+        "status": "ok",
+        "village": 130,
+        "block": 4,
+        "plot": 357,
+        "geometry": {
+          "coordinates": [
+            [
+              [
+                35.946537653314685,
+                31.918856312396994
+              ],
+              [
+                35.946635724078305,
+                31.91888937633911
+              ],
+              [
+                35.94673903948919,
+                31.91865376786427
+              ],
+              [
+                35.94672582034146,
+                31.91864031829226
+              ],
+              [
+                35.94660280516536,
+                31.918502973378843
+              ],
+              [
+                35.9464521580947,
+                31.918572027868855
+              ],
+              [
+                35.94654262357347,
+                31.918671958547236
+              ],
+              [
+                35.94629313972495,
+                31.918770627355894
+              ],
+              [
+                35.946537653314685,
+                31.918856312396994
+              ]
+            ]
+          ],
+          "type": "Polygon"
+        },
+        "properties": {
+          "area": 846.2944,
+          "block_id": 4,
+          "block_name": "البلد",
+          "department_id": 6,
+          "department_name": "اراضي جنوب عمان",
+          "district_id": 1,
+          "district_name": "العاصمة",
+          "dls_key": "013000400000357",
+          "perimeter": 140.16738003081602,
+          "plot_id": 357,
+          "prices": [
+            [
+              "سكني",
+              "أ",
+              "مميز",
+              45
+            ],
+            [
+              "سكني",
+              "أ",
+              "جيد",
+              45
+            ],
+            [
+              "سكني",
+              "ب",
+              "مميز",
+              80
+            ],
+            [
+              "صناعي",
+              "صناعة خفيفه",
+              "مميز",
+              160
+            ],
+            [
+              "تجاري",
+              "معارض",
+              "مميز",
+              200
+            ],
+            [
+              "تجاري",
+              "مركزي",
+              "مميز",
+              100
+            ],
+            [
+              "سكني",
+              "شعبي",
+              "جيد",
+              60
+            ]
+          ],
+          "type": "plot",
+          "village_id": 130,
+          "village_name": "القويسمه"
+        }
+      }
     },
     {
       "id": 54365,
@@ -890228,7 +890645,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "11/10/2026"
       },
       "firstSeenAt": "2026-10-23T18:57:57Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:40Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:49Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 644,
@@ -892004,7 +892421,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "11/10/2026"
       },
       "firstSeenAt": "2026-10-23T18:58:10Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:40Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:49Z",
       "aradiPlot": {
         "status": "ok",
         "village": 5,
@@ -892189,7 +892606,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "12/10/2026"
       },
       "firstSeenAt": "2026-10-23T18:58:10Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:47Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4tWIntgm1L9F4RUUTNKv5DXgMhUQ5UX9t6SC0pwsJ0i8",
       "aradiPlot": {
         "status": "ok",
@@ -893050,7 +893467,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "11/10/2026"
       },
       "firstSeenAt": "2026-10-26T00:40:27Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 120,
@@ -896070,7 +896487,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/10/2026"
       },
       "firstSeenAt": "2026-10-13T20:24:39Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 54424,
@@ -896532,7 +896949,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/10/2026"
       },
       "firstSeenAt": "2026-10-26T00:40:13Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 129,
@@ -897079,7 +897496,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "12/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:55:24Z",
-      "lastSeenInListingAt": "2026-11-15T14:55:24Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 119,
@@ -898597,7 +899014,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "14/10/2026"
       },
       "firstSeenAt": "2026-10-16T00:25:10Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJuL-5XmrRAI6y9GIGCUzqWevScnKPpCND6r1w_zbUgKU"
     },
     {
@@ -899023,7 +899440,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/10/2026"
       },
       "firstSeenAt": "2026-10-16T00:25:10Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJyhVV47iPo2gHzKDcz5AqaximIhmSMWwjLCCQgL113hk"
     },
     {
@@ -908205,14 +908622,14 @@ window.AUCTION_DATA = {
       "id": 54500,
       "caseId": 16147880,
       "category": "أرض/ مجمع",
-      "header": "رقم المزاد :(54500)/ 2-11-191-2026-سجل الانابات أرض/ مجمع - 2026/10/16 تنفيذ عمان / قسم جنوب عمان",
+      "header": "رقم المزاد :(54500)/ 2-11-191-2026-سجل الانابات أرض/ مجمع - 2026/11/19 تنفيذ عمان / قسم جنوب عمان",
       "court": "تنفيذ عمان / قسم جنوب عمان",
       "caseNumber": "ا 2-11-191-2026-سجل الانابات",
       "status": "قيد التنفيذ",
-      "announcement": "اعلان 30 يوم",
-      "announcementSerial": 1,
-      "announcementStart": "16/10/2026 00:00:00",
-      "announcementEnd": "15/11/2026 15:00:00",
+      "announcement": "اعلان احالة مؤقتة",
+      "announcementSerial": 2,
+      "announcementStart": "19/11/2026 00:00:00",
+      "announcementEnd": "03/12/2026 15:00:00",
       "startingAmount": "98750",
       "estimatedValue": "197500",
       "currentAmount": "99000",
@@ -908221,7 +908638,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الرأي",
       "newspaperIssue": "20323",
       "publishedAt": "15/10/2026",
-      "endDate": "2026-11-15 15:00:00",
+      "endDate": "2026-12-03 15:00:00",
       "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=54500",
@@ -908248,8 +908665,126 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/10/2026"
       },
       "firstSeenAt": "2026-11-03T13:39:30Z",
-      "lastSeenInListingAt": "2026-11-15T14:41:44Z",
-      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4322K3-AF9qK0coalZ7IXar0ATRxitWwqLQrQxQ5AzEY"
+      "lastSeenInListingAt": "2026-11-29T22:03:07Z",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4322K3-AF9qK0coalZ7IXar0ATRxitWwqLQrQxQ5AzEY",
+      "aradiPlot": {
+        "status": "ok",
+        "village": 1,
+        "block": 52,
+        "plot": 230,
+        "geometry": {
+          "coordinates": [
+            [
+              [
+                35.88933726723123,
+                31.8995657021236
+              ],
+              [
+                35.88931654092165,
+                31.8995235395371
+              ],
+              [
+                35.88923355534654,
+                31.899354720950395
+              ],
+              [
+                35.88921426840624,
+                31.89931548592767
+              ],
+              [
+                35.888820500648926,
+                31.899437954715687
+              ],
+              [
+                35.888934438213106,
+                31.899687785412574
+              ],
+              [
+                35.88933726723123,
+                31.8995657021236
+              ]
+            ]
+          ],
+          "type": "Polygon"
+        },
+        "properties": {
+          "area": 1196.6099628150002,
+          "block_id": 52,
+          "block_name": "مرج الحمام الشرقي",
+          "department_id": 1,
+          "department_name": "اراضي عمان",
+          "district_id": 1,
+          "district_name": "العاصمة",
+          "dls_key": "000105200000230",
+          "perimeter": 139.90308412386102,
+          "plot_id": 230,
+          "prices": [
+            [
+              "سكني",
+              "ب",
+              "مميز",
+              250
+            ],
+            [
+              "سكني",
+              "ب",
+              "جيد",
+              225
+            ],
+            [
+              "سكني",
+              "ج",
+              "ضعيف",
+              100
+            ],
+            [
+              "تجاري",
+              "معارض",
+              "جيد",
+              550
+            ],
+            [
+              "صناعي",
+              "صناعة خفيفه",
+              "جيد",
+              250
+            ],
+            [
+              "تجاري",
+              "عادي سكن ب",
+              "مشاع",
+              300
+            ],
+            [
+              "تجاري",
+              "محلي سكن ج",
+              "جيد",
+              300
+            ],
+            [
+              "صناعي",
+              "صناعات",
+              "مميز",
+              350
+            ],
+            [
+              "صناعي",
+              "صناعات",
+              "جيد",
+              200
+            ],
+            [
+              "تجاري",
+              "عادي سكن ب",
+              "جيد",
+              400
+            ]
+          ],
+          "type": "plot",
+          "village_id": 1,
+          "village_name": "عمان"
+        }
+      }
     },
     {
       "id": 54501,
@@ -908345,7 +908880,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/10/2026"
       },
       "firstSeenAt": "2026-10-18T17:35:26Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJmPF963vYZuLzJn-rhqFxGM1hz2DWN20wkjF-LJYN3Ok"
     },
     {
@@ -908589,7 +909124,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/10/2026"
       },
       "firstSeenAt": "2026-10-18T17:35:26Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJ5l15QfY7-U1T1hwBp3J6JmK6m7ceqSHAej3dZijzawg"
     },
     {
@@ -908819,7 +909354,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الرأي",
       "newspaperIssue": "20299",
       "publishedAt": "21/09/2026",
-      "endDate": "2026-10-21 15:00:00",
+      "endDate": "2026-12-13 15:00:00",
       "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=54512",
@@ -908849,8 +909384,184 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "21/09/2026"
       },
       "firstSeenAt": "2026-10-18T17:35:26Z",
-      "lastSeenInListingAt": "2026-11-15T14:57:18Z",
-      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrexH9dW9VROV8mF2foSvdsaydhuzWy3Ysi1xfCM7fUOw"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrexH9dW9VROV8mF2foSvdsaydhuzWy3Ysi1xfCM7fUOw",
+      "aradiPlot": {
+        "status": "ok",
+        "village": 162,
+        "block": 2,
+        "plot": 378,
+        "geometry": {
+          "coordinates": [
+            [
+              [
+                35.84529426963113,
+                31.90322356931844
+              ],
+              [
+                35.8451407693774,
+                31.902937130057555
+              ],
+              [
+                35.844744044544306,
+                31.903063666537438
+              ],
+              [
+                35.84486337607747,
+                31.903332400294257
+              ],
+              [
+                35.84529426963113,
+                31.90322356931844
+              ]
+            ]
+          ],
+          "type": "Polygon"
+        },
+        "properties": {
+          "area": 1373.3285459249998,
+          "block_id": 2,
+          "block_name": "الحجار",
+          "department_id": 7,
+          "department_name": "اراضي ناعور",
+          "district_id": 1,
+          "district_name": "العاصمة",
+          "dls_key": "016200200000378",
+          "perimeter": 149.366143220845,
+          "plot_id": 378,
+          "prices": [
+            [
+              "سكني",
+              "أ",
+              "مميز",
+              220
+            ],
+            [
+              "تجاري",
+              "محلي سكن أ",
+              "مشاع",
+              180
+            ],
+            [
+              "سكني",
+              "أ",
+              "ضعيف",
+              180
+            ],
+            [
+              "سكني",
+              "أ",
+              "مشاع",
+              180
+            ],
+            [
+              "سكني",
+              "ب",
+              "مميز",
+              220
+            ],
+            [
+              "سكني",
+              "ب",
+              "ضعيف",
+              180
+            ],
+            [
+              "سكني",
+              "ب",
+              "مشاع",
+              180
+            ],
+            [
+              "سكني",
+              "ج",
+              "مميز",
+              400
+            ],
+            [
+              "سكني",
+              "ج",
+              "جيد",
+              250
+            ],
+            [
+              "سكني",
+              "ج",
+              "ضعيف",
+              180
+            ],
+            [
+              "سكني",
+              "ج",
+              "مشاع",
+              180
+            ],
+            [
+              "تجاري",
+              "مركزي",
+              "مميز",
+              320
+            ],
+            [
+              "تجاري",
+              "مركزي",
+              "جيد",
+              180
+            ],
+            [
+              "تجاري",
+              "مركزي",
+              "ضعيف",
+              180
+            ],
+            [
+              "تجاري",
+              "مركزي",
+              "مشاع",
+              180
+            ],
+            [
+              "تجاري",
+              "عادي سكن أ",
+              "مميز",
+              350
+            ],
+            [
+              "تجاري",
+              "عادي سكن أ",
+              "جيد",
+              200
+            ],
+            [
+              "تجاري",
+              "محلي سكن أ",
+              "مميز",
+              180
+            ],
+            [
+              "تجاري",
+              "محلي سكن أ",
+              "جيد",
+              180
+            ],
+            [
+              "تجاري",
+              "محلي سكن أ",
+              "ضعيف",
+              180
+            ],
+            [
+              "سكني",
+              "أ",
+              "جيد",
+              150
+            ]
+          ],
+          "type": "plot",
+          "village_id": 162,
+          "village_name": "ناعور"
+        }
+      }
     },
     {
       "id": 54513,
@@ -908946,7 +909657,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/10/2026"
       },
       "firstSeenAt": "2026-10-18T17:35:26Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJlafohHaTMYxDdZLN2P5YOwqBKTNoLLCRZOIcbW1FN74"
     },
     {
@@ -910019,7 +910730,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "12/10/2026"
       },
       "firstSeenAt": "2026-10-23T18:58:37Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:52Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 138,
@@ -910597,7 +911308,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/10/2026"
       },
       "firstSeenAt": "2026-10-26T00:40:46Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrBWjweNAAMxg8WXS7-pd9z-qNfDHtReh61u3UoYE3Pho",
       "aradiPlot": {
         "status": "ok",
@@ -911809,7 +912520,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/10/2026"
       },
       "firstSeenAt": "2026-10-20T06:01:29Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJZpBmFh3xb3MXYRWbCJW3vT895Z3AF257zLfcHeB3l8s"
     },
     {
@@ -914240,7 +914951,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/10/2026"
       },
       "firstSeenAt": "2026-10-26T00:40:50Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrCNvV6FhYrmv23nrCu579ydS3l-0pYi1F8IWsUeYp47U",
       "aradiPlot": {
         "status": "ok",
@@ -915960,7 +916671,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "13/10/2026"
       },
       "firstSeenAt": "2026-10-23T18:58:44Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:47Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:49Z",
       "aradiPlot": {
         "status": "ok",
         "village": 355,
@@ -917136,7 +917847,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "12/10/2026"
       },
       "firstSeenAt": "2026-10-23T18:58:10Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:52Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 149,
@@ -918386,7 +919097,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "19/10/2026"
       },
       "firstSeenAt": "2026-10-21T19:00:12Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJQbz5adn_WFz1HlAuNa52zqMf_S02lHnQ2jKFj9n9LOQ"
     },
     {
@@ -918591,7 +919302,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "14/10/2026"
       },
       "firstSeenAt": "2026-10-21T19:00:12Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJhD60697JaIoXutUD5-SyV55eMYa6ReQlEJQpFTH_HNc"
     },
     {
@@ -924037,7 +924748,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/10/2026"
       },
       "firstSeenAt": "2026-10-26T20:12:12Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 54669,
@@ -924359,7 +925070,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/10/2026"
       },
       "firstSeenAt": "2026-10-28T19:58:42Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 54673,
@@ -924692,7 +925403,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "21/10/2026"
       },
       "firstSeenAt": "2026-10-26T00:41:30Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 383,
@@ -929737,7 +930448,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "25/10/2026"
       },
       "firstSeenAt": "2026-10-26T20:12:12Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 54687,
@@ -929884,7 +930595,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "21/10/2026"
       },
       "firstSeenAt": "2026-10-27T01:29:50Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJV711vGJGYLXFK0P4_ewW13Yo3LIvT9NZMYPQVZKyo5s"
     },
     {
@@ -936502,7 +937213,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/10/2026"
       },
       "firstSeenAt": "2026-10-27T01:29:50Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJVZPzUtQqJCeLFfom93TlkKa_tyAFnZ5Q3kA7K3kcAFc"
     },
     {
@@ -936915,7 +937626,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/10/2026"
       },
       "firstSeenAt": "2026-10-27T01:29:50Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJaWYTmq8KQqGtQZ8wBgBJoHyid7h1L902vrjuvhWyyds"
     },
     {
@@ -937934,7 +938645,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/10/2026"
       },
       "firstSeenAt": "2026-10-27T01:29:50Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 54727,
@@ -938532,7 +939243,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/10/2026"
       },
       "firstSeenAt": "2026-10-27T19:44:06Z",
-      "lastSeenInListingAt": "2026-11-28T21:59:33Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:09Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vgTIHx4qwtzJBsfviXhuz8j6Ht9U78JeLm9XVD2AcY4D1ojcWsBjK8kD_Sndyoqb_W0saW4r3lxWeUpZyQY_iEEk8Djrcox-SihbyEW7Q3gtELazwO3ALWQ6mRhaoOwfI2h2t7mCutE2uqNLPZNt1BU"
     },
     {
@@ -947759,7 +948470,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/10/2026"
       },
       "firstSeenAt": "2026-10-29T19:55:27Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJE_evTKH_J52o9STb1s_bXkxzX_fiaoIXvv2WFHp0nqU"
     },
     {
@@ -947847,7 +948558,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "27/10/2026"
       },
       "firstSeenAt": "2026-10-29T19:55:27Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJKaDKp6BgMfq5UGYUvpUM1-6thsV_c16OAVrlBe6cpU8"
     },
     {
@@ -948723,7 +949434,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/10/2026"
       },
       "firstSeenAt": "2026-10-29T19:55:27Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJxucz2ebcOOdyjM6qz-yN2ULMv3g5rKndA7MxZrszV4I"
     },
     {
@@ -949193,7 +949904,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/10/2026"
       },
       "firstSeenAt": "2026-11-01T19:55:23Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 54804,
@@ -951686,7 +952397,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "25/10/2026"
       },
       "firstSeenAt": "2026-11-03T13:31:40Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 54814,
@@ -951729,7 +952440,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "29/10/2026"
       },
       "firstSeenAt": "2026-11-01T19:44:01Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJrm9q6OAUZIsxKNlXKj_QGvwbXMjA4Sr9NX8Fneli7ak"
     },
     {
@@ -956115,7 +956826,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/11/2026"
       },
       "firstSeenAt": "2026-11-01T19:44:01Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJVyYJYXlWGG-X5ijM-v_edC72NvAtme6_K_zDGAks0sk"
     },
     {
@@ -956217,7 +956928,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/11/2026"
       },
       "firstSeenAt": "2026-11-03T13:41:56Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:18Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:30Z",
       "aradiPlot": {
         "status": "ok",
         "village": 173,
@@ -956342,7 +957053,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/11/2026"
       },
       "firstSeenAt": "2026-11-03T13:41:56Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:18Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:30Z",
       "aradiPlot": {
         "status": "ok",
         "village": 175,
@@ -956531,7 +957242,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/11/2026"
       },
       "firstSeenAt": "2026-11-03T13:41:56Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:18Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:30Z",
       "aradiPlot": {
         "status": "ok",
         "village": 175,
@@ -956866,7 +957577,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/11/2026"
       },
       "firstSeenAt": "2026-11-03T13:41:56Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:26Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:30Z",
       "aradiPlot": {
         "status": "ok",
         "village": 68,
@@ -958270,7 +958981,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "27/10/2026"
       },
       "firstSeenAt": "2026-11-02T22:56:19Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJxYZ0b6_sYBdiRbadJXyStcZCUSR-nYdbB97hYo2uqSU"
     },
     {
@@ -958632,7 +959343,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/11/2026"
       },
       "firstSeenAt": "2026-11-02T22:56:19Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJUcXvWLFpwulDkMhWT7dTRdKaKSmbclhBsivS9QUjqwk"
     },
     {
@@ -958920,7 +959631,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/11/2026"
       },
       "firstSeenAt": "2026-11-03T13:55:26Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 1,
@@ -960784,7 +961495,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/11/2026"
       },
       "firstSeenAt": "2026-11-03T13:41:56Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:37Z",
       "aradiPlot": {
         "status": "ok",
         "village": 209,
@@ -960931,7 +961642,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/11/2026"
       },
       "firstSeenAt": "2026-11-03T13:42:02Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:33Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:37Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 109,
@@ -961093,7 +961804,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/11/2026"
       },
       "firstSeenAt": "2026-11-03T13:55:26Z",
-      "lastSeenInListingAt": "2026-11-27T23:00:04Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 128,
@@ -961588,7 +962299,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/11/2026"
       },
       "firstSeenAt": "2026-11-03T13:55:26Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 109,
@@ -961646,7 +962357,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/11/2026"
       },
       "firstSeenAt": "2026-11-03T13:55:31Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 120,
@@ -961934,7 +962645,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:40:01Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:47Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:49Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 130,
@@ -961992,7 +962703,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 1,
@@ -962167,9 +962878,9 @@ window.AUCTION_DATA = {
       "announcementEnd": "03/12/2026 15:00:00",
       "startingAmount": "579265",
       "estimatedValue": "1158530",
-      "currentAmount": "0",
+      "currentAmount": "800000",
       "minIncrement": "500 دينار اردني",
-      "numBids": "0",
+      "numBids": "1",
       "newspaper": "جريدة الرأي",
       "newspaperIssue": "20342",
       "publishedAt": "03/11/2026",
@@ -962200,7 +962911,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:40:07Z",
-      "lastSeenInListingAt": "2026-11-15T14:40:07Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 121,
@@ -963623,7 +964334,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:40:07Z",
-      "lastSeenInListingAt": "2026-11-15T14:40:07Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:07Z",
       "aradiPlot": {
         "status": "ok",
         "village": 355,
@@ -963937,7 +964648,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:54:43Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 171,
@@ -964843,7 +965554,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:54:43Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 171,
@@ -966051,7 +966762,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:40:07Z",
-      "lastSeenInListingAt": "2026-11-27T23:05:58Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:07Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 637,
@@ -966073,9 +966784,9 @@ window.AUCTION_DATA = {
       "announcementEnd": "03/12/2026 15:00:00",
       "startingAmount": "91460",
       "estimatedValue": "182920",
-      "currentAmount": "0",
+      "currentAmount": "91460",
       "minIncrement": "500 دينار اردني",
-      "numBids": "0",
+      "numBids": "1",
       "newspaper": "جريدة الرأي",
       "newspaperIssue": "20342",
       "publishedAt": "03/11/2026",
@@ -966106,7 +966817,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:40:07Z",
-      "lastSeenInListingAt": "2026-11-15T14:40:07Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:55Z",
       "aradiPlot": {
         "status": "ok",
         "village": 131,
@@ -966271,7 +966982,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:40:01Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:47Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:07Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 637,
@@ -966917,7 +967628,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:40:13Z",
-      "lastSeenInListingAt": "2026-11-15T14:40:13Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:23Z",
       "aradiPlot": {
         "status": "ok",
         "village": 320,
@@ -967474,7 +968185,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 637,
@@ -971071,9 +971782,9 @@ window.AUCTION_DATA = {
       "announcementEnd": "05/12/2026 15:00:00",
       "startingAmount": "225853.85",
       "estimatedValue": "451708",
-      "currentAmount": "0",
+      "currentAmount": "230000",
       "minIncrement": "500 دينار اردني",
-      "numBids": "0",
+      "numBids": "1",
       "newspaper": "جريدة الدستور",
       "newspaperIssue": "21265",
       "publishedAt": "05/11/2026",
@@ -971104,7 +971815,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:40:13Z",
-      "lastSeenInListingAt": "2026-11-15T14:40:13Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:23Z",
       "aradiPlot": {
         "status": "ok",
         "village": 469,
@@ -971234,7 +971945,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:40:13Z",
-      "lastSeenInListingAt": "2026-11-15T14:40:13Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:23Z",
       "aradiPlot": {
         "status": "ok",
         "village": 412,
@@ -975223,7 +975934,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:40:01Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:40Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:49Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 384,
@@ -975278,7 +975989,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:40:19Z",
-      "lastSeenInListingAt": "2026-11-15T14:40:19Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 1,
@@ -975935,7 +976646,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/11/2026"
       },
       "firstSeenAt": "2026-11-08T19:12:13Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJBEcmBlaMqUw0LYu_vZroJ8tqMXCdn2Q2J-lu5HqJIh8"
     },
     {
@@ -976221,7 +976932,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:54:58Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 355,
@@ -976564,7 +977275,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:40:01Z",
-      "lastSeenInListingAt": "2026-11-27T23:06:05Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:00Z",
       "aradiPlot": {
         "status": "ok",
         "village": 209,
@@ -977088,7 +977799,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:39:41Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:30Z",
       "aradiPlot": {
         "status": "ok",
         "village": 480,
@@ -977265,7 +977976,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:39:41Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:26Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:37Z",
       "aradiPlot": {
         "status": "ok",
         "village": 451,
@@ -977627,7 +978338,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:40:07Z",
-      "lastSeenInListingAt": "2026-11-15T14:40:07Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:07Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 5,
@@ -981011,7 +981722,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "04/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:54:58Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 355,
@@ -982225,7 +982936,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/11/2026"
       },
       "firstSeenAt": "2026-11-11T02:38:06Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJy2Zj_egVimP2zcGPd4w7n194SNmECpcDVclRPCWNyYE"
     },
     {
@@ -982278,7 +982989,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:55:03Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 131,
@@ -982430,7 +983141,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:55:03Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 130,
@@ -982634,7 +983345,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:30:46Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55019,
@@ -987687,7 +988398,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:40:13Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:47Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:55Z",
       "aradiPlot": {
         "status": "ok",
         "village": 110,
@@ -987855,7 +988566,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:55:03Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 62,
@@ -988523,7 +989234,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:30:46Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55047,
@@ -990780,7 +991491,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:30:46Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55052,
@@ -990986,7 +991697,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/11/2026"
       },
       "firstSeenAt": "2026-11-11T02:38:06Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJ1XU7BMj5AXSVjLiGZ192m12D3kI4lKVrjD7u6oDWamU"
     },
     {
@@ -991039,7 +991750,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:54:58Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 109,
@@ -991708,7 +992419,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الدستور",
       "newspaperIssue": "21268",
       "publishedAt": "08/11/2026",
-      "endDate": "2026-11-29 14:00:00",
+      "endDate": "2026-11-29 15:36:50",
       "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55069",
@@ -991738,7 +992449,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:30:46Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55070,
@@ -991781,7 +992492,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/11/2026"
       },
       "firstSeenAt": "2026-11-11T21:36:29Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJx2YTwZaZfyh72ykZMcxgDBGR8CILbxOqt0CqsfUKdyg"
     },
     {
@@ -991834,7 +992545,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:55:16Z",
-      "lastSeenInListingAt": "2026-11-15T14:55:16Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 1,
@@ -991966,7 +992677,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:55:03Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 1,
@@ -992190,7 +992901,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:55:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 129,
@@ -992554,7 +993265,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:40:07Z",
-      "lastSeenInListingAt": "2026-11-15T14:40:07Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:07Z",
       "aradiPlot": {
         "status": "ok",
         "village": 373,
@@ -992692,7 +993403,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:55:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 1,
@@ -992884,7 +993595,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:55:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 1,
@@ -993076,7 +993787,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:55:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 1,
@@ -993265,7 +993976,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:40:01Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:47Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:55Z",
       "aradiPlot": {
         "status": "no-codes"
       }
@@ -993364,7 +994075,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/11/2026"
       },
       "firstSeenAt": "2026-11-14T02:27:00Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJH8NZ1GD3YZsMvov0DH-3g87VLbKEXRgWsB6zrhT2cN8"
     },
     {
@@ -993593,7 +994304,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:40:01Z",
-      "lastSeenInListingAt": "2026-11-28T22:00:47Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 65,
@@ -996763,7 +997474,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:55:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 131,
@@ -997130,7 +997841,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "11/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:55:24Z",
-      "lastSeenInListingAt": "2026-11-15T14:55:24Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 131,
@@ -997338,7 +998049,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "11/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:55:24Z",
-      "lastSeenInListingAt": "2026-11-15T14:55:24Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 131,
@@ -997598,7 +998309,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:55:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 120,
@@ -997856,7 +998567,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "11/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:55:24Z",
-      "lastSeenInListingAt": "2026-11-15T14:55:24Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 119,
@@ -998220,7 +998931,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "11/11/2026"
       },
       "firstSeenAt": "2026-11-14T02:27:00Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJZ41ITTN5qublKTAb0S6JQgCUK8TdZfiyS2WL2ntQXzQ"
     },
     {
@@ -998264,7 +998975,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/11/2026"
       },
       "firstSeenAt": "2026-11-13T02:38:59Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJq1FOhST6o2Hpu_jby1PpdTY2H8NBbPS-QDRO8uCL9F0"
     },
     {
@@ -998823,7 +999534,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "11/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:55:16Z",
-      "lastSeenInListingAt": "2026-11-15T14:55:16Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 62,
@@ -1001131,7 +1001842,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:54:58Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 128,
@@ -1001305,7 +1002016,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:55:16Z",
-      "lastSeenInListingAt": "2026-11-15T14:55:16Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 171,
@@ -1002068,7 +1002779,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:30:46Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55140,
@@ -1002417,7 +1003128,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "12/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:30:46Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJVCOddScgrqZlgfdFltvVhW6sz9I09m5DkFcKeYrVceA"
     },
     {
@@ -1002650,7 +1003361,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الرأي",
       "newspaperIssue": "20349",
       "publishedAt": "10/11/2026",
-      "endDate": "2026-11-29 14:00:00",
+      "endDate": "2026-11-29 14:30:00",
       "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55148",
@@ -1002680,7 +1003391,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:30:46Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55149,
@@ -1002702,7 +1003413,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الرأي",
       "newspaperIssue": "20349",
       "publishedAt": "10/11/2026",
-      "endDate": "2026-11-29 14:05:00",
+      "endDate": "2026-11-29 14:10:01",
       "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55149",
@@ -1002732,7 +1003443,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:30:46Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55150,
@@ -1002944,7 +1003655,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:39:41Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:37Z",
       "aradiPlot": {
         "status": "ok",
         "village": 62,
@@ -1003774,7 +1004485,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:55:09Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 392,
@@ -1004136,7 +1004847,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:40:01Z",
-      "lastSeenInListingAt": "2026-11-15T14:40:01Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:00Z",
       "aradiPlot": {
         "status": "ok",
         "village": 347,
@@ -1004368,7 +1005079,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:55:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 392,
@@ -1004565,7 +1005276,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:30:46Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJI5ypV5MhyVZdcQ5VxQC11_s3ToRKGegVLZd4LLQn7rk"
     },
     {
@@ -1004927,7 +1005638,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-11-17T23:30:54Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJ2uYMMI7uFNeeFn9p-3CfivpOkjbKBt3Io3qvMyqmYLM"
     },
     {
@@ -1005077,7 +1005788,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-11-18T22:23:58Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJSRVmBIYVksNCS41RyL8yVPNd5VIHE3OHyQlB2RPEQZ4"
     },
     {
@@ -1005689,7 +1006400,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-11-21T20:41:26Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJp01iHtqn0_S9ORcN2nD0n0saMjl7OZD2Rgy-e5nr9so"
     },
     {
@@ -1005733,7 +1006444,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "19/11/2026"
       },
       "firstSeenAt": "2026-11-21T20:41:26Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJdMxIRtHIs0WFwzbjqr60P2b7FevQyN7CmVglVF5XVj4"
     },
     {
@@ -1005777,7 +1006488,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "19/11/2026"
       },
       "firstSeenAt": "2026-11-21T20:41:26Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55200,
@@ -1005820,7 +1006531,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-11-21T20:41:26Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55361,
@@ -1005863,7 +1006574,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "12/11/2026"
       },
       "firstSeenAt": "2026-11-22T20:51:29Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJ65S_DI7Ji6ZTbyHz2GfR3TiB7Knf6u3V8j5SBcxrJfY"
     },
     {
@@ -1006896,7 +1007607,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "19/11/2026"
       },
       "firstSeenAt": "2026-11-24T14:51:49Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55298,
@@ -1009207,7 +1009918,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 119,
@@ -1009385,7 +1010096,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 162,
@@ -1010013,7 +1010724,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 355,
@@ -1010271,7 +1010982,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 62,
@@ -1010959,7 +1011670,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 109,
@@ -1011051,7 +1011762,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55470,
@@ -1011094,7 +1011805,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55447,
@@ -1011137,7 +1011848,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55432,
@@ -1011180,7 +1011891,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55476,
@@ -1011223,7 +1011934,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 22847,
@@ -1011266,7 +1011977,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55239,
@@ -1011352,7 +1012063,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55370,
@@ -1012080,7 +1012791,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55175,
@@ -1012132,7 +1012843,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55358,
@@ -1012184,7 +1012895,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55379,
@@ -1012236,7 +1012947,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55355,
@@ -1012288,7 +1012999,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "11/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55392,
@@ -1012340,7 +1013051,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55382,
@@ -1012392,7 +1013103,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55220,
@@ -1012444,7 +1013155,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 46890,
@@ -1012496,7 +1013207,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55301,
@@ -1012548,7 +1013259,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "12/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55178,
@@ -1012600,7 +1013311,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55349,
@@ -1012652,7 +1013363,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "11/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55348,
@@ -1012704,7 +1013415,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "11/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55297,
@@ -1012756,7 +1013467,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "19/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55417,
@@ -1012808,7 +1013519,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55347,
@@ -1012860,7 +1013571,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "11/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55299,
@@ -1012912,7 +1013623,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55423,
@@ -1012934,7 +1013645,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الرأي",
       "newspaperIssue": "20349",
       "publishedAt": "10/11/2026",
-      "endDate": "2026-11-29 14:00:00",
+      "endDate": "2026-11-29 14:18:40",
       "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55423",
@@ -1012964,7 +1013675,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55342,
@@ -1012986,7 +1013697,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الغد",
       "newspaperIssue": "7968",
       "publishedAt": "16/11/2026",
-      "endDate": "2026-11-29 14:00:00",
+      "endDate": "2026-11-29 14:20:39",
       "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55342",
@@ -1013016,7 +1013727,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55467,
@@ -1013068,7 +1013779,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "25/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55475,
@@ -1013120,7 +1013831,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "25/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55455,
@@ -1013172,7 +1013883,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55294,
@@ -1013194,7 +1013905,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الدستور",
       "newspaperIssue": "21275",
       "publishedAt": "15/11/2026",
-      "endDate": "2026-11-29 15:00:00",
+      "endDate": "2026-11-29 15:04:43",
       "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55294",
@@ -1013224,7 +1013935,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55454,
@@ -1013276,7 +1013987,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55430,
@@ -1013328,7 +1014039,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55424,
@@ -1013350,7 +1014061,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الدستور",
       "newspaperIssue": "21283",
       "publishedAt": "24/11/2026",
-      "endDate": "2026-11-29 19:00:00",
+      "endDate": "2026-11-29 19:01:04",
       "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55424",
@@ -1013380,7 +1014091,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55421,
@@ -1013402,7 +1014113,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الدستور",
       "newspaperIssue": "21283",
       "publishedAt": "24/11/2026",
-      "endDate": "2026-11-29 20:00:00",
+      "endDate": "2026-11-29 20:10:25",
       "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55421",
@@ -1013432,7 +1014143,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55419,
@@ -1013484,7 +1014195,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55420,
@@ -1013536,7 +1014247,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55289,
@@ -1013588,7 +1014299,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55422,
@@ -1013640,7 +1014351,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55472,
@@ -1013692,7 +1014403,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "25/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55219,
@@ -1013744,7 +1014455,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55184,
@@ -1013796,7 +1014507,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55474,
@@ -1013848,7 +1014559,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55237,
@@ -1013900,7 +1014611,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55280,
@@ -1013952,7 +1014663,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55478,
@@ -1014004,7 +1014715,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "25/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55446,
@@ -1014056,7 +1014767,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55448,
@@ -1014108,7 +1014819,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55443,
@@ -1014160,7 +1014871,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55362,
@@ -1014212,7 +1014923,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55411,
@@ -1014264,7 +1014975,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55410,
@@ -1014316,7 +1015027,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "19/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55408,
@@ -1014368,7 +1015079,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55238,
@@ -1014420,7 +1015131,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55435,
@@ -1014472,7 +1015183,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55451,
@@ -1014524,7 +1015235,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55351,
@@ -1014576,7 +1015287,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55389,
@@ -1014628,7 +1015339,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55434,
@@ -1014680,7 +1015391,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55460,
@@ -1014732,7 +1015443,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55468,
@@ -1014784,7 +1015495,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55413,
@@ -1014836,7 +1015547,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "19/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 52683,
@@ -1015252,7 +1015963,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/11/2026"
       },
       "firstSeenAt": "2026-11-26T23:22:13Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 62,
@@ -1017462,7 +1018173,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/11/2026"
       },
       "firstSeenAt": "2026-11-26T23:22:13Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
       "aradiPlot": {
         "status": "ok",
         "village": 120,
@@ -1017735,7 +1018446,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "11/11/2026"
       },
       "firstSeenAt": "2026-11-26T23:22:13Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55482,
@@ -1017778,7 +1018489,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-11-26T23:22:13Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55500,
@@ -1017830,7 +1018541,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "25/11/2026"
       },
       "firstSeenAt": "2026-11-26T23:22:13Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55499,
@@ -1017882,7 +1018593,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/11/2026"
       },
       "firstSeenAt": "2026-11-26T23:22:13Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55493,
@@ -1017934,7 +1018645,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-11-26T23:22:13Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55507,
@@ -1017986,7 +1018697,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/11/2026"
       },
       "firstSeenAt": "2026-11-26T23:22:13Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55487,
@@ -1018038,7 +1018749,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-11-26T23:22:13Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55480,
@@ -1018090,7 +1018801,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/11/2026"
       },
       "firstSeenAt": "2026-11-26T23:22:13Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55331,
@@ -1018142,7 +1018853,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "28/10/2026"
       },
       "firstSeenAt": "2026-11-26T23:22:13Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55339,
@@ -1018555,7 +1019266,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/11/2026"
       },
       "firstSeenAt": "2026-11-26T23:28:07Z",
-      "lastSeenInListingAt": "2026-11-26T23:28:07Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 64,
@@ -1020681,7 +1021392,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-11-27T23:00:04Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55510,
@@ -1020733,7 +1021444,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55511,
@@ -1020785,7 +1021496,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55512,
@@ -1020837,7 +1021548,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55513,
@@ -1020889,7 +1021600,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55514,
@@ -1020941,7 +1021652,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55515,
@@ -1020993,7 +1021704,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55516,
@@ -1021045,7 +1021756,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55517,
@@ -1021097,7 +1021808,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55518,
@@ -1021149,7 +1021860,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55519,
@@ -1021201,7 +1021912,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55520,
@@ -1021253,7 +1021964,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55521,
@@ -1021305,7 +1022016,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55522,
@@ -1021357,7 +1022068,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55523,
@@ -1021409,7 +1022120,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55524,
@@ -1021461,7 +1022172,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55525,
@@ -1021513,7 +1022224,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55526,
@@ -1021565,7 +1022276,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55527,
@@ -1021617,7 +1022328,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "28/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55528,
@@ -1021669,7 +1022380,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55529,
@@ -1021721,7 +1022432,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "25/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55530,
@@ -1021773,7 +1022484,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55531,
@@ -1021825,7 +1022536,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55532,
@@ -1021877,7 +1022588,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55533,
@@ -1021929,7 +1022640,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
     },
     {
       "id": 55509,
@@ -1021981,8 +1022692,7709 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-11-28T21:54:51Z",
-      "lastSeenInListingAt": "2026-11-28T21:54:51Z"
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
+    },
+    {
+      "id": 55322,
+      "caseId": 15317834,
+      "category": "أرض/ مجمع",
+      "header": "رقم المزاد :(55322)/ 34-11-25-2025-سجل الانابات أرض/ مجمع - 2026/11/04 تنفيذ الكرك",
+      "court": "تنفيذ الكرك",
+      "caseNumber": "ا 34-11-25-2025-سجل الانابات",
+      "status": "قيد التنفيذ",
+      "announcement": "الاعلان الاول",
+      "announcementSerial": 1,
+      "announcementStart": "04/11/2026 00:00:00",
+      "announcementEnd": "03/12/2026 15:00:00",
+      "startingAmount": "5653.65",
+      "estimatedValue": "11307",
+      "currentAmount": "0",
+      "minIncrement": "50 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "2026,21263",
+      "publishedAt": "03/11/2026",
+      "endDate": "2026-12-03 15:00:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=55322",
+      "details": {
+        "المحافظة": "محافظة الكرك",
+        "المديرية": "اراضي الكرك",
+        "القرية": "العدنانيه",
+        "الحوض": "002/سدور بروك",
+        "الحي": "جدول الأحياء",
+        "رقم القطعة": "359",
+        "نوع القطعة": "ملك",
+        "مساحة القطعة": "1135",
+        "المحكمة / الدائرة": "تنفيذ الكرك",
+        "رقم الدعوى": "ا 34-11-25-2025-سجل الانابات",
+        "الإعلان": "الاعلان الاول",
+        "تاريخ بداية الاعلان": "04/11/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "03/12/2026 15:00:00",
+        "القيمة الابتدائية للمزاد": "5653.65 دينار اردني",
+        "القيمة التقديرية": "11307 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "50 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "2026,21263",
+        "تاريخ النشر": "03/11/2026"
+      },
+      "firstSeenAt": "2026-11-29T21:57:13Z",
+      "lastSeenInListingAt": "2026-11-29T22:02:55Z",
+      "aradiPlot": {
+        "status": "ok",
+        "village": 507,
+        "block": 2,
+        "plot": 359,
+        "geometry": {
+          "coordinates": [
+            [
+              [
+                35.69721023273039,
+                31.130886350572734
+              ],
+              [
+                35.6968912026739,
+                31.130813612142955
+              ],
+              [
+                35.69674701768902,
+                31.131050576285137
+              ],
+              [
+                35.696993107046595,
+                31.1311283785055
+              ],
+              [
+                35.6970973812231,
+                31.131161535651547
+              ],
+              [
+                35.69709765953272,
+                31.13116162387713
+              ],
+              [
+                35.69709783912174,
+                31.131161680913134
+              ],
+              [
+                35.69709801871075,
+                31.13116173794911
+              ],
+              [
+                35.697098197251286,
+                31.131161794989122
+              ],
+              [
+                35.69709838098298,
+                31.131161842088208
+              ],
+              [
+                35.69709856265033,
+                31.131161895508587
+              ],
+              [
+                35.697098743264526,
+                31.131161948031078
+              ],
+              [
+                35.697098924922564,
+                31.131161999647677
+              ],
+              [
+                35.6970991065806,
+                31.131162051264276
+              ],
+              [
+                35.697099289282455,
+                31.131162101974944
+              ],
+              [
+                35.69709947093584,
+                31.13116215268965
+              ],
+              [
+                35.697099653628364,
+                31.13116220159654
+              ],
+              [
+                35.69709983632091,
+                31.13116225050343
+              ],
+              [
+                35.697100019008786,
+                31.131162298508407
+              ],
+              [
+                35.697100202745155,
+                31.13116234650941
+              ],
+              [
+                35.69710038542838,
+                31.131162393612502
+              ],
+              [
+                35.69710056915542,
+                31.131162439809696
+              ],
+              [
+                35.69710075287781,
+                31.13116248510502
+              ],
+              [
+                35.697100937648685,
+                31.13116253039629
+              ],
+              [
+                35.6971011213664,
+                31.131162574789695
+              ],
+              [
+                35.697101306127955,
+                31.13116261827719
+              ],
+              [
+                35.69710149088951,
+                31.131162661764698
+              ],
+              [
+                35.69710167564642,
+                31.131162704350288
+              ],
+              [
+                35.69710186039865,
+                31.131162746033997
+              ],
+              [
+                35.69710204619937,
+                31.131162787713702
+              ],
+              [
+                35.697102230942285,
+                31.13116282759361
+              ],
+              [
+                35.69710241673368,
+                31.131162867469513
+              ],
+              [
+                35.697102602525085,
+                31.131162907345406
+              ],
+              [
+                35.69710278830718,
+                31.131162945417543
+              ],
+              [
+                35.69710297513773,
+                31.131162983485634
+              ],
+              [
+                35.69710316091516,
+                31.131163020655862
+              ],
+              [
+                35.69710334774107,
+                31.131163057822054
+              ],
+              [
+                35.69710353456233,
+                31.131163094086343
+              ],
+              [
+                35.697103721378916,
+                31.131163129448776
+              ],
+              [
+                35.69710390819085,
+                31.13116316390927
+              ],
+              [
+                35.69710409500278,
+                31.131163198369805
+              ],
+              [
+                35.69710428285853,
+                31.131163231924415
+              ],
+              [
+                35.69710447070963,
+                31.131163264577154
+              ],
+              [
+                35.6971046575076,
+                31.131163296331977
+              ],
+              [
+                35.69710484535404,
+                31.131163328082767
+              ],
+              [
+                35.69710503319581,
+                31.13116335893172
+              ],
+              [
+                35.697105222081426,
+                31.131163388874732
+              ],
+              [
+                35.69710540991855,
+                31.13116341882176
+              ],
+              [
+                35.69710559879949,
+                31.13116344786288
+              ],
+              [
+                35.69710578662729,
+                31.131163476006115
+              ],
+              [
+                35.69710597549892,
+                31.13116350324344
+              ],
+              [
+                35.69710616437055,
+                31.13116353048077
+              ],
+              [
+                35.69710635323752,
+                31.1311635568162
+              ],
+              [
+                35.69710654209983,
+                31.131163582249748
+              ],
+              [
+                35.69710673096213,
+                31.13116360768327
+              ],
+              [
+                35.69710692086362,
+                31.131163631309015
+              ],
+              [
+                35.69710710971661,
+                31.13116365493875
+              ],
+              [
+                35.6971072996181,
+                31.131163678564505
+              ],
+              [
+                35.69710748846176,
+                31.131163700390438
+              ],
+              [
+                35.697107678353916,
+                31.131163722212378
+              ],
+              [
+                35.69710786824143,
+                31.131163743132458
+              ],
+              [
+                35.69710805812891,
+                31.13116376405249
+              ],
+              [
+                35.6971082480071,
+                31.131163783168745
+              ],
+              [
+                35.697108437885284,
+                31.131163802285
+              ],
+              [
+                35.69710862776348,
+                31.131163821401252
+              ],
+              [
+                35.69710881868081,
+                31.131163838709707
+              ],
+              [
+                35.69710900854967,
+                31.131163856022148
+              ],
+              [
+                35.69710919946236,
+                31.131163872428708
+              ],
+              [
+                35.6971093893219,
+                31.131163887937372
+              ],
+              [
+                35.697109580229935,
+                31.13116390344203
+              ],
+              [
+                35.69710977008483,
+                31.131163918048806
+              ],
+              [
+                35.697109960983525,
+                31.13116393174968
+              ],
+              [
+                35.697110151877574,
+                31.13116394454865
+              ],
+              [
+                35.69711034277164,
+                31.131163957347603
+              ],
+              [
+                35.69711053366103,
+                31.131163969244678
+              ],
+              [
+                35.697110724545766,
+                31.13116398023987
+              ],
+              [
+                35.69711091542583,
+                31.131163990333164
+              ],
+              [
+                35.697111106305904,
+                31.13116400042644
+              ],
+              [
+                35.69711129718132,
+                31.131164009617812
+              ],
+              [
+                35.697111488052066,
+                31.131164017907306
+              ],
+              [
+                35.697111679971314,
+                31.131164026192778
+              ],
+              [
+                35.697111870837404,
+                31.13116403358036
+              ],
+              [
+                35.697112061698846,
+                31.13116404006608
+              ],
+              [
+                35.69711225360411,
+                31.131164045645853
+              ],
+              [
+                35.69711244445624,
+                31.13116405032776
+              ],
+              [
+                35.69711263530835,
+                31.131164055009652
+              ],
+              [
+                35.697112827204286,
+                31.131164058785647
+              ],
+              [
+                35.69711301805175,
+                31.13116406256567
+              ],
+              [
+                35.69711320993836,
+                31.13116406453787
+              ],
+              [
+                35.697113400776516,
+                31.131164066514074
+              ],
+              [
+                35.69711359266313,
+                31.131164068486285
+              ],
+              [
+                35.697113783491965,
+                31.13116406865869
+              ],
+              [
+                35.69711397536926,
+                31.131164068827115
+              ],
+              [
+                35.69711416619342,
+                31.131164068097636
+              ],
+              [
+                35.69711435701293,
+                31.13116406646626
+              ],
+              [
+                35.69711454887626,
+                31.131164063928992
+              ],
+              [
+                35.697114739691095,
+                31.131164061395722
+              ],
+              [
+                35.69711493154976,
+                31.13116405795654
+              ],
+              [
+                35.69711512235995,
+                31.13116405452138
+              ],
+              [
+                35.6971153142093,
+                31.131164049278397
+              ],
+              [
+                35.69711550501016,
+                31.131164044039455
+              ],
+              [
+                35.69711569685485,
+                31.131164037894568
+              ],
+              [
+                35.697115887646405,
+                31.131164030851846
+              ],
+              [
+                35.69711607843796,
+                31.131164023809077
+              ],
+              [
+                35.69711627027331,
+                31.13116401586042
+              ],
+              [
+                35.69711646105555,
+                31.131164007013894
+              ],
+              [
+                35.69711665183312,
+                31.131163997265443
+              ],
+              [
+                35.69711684261069,
+                31.13116398751701
+              ],
+              [
+                35.69711703338359,
+                31.131163976866667
+              ],
+              [
+                35.697117224151846,
+                31.13116396531443
+              ],
+              [
+                35.69711741596859,
+                31.131163953758197
+              ],
+              [
+                35.69711760673217,
+                31.131163941304045
+              ],
+              [
+                35.69711779644261,
+                31.131163927952034
+              ],
+              [
+                35.697117987196876,
+                31.131163913694117
+              ],
+              [
+                35.69711817794649,
+                31.131163898534293
+              ],
+              [
+                35.697118368696124,
+                31.131163883374487
+              ],
+              [
+                35.697118559441066,
+                31.13116386731276
+              ],
+              [
+                35.69711874913754,
+                31.13116385125504
+              ],
+              [
+                35.69711893987317,
+                31.131163833389536
+              ],
+              [
+                35.69711912956031,
+                31.131163815528037
+              ],
+              [
+                35.697119320295954,
+                31.13116379766253
+              ],
+              [
+                35.697119509973774,
+                31.131163777997237
+              ],
+              [
+                35.6971196996516,
+                31.13116375833194
+              ],
+              [
+                35.69711988932479,
+                31.131163737764755
+              ],
+              [
+                35.697120080041785,
+                31.131163716291653
+              ],
+              [
+                35.69712026865714,
+                31.13116369392467
+              ],
+              [
+                35.697120458320995,
+                31.131163671553697
+              ],
+              [
+                35.697120647980185,
+                31.131163648280815
+              ],
+              [
+                35.697120837639375,
+                31.13116362500794
+              ],
+              [
+                35.697121026240765,
+                31.13116359993526
+              ],
+              [
+                35.69712121589064,
+                31.131163574858597
+              ],
+              [
+                35.697121404487355,
+                31.13116354888402
+              ],
+              [
+                35.6971215930841,
+                31.13116352290947
+              ],
+              [
+                35.69712178271999,
+                31.1311634951271
+              ],
+              [
+                35.69712197130741,
+                31.13116346734876
+              ],
+              [
+                35.69712215884633,
+                31.131163439574397
+              ],
+              [
+                35.697122347424425,
+                31.13116340999224
+              ],
+              [
+                35.697122536002524,
+                31.13116338041013
+              ],
+              [
+                35.69712272352747,
+                31.131163349930073
+              ],
+              [
+                35.697122912100895,
+                31.131163319446053
+              ],
+              [
+                35.69712309961651,
+                31.131163287162185
+              ],
+              [
+                35.69712328713215,
+                31.131163254878388
+              ],
+              [
+                35.697123474643114,
+                31.13116322169266
+              ],
+              [
+                35.697123662154084,
+                31.13116318850693
+              ],
+              [
+                35.697123848611916,
+                31.13116315442332
+              ],
+              [
+                35.69712403611355,
+                31.131163119433793
+              ],
+              [
+                35.697124222562074,
+                31.131163083546387
+              ],
+              [
+                35.69712440901057,
+                31.131163047659005
+              ],
+              [
+                35.697124595449765,
+                31.13116300996778
+              ],
+              [
+                35.697124781893606,
+                31.131162973178473
+              ],
+              [
+                35.69712496832813,
+                31.131162934585376
+              ],
+              [
+                35.69712515371416,
+                31.131162895996297
+              ],
+              [
+                35.697125340144034,
+                31.13116285650131
+              ],
+              [
+                35.69712552552076,
+                31.13116281610842
+              ],
+              [
+                35.69712571089748,
+                31.131162775715556
+              ],
+              [
+                35.697125896269554,
+                31.131162734420794
+              ],
+              [
+                35.69712608058846,
+                31.131162692228102
+              ],
+              [
+                35.69712626595119,
+                31.131162649129543
+              ],
+              [
+                35.69712645026546,
+                31.131162606034973
+              ],
+              [
+                35.69712663457506,
+                31.131162562038515
+              ],
+              [
+                35.697126818884676,
+                31.131162518042068
+              ],
+              [
+                35.69712700318495,
+                31.131162472241797
+              ],
+              [
+                35.69712718643675,
+                31.131162426445563
+              ],
+              [
+                35.69712736968388,
+                31.131162379747426
+              ],
+              [
+                35.69712755397949,
+                31.13116233304529
+              ],
+              [
+                35.69712773617349,
+                31.13116228544926
+              ],
+              [
+                35.69712791941132,
+                31.13116223694734
+              ],
+              [
+                35.69712810264446,
+                31.131162187543506
+              ],
+              [
+                35.697128284829134,
+                31.131162138143676
+              ],
+              [
+                35.69712846700915,
+                31.131162087841965
+              ],
+              [
+                35.697128648136015,
+                31.131162036642372
+              ],
+              [
+                35.69712883031137,
+                31.131161985438737
+              ],
+              [
+                35.69712901143358,
+                31.131161933337264
+              ],
+              [
+                35.69712919255113,
+                31.13116188033385
+              ],
+              [
+                35.69712937366868,
+                31.131161827330445
+              ],
+              [
+                35.6971295547769,
+                31.131161772523253
+              ],
+              [
+                35.69712973483665,
+                31.131161717720065
+              ],
+              [
+                35.697129914896394,
+                31.1311616629169
+              ],
+              [
+                35.69713009495149,
+                31.1311616072118
+              ],
+              [
+                35.69713027500191,
+                31.131161550604848
+              ],
+              [
+                35.697130453999186,
+                31.13116149309998
+              ],
+              [
+                35.69713063404495,
+                31.131161435591125
+              ],
+              [
+                35.697130811989084,
+                31.13116137718835
+              ],
+              [
+                35.697130990977065,
+                31.131161317879698
+              ],
+              [
+                35.69713116891655,
+                31.13116125857506
+              ],
+              [
+                35.697131347899834,
+                31.1311611983645
+              ],
+              [
+                35.69713152478151,
+                31.131161137260065
+              ],
+              [
+                35.69713170270701,
+                31.131161075249743
+              ],
+              [
+                35.697131879584035,
+                31.131161013243403
+              ],
+              [
+                35.69713205645638,
+                31.131160950335182
+              ],
+              [
+                35.697132233328745,
+                31.131160887426958
+              ],
+              [
+                35.69713240914794,
+                31.131160823620853
+              ],
+              [
+                35.69713258601098,
+                31.131160758908823
+              ],
+              [
+                35.69713276077238,
+                31.131160693302924
+              ],
+              [
+                35.69713293658227,
+                31.131160627693028
+              ],
+              [
+                35.697133111339014,
+                31.13116056118525
+              ],
+              [
+                35.69713328609576,
+                31.13116049467744
+              ],
+              [
+                35.69713346084786,
+                31.131160427267744
+              ],
+              [
+                35.69713363454679,
+                31.131160358960166
+              ],
+              [
+                35.697133809289554,
+                31.13116028974667
+              ],
+              [
+                35.697133981935366,
+                31.131160220541204
+              ],
+              [
+                35.69713415562499,
+                31.13116015042984
+              ],
+              [
+                35.69713432826145,
+                31.131160079420578
+              ],
+              [
+                35.69713450089792,
+                31.13116000841133
+              ],
+              [
+                35.69713467248126,
+                31.131159936504194
+              ],
+              [
+                35.697134845113084,
+                31.13115986459302
+              ],
+              [
+                35.69713501669175,
+                31.13115979178398
+              ],
+              [
+                35.69713518721729,
+                31.131159718077047
+              ],
+              [
+                35.69713535773816,
+                31.131159643468227
+              ],
+              [
+                35.69713552825903,
+                31.131159568859385
+              ],
+              [
+                35.697135698775234,
+                31.13115949334866
+              ],
+              [
+                35.69713586824296,
+                31.131159417841943
+              ],
+              [
+                35.69713603770602,
+                31.131159341433307
+              ],
+              [
+                35.69713620716444,
+                31.13115926412284
+              ],
+              [
+                35.69713637556969,
+                31.131159185914424
+              ],
+              [
+                35.69713654397495,
+                31.131159107706022
+              ],
+              [
+                35.69713671132708,
+                31.131159028599757
+              ],
+              [
+                35.697136879727665,
+                31.131158949489457
+              ],
+              [
+                35.697137047075124,
+                31.13115886948126
+              ],
+              [
+                35.69713721336944,
+                31.131158788575192
+              ],
+              [
+                35.69713737966376,
+                31.131158707669126
+              ],
+              [
+                35.6971375459534,
+                31.131158625861175
+              ],
+              [
+                35.697137711194564,
+                31.131158544057186
+              ],
+              [
+                35.69713787642642,
+                31.131158460449456
+              ],
+              [
+                35.69713804165828,
+                31.1311583768417
+              ],
+              [
+                35.697138205841625,
+                31.131158293237945
+              ],
+              [
+                35.69713837002033,
+                31.13115820873232
+              ],
+              [
+                35.69713853419439,
+                31.13115812332478
+              ],
+              [
+                35.69713869731995,
+                31.131158037921267
+              ],
+              [
+                35.69713886044082,
+                31.13115795161582
+              ],
+              [
+                35.697139022508594,
+                31.13115786441251
+              ],
+              [
+                35.697139184576336,
+                31.131157777209193
+              ],
+              [
+                35.69713934663944,
+                31.131157689104015
+              ],
+              [
+                35.697139507649396,
+                31.131157600100906
+              ],
+              [
+                35.69713966865935,
+                31.131157511097783
+              ],
+              [
+                35.69713982861615,
+                31.131157421196814
+              ],
+              [
+                35.69713998857295,
+                31.13115733129585
+              ],
+              [
+                35.6971401485251,
+                31.131157240492957
+              ],
+              [
+                35.69714030742409,
+                31.131157148792173
+              ],
+              [
+                35.697140466323106,
+                31.131157057091407
+              ],
+              [
+                35.69714062521745,
+                31.131156964488742
+              ],
+              [
+                35.6971407830633,
+                31.1311568718901
+              ],
+              [
+                35.69714093985601,
+                31.131156778393535
+              ],
+              [
+                35.69714109664408,
+                31.131156683995115
+              ],
+              [
+                35.69714125343212,
+                31.131156589596674
+              ],
+              [
+                35.697141410215515,
+                31.13115649429632
+              ],
+              [
+                35.697141565950425,
+                31.131156398999995
+              ],
+              [
+                35.69714172063219,
+                31.131156302805778
+              ],
+              [
+                35.6971418753093,
+                31.131156205709683
+              ],
+              [
+                35.6971420299864,
+                31.131156108613553
+              ],
+              [
+                35.69714218361037,
+                31.131156010619556
+              ],
+              [
+                35.69714233723432,
+                31.131155912625545
+              ],
+              [
+                35.69714248980513,
+                31.131155813733653
+              ],
+              [
+                35.69714264237128,
+                31.13115571393987
+              ],
+              [
+                35.69714279388895,
+                31.131155614150092
+              ],
+              [
+                35.69714294540196,
+                31.131155513458413
+              ],
+              [
+                35.69714309691497,
+                31.13115541276675
+              ],
+              [
+                35.69714324737484,
+                31.131155311177196
+              ],
+              [
+                35.69714339783004,
+                31.13115520868572
+              ],
+              [
+                35.69714354723677,
+                31.13115510619826
+              ],
+              [
+                35.69714369663883,
+                31.131155002808935
+              ],
+              [
+                35.69714384499241,
+                31.13115489942358
+              ],
+              [
+                35.69714399334132,
+                31.13115479513636
+              ],
+              [
+                35.69714414064175,
+                31.13115469085311
+              ],
+              [
+                35.697144287937526,
+                31.131154585668007
+              ],
+              [
+                35.697144435233305,
+                31.131154480482884
+              ],
+              [
+                35.69714458147127,
+                31.131154373497974
+              ],
+              [
+                35.69714472666541,
+                31.131154267418975
+              ],
+              [
+                35.697144871854896,
+                31.131154160438072
+              ],
+              [
+                35.69714501703972,
+                31.131154052555267
+              ],
+              [
+                35.697145161171385,
+                31.1311539437746
+              ],
+              [
+                35.697145304259244,
+                31.131153835899802
+              ],
+              [
+                35.697145447337775,
+                31.13115372622123
+              ],
+              [
+                35.69714559041631,
+                31.131153616542676
+              ],
+              [
+                35.697145732446366,
+                31.1311535068681
+              ],
+              [
+                35.69714587447175,
+                31.13115339629165
+              ],
+              [
+                35.69714601544401,
+                31.131153284817312
+              ],
+              [
+                35.697146156416245,
+                31.131153173342955
+              ],
+              [
+                35.697146296335355,
+                31.131153060970725
+              ],
+              [
+                35.69714643520597,
+                31.13115294860249
+              ],
+              [
+                35.69714657512041,
+                31.131152835328365
+              ],
+              [
+                35.69714671293787,
+                31.13115272206225
+              ],
+              [
+                35.69714685075068,
+                31.131152607894244
+              ],
+              [
+                35.6971469885635,
+                31.131152493726226
+              ],
+              [
+                35.697147125323156,
+                31.131152378660325
+              ],
+              [
+                35.69714726207818,
+                31.131152262692535
+              ],
+              [
+                35.697147397784704,
+                31.131152146728738
+              ],
+              [
+                35.697147532442735,
+                31.131152030768984
+              ],
+              [
+                35.69714766709612,
+                31.131151913907292
+              ],
+              [
+                35.69714780174483,
+                31.131151796143726
+              ],
+              [
+                35.69714793534506,
+                31.131151678384164
+              ],
+              [
+                35.69714806789681,
+                31.131151560628613
+              ],
+              [
+                35.6971482004439,
+                31.131151441971145
+              ],
+              [
+                35.69714833298634,
+                31.131151322411803
+              ],
+              [
+                35.69714846448027,
+                31.131151202856458
+              ],
+              [
+                35.697148594921075,
+                31.131151082403242
+              ],
+              [
+                35.69714872536188,
+                31.13115096195002
+              ],
+              [
+                35.6971488547542,
+                31.13115084150079
+              ],
+              [
+                35.69714898413718,
+                31.131150719247795
+              ],
+              [
+                35.69714911247636,
+                31.131150597900678
+              ],
+              [
+                35.697149240810866,
+                31.131150475651662
+              ],
+              [
+                35.697149368092234,
+                31.131150352504783
+              ],
+              [
+                35.69714949537361,
+                31.131150229357903
+              ],
+              [
+                35.69714962160648,
+                31.131150106215006
+              ],
+              [
+                35.69714974678623,
+                31.13114998217424
+              ],
+              [
+                35.697149871961294,
+                31.131149857231595
+              ],
+              [
+                35.69714999713637,
+                31.13114973228891
+              ],
+              [
+                35.69715012020982,
+                31.13114960645235
+              ],
+              [
+                35.69715024433642,
+                31.1311494815137
+              ],
+              [
+                35.697150366356716,
+                31.13114935477927
+              ],
+              [
+                35.69715048942552,
+                31.131149228040833
+              ],
+              [
+                35.69715061039732,
+                31.1311491013104
+              ],
+              [
+                35.697150731364495,
+                31.13114897367809
+              ],
+              [
+                35.69715085233164,
+                31.13114884604577
+              ],
+              [
+                35.69715097119717,
+                31.131148717519554
+              ],
+              [
+                35.697151091111195,
+                31.13114858898935
+              ],
+              [
+                35.697151208923565,
+                31.131148459565267
+              ],
+              [
+                35.69715132778444,
+                31.131148330137155
+              ],
+              [
+                35.69715144454369,
+                31.131148199815186
+              ],
+              [
+                35.69715156130293,
+                31.13114806949321
+              ],
+              [
+                35.6971516780575,
+                31.13114793826934
+              ],
+              [
+                35.69715179271978,
+                31.13114780795537
+              ],
+              [
+                35.69715190842122,
+                31.131147675833624
+              ],
+              [
+                35.69715202202568,
+                31.131147543719884
+              ],
+              [
+                35.69715213563014,
+                31.131147411606104
+              ],
+              [
+                35.69715224922996,
+                31.131147278590493
+              ],
+              [
+                35.69715236178127,
+                31.131147145578844
+              ],
+              [
+                35.69715247327945,
+                31.13114701166933
+              ],
+              [
+                35.69715258477763,
+                31.131146877759793
+              ],
+              [
+                35.69715269522733,
+                31.13114674385429
+              ],
+              [
+                35.697152804623876,
+                31.131146609050898
+              ],
+              [
+                35.69715291402043,
+                31.131146474247508
+              ],
+              [
+                35.69715302341231,
+                31.131146338542194
+              ],
+              [
+                35.69715313070724,
+                31.131146202844914
+              ],
+              [
+                35.69715323904599,
+                31.13114606624176
+              ],
+              [
+                35.69715334528775,
+                31.131145929646575
+              ],
+              [
+                35.69715345152953,
+                31.131145793051388
+              ],
+              [
+                35.69715355671816,
+                31.13114565555835
+              ],
+              [
+                35.69715366190679,
+                31.13114551806529
+              ],
+              [
+                35.69715376604228,
+                31.131145379674358
+              ],
+              [
+                35.69715386912929,
+                31.131145241287438
+              ],
+              [
+                35.697153972216285,
+                31.1311451029005
+              ],
+              [
+                35.69715407425013,
+                31.131144963615657
+              ],
+              [
+                35.69715417628399,
+                31.13114482433082
+              ],
+              [
+                35.69715427726472,
+                31.131144684148143
+              ],
+              [
+                35.69715437719695,
+                31.131144543969427
+              ],
+              [
+                35.697154477129175,
+                31.13114440379073
+              ],
+              [
+                35.69715457600826,
+                31.131144262714137
+              ],
+              [
+                35.69715467383886,
+                31.131144121641576
+              ],
+              [
+                35.69715477166947,
+                31.131143980568957
+              ],
+              [
+                35.69715486844691,
+                31.131143838598515
+              ],
+              [
+                35.69715496521971,
+                31.13114369572616
+              ],
+              [
+                35.697155060948674,
+                31.131143553759685
+              ],
+              [
+                35.6971551556245,
+                31.13114341089535
+              ],
+              [
+                35.697155250295665,
+                31.131143267129083
+              ],
+              [
+                35.697155343923015,
+                31.131143124268764
+              ],
+              [
+                35.697155436497205,
+                31.131142980510507
+              ],
+              [
+                35.697155529066755,
+                31.131142835850415
+              ],
+              [
+                35.6971556205878,
+                31.13114269119429
+              ],
+              [
+                35.69715571210885,
+                31.131142546538186
+              ],
+              [
+                35.69715580153294,
+                31.131142401890063
+              ],
+              [
+                35.69715589200085,
+                31.13114225633608
+              ],
+              [
+                35.69715598037179,
+                31.1311421107901
+              ],
+              [
+                35.697156068738074,
+                31.131141964342213
+              ],
+              [
+                35.69715615605586,
+                31.131141817898317
+              ],
+              [
+                35.69715624337366,
+                31.13114167145447
+              ],
+              [
+                35.697156329638304,
+                31.131141524112714
+              ],
+              [
+                35.69715641485448,
+                31.131141376774963
+              ],
+              [
+                35.69715649902216,
+                31.131141229441198
+              ],
+              [
+                35.697156583189845,
+                31.131141082107455
+              ],
+              [
+                35.697156667352886,
+                31.13114093387182
+              ],
+              [
+                35.69715674941892,
+                31.13114078564418
+              ],
+              [
+                35.69715683148032,
+                31.131140636514683
+              ],
+              [
+                35.697156913541704,
+                31.131140487385153
+              ],
+              [
+                35.697156993506134,
+                31.131140338263638
+              ],
+              [
+                35.69715707347056,
+                31.131140189142148
+              ],
+              [
+                35.697157152381834,
+                31.13114003912276
+              ],
+              [
+                35.69715723129312,
+                31.131139889103373
+              ],
+              [
+                35.69715730915125,
+                31.131139738186064
+              ],
+              [
+                35.69715738596556,
+                31.13113958817472
+              ],
+              [
+                35.69715746277521,
+                31.13113943726143
+              ],
+              [
+                35.69715753853173,
+                31.131139285450303
+              ],
+              [
+                35.69715761324441,
+                31.131139134545016
+              ],
+              [
+                35.69715768795243,
+                31.131138982737887
+              ],
+              [
+                35.69715776161197,
+                31.131138830934738
+              ],
+              [
+                35.69715783422303,
+                31.131138679135603
+              ],
+              [
+                35.69715790578093,
+                31.131138526438583
+              ],
+              [
+                35.69715797733884,
+                31.131138373741585
+              ],
+              [
+                35.69715804889674,
+                31.131138221044537
+              ],
+              [
+                35.69715811835304,
+                31.131138067453655
+              ],
+              [
+                35.69715818780932,
+                31.131137913862748
+              ],
+              [
+                35.69715825621711,
+                31.13113776027585
+              ],
+              [
+                35.6971583246249,
+                31.131137606688963
+              ],
+              [
+                35.69715839093109,
+                31.1311374522082
+              ],
+              [
+                35.69715845723724,
+                31.13113729772742
+              ],
+              [
+                35.69715852354341,
+                31.13113714324665
+              ],
+              [
+                35.6971585888011,
+                31.13113698876988
+              ],
+              [
+                35.69715865300564,
+                31.131136833395225
+              ],
+              [
+                35.69715871616169,
+                31.131136678024582
+              ],
+              [
+                35.69715877931774,
+                31.131136522653957
+              ],
+              [
+                35.69715884037684,
+                31.131136367291337
+              ],
+              [
+                35.69715890247975,
+                31.13113621102281
+              ],
+              [
+                35.69715896249034,
+                31.131136055664197
+              ],
+              [
+                35.69715902249163,
+                31.131135898501775
+              ],
+              [
+                35.69715908144908,
+                31.131135742245277
+              ],
+              [
+                35.69715914040655,
+                31.131135585988773
+              ],
+              [
+                35.69715919831086,
+                31.131135428834384
+              ],
+              [
+                35.697159255166675,
+                31.13113527168399
+              ],
+              [
+                35.69715931097404,
+                31.13113511453763
+              ],
+              [
+                35.697159366776724,
+                31.13113495648937
+              ],
+              [
+                35.69715942153558,
+                31.13113479934699
+              ],
+              [
+                35.6971594752413,
+                31.131134641306737
+              ],
+              [
+                35.69715952789852,
+                31.131134483270497
+              ],
+              [
+                35.69715958055576,
+                31.131134325234232
+              ],
+              [
+                35.69715963215985,
+                31.131134166300114
+              ],
+              [
+                35.69715968376394,
+                31.131134007365976
+              ],
+              [
+                35.6971597343242,
+                31.131133849337743
+              ],
+              [
+                35.69715978382664,
+                31.13113368950974
+              ],
+              [
+                35.69715983228529,
+                31.131133530587636
+              ],
+              [
+                35.69715987969544,
+                31.131133371669556
+              ],
+              [
+                35.69715992710094,
+                31.131133211849534
+              ],
+              [
+                35.69715997450643,
+                31.13113305202954
+              ],
+              [
+                35.697160019814945,
+                31.131132892217558
+              ],
+              [
+                35.69716006512348,
+                31.13113273240559
+              ],
+              [
+                35.697160109383525,
+                31.131132572597615
+              ],
+              [
+                35.6971601525904,
+                31.131132411891763
+              ],
+              [
+                35.697160195801956,
+                31.131132252087788
+              ],
+              [
+                35.69716023796037,
+                31.13113209138593
+              ],
+              [
+                35.69716027907029,
+                31.131131930688095
+              ],
+              [
+                35.69716031913174,
+                31.131131769994276
+              ],
+              [
+                35.697160359188516,
+                31.131131608398537
+              ],
+              [
+                35.697160398201476,
+                31.131131447708714
+              ],
+              [
+                35.6971604361613,
+                31.13113128612101
+              ],
+              [
+                35.697160474125766,
+                31.131131125435203
+              ],
+              [
+                35.69716051103709,
+                31.13113096385148
+              ],
+              [
+                35.697160546899944,
+                31.131130802271795
+              ],
+              [
+                35.69716058170965,
+                31.13113063979423
+              ],
+              [
+                35.697160616524,
+                31.131130478218534
+              ],
+              [
+                35.69716065028988,
+                31.13113031664685
+              ],
+              [
+                35.6971606830026,
+                31.131130154177306
+              ],
+              [
+                35.69716071571535,
+                31.13112999170772
+              ],
+              [
+                35.69716074737959,
+                31.131129829242184
+              ],
+              [
+                35.697160777995364,
+                31.13112966678062
+              ],
+              [
+                35.697160807562625,
+                31.131129504323084
+              ],
+              [
+                35.69716083712992,
+                31.13112934186555
+              ],
+              [
+                35.697160865648726,
+                31.131129179412017
+              ],
+              [
+                35.69716089311437,
+                31.1311290160606
+              ],
+              [
+                35.697160919536195,
+                31.13112885361509
+              ],
+              [
+                35.697160945953364,
+                31.131128690267683
+              ],
+              [
+                35.69716097132205,
+                31.131128526924268
+              ],
+              [
+                35.69716099564225,
+                31.131128363584896
+              ],
+              [
+                35.697161019962444,
+                31.131128200245495
+              ],
+              [
+                35.69716104323416,
+                31.131128036910113
+              ],
+              [
+                35.6971610654574,
+                31.13112787357872
+              ],
+              [
+                35.69716108663214,
+                31.13112771025136
+              ],
+              [
+                35.697161107806885,
+                31.131127546923985
+              ],
+              [
+                35.697161136321014,
+                31.131127383568572
+              ],
+              [
+                35.69716115015173,
+                31.131127219367368
+              ],
+              [
+                35.69716116503092,
+                31.131127055162143
+              ],
+              [
+                35.69716130220532,
+                31.131126614503746
+              ],
+              [
+                35.697161438331236,
+                31.131126173849307
+              ],
+              [
+                35.69716157445715,
+                31.13112573319494
+              ],
+              [
+                35.69716170952993,
+                31.131125291642633
+              ],
+              [
+                35.697161844607365,
+                31.131124850992226
+              ],
+              [
+                35.697161979680146,
+                31.131124409439938
+              ],
+              [
+                35.69716211370443,
+                31.13112396789167
+              ],
+              [
+                35.69716224772872,
+                31.13112352634337
+              ],
+              [
+                35.69716238175302,
+                31.131123084795075
+              ],
+              [
+                35.69716251472881,
+                31.131122643250812
+              ],
+              [
+                35.697162646656125,
+                31.131122201710536
+              ],
+              [
+                35.69716277963191,
+                31.13112176016626
+              ],
+              [
+                35.69716291051074,
+                31.131121318630004
+              ],
+              [
+                35.6971630424334,
+                31.131120876187847
+              ],
+              [
+                35.697163173312234,
+                31.131120434651567
+              ],
+              [
+                35.69716330418639,
+                31.131119992213414
+              ],
+              [
+                35.697163434012076,
+                31.13111954977927
+              ],
+              [
+                35.69716356383776,
+                31.131119107345132
+              ],
+              [
+                35.697163692614964,
+                31.13111866491499
+              ],
+              [
+                35.69716382244063,
+                31.131118222480826
+              ],
+              [
+                35.69716395016934,
+                31.131117780054698
+              ],
+              [
+                35.697164078946535,
+                31.131117337624566
+              ],
+              [
+                35.6971642056221,
+                31.131116894300536
+              ],
+              [
+                35.6971643333508,
+                31.131116451874412
+              ],
+              [
+                35.697164460026364,
+                31.13111600855039
+              ],
+              [
+                35.69716458670658,
+                31.131115566128262
+              ],
+              [
+                35.69716471233365,
+                31.131115122808254
+              ],
+              [
+                35.69716483796072,
+                31.131114679488224
+              ],
+              [
+                35.6971649635878,
+                31.131114236168244
+              ],
+              [
+                35.69716508816638,
+                31.131113792852222
+              ],
+              [
+                35.69716521274496,
+                31.131113349536218
+              ],
+              [
+                35.69716533627506,
+                31.131112906224217
+              ],
+              [
+                35.697165459800516,
+                31.13111246201033
+              ],
+              [
+                35.69716558333062,
+                31.13111201869834
+              ],
+              [
+                35.69716570580756,
+                31.131111574488454
+              ],
+              [
+                35.69716582828452,
+                31.131111130278587
+              ],
+              [
+                35.69716594971765,
+                31.131110686974598
+              ],
+              [
+                35.6971660711461,
+                31.131110242768713
+              ],
+              [
+                35.697166192574585,
+                31.131109798562843
+              ],
+              [
+                35.697166312954565,
+                31.13110935436097
+              ],
+              [
+                35.69716643333454,
+                31.13110891015913
+              ],
+              [
+                35.69716655266605,
+                31.131108465961255
+              ],
+              [
+                35.69716667199287,
+                31.131108020861497
+              ],
+              [
+                35.69716679132436,
+                31.13110757666363
+              ],
+              [
+                35.697166909602714,
+                31.131107131567898
+              ],
+              [
+                35.69716702788572,
+                31.131106687374047
+              ],
+              [
+                35.697167145115586,
+                31.131106242282282
+              ],
+              [
+                35.69716726234544,
+                31.13110579719057
+              ],
+              [
+                35.6971673795753,
+                31.131105352098817
+              ],
+              [
+                35.69716749575668,
+                31.131104907011093
+              ],
+              [
+                35.69716761193805,
+                31.13110446192337
+              ],
+              [
+                35.69716772707095,
+                31.131104016839636
+              ],
+              [
+                35.697167842203825,
+                31.13110357175591
+              ],
+              [
+                35.69716795733671,
+                31.131103126672187
+              ],
+              [
+                35.697168071416456,
+                31.131102680690585
+              ],
+              [
+                35.69716818550086,
+                31.131102235610864
+              ],
+              [
+                35.69716829853212,
+                31.13110178963327
+              ],
+              [
+                35.69716841156802,
+                31.131101344557553
+              ],
+              [
+                35.69716852459928,
+                31.131100898579955
+              ],
+              [
+                35.69716863658205,
+                31.131100452606347
+              ],
+              [
+                35.69716874856482,
+                31.131100006632774
+              ],
+              [
+                35.697168860547585,
+                31.131099560659184
+              ],
+              [
+                35.69716897148187,
+                31.13109911468958
+              ],
+              [
+                35.69716908136767,
+                31.131098668724018
+              ],
+              [
+                35.69716919229729,
+                31.13109822185255
+              ],
+              [
+                35.69716930113461,
+                31.131097775890975
+              ],
+              [
+                35.69716941101574,
+                31.131097329023493
+              ],
+              [
+                35.69716951985306,
+                31.13109688306193
+              ],
+              [
+                35.6971696286857,
+                31.13109643619846
+              ],
+              [
+                35.69716973647452,
+                31.131095990240897
+              ],
+              [
+                35.6971698442587,
+                31.131095543381452
+              ],
+              [
+                35.69716995099437,
+                31.131095096526
+              ],
+              [
+                35.697170057730055,
+                31.131094649670555
+              ],
+              [
+                35.69717016446573,
+                31.13109420281511
+              ],
+              [
+                35.69717027015291,
+                31.131093755963665
+              ],
+              [
+                35.69717037583545,
+                31.13109330821032
+              ],
+              [
+                35.69717048152265,
+                31.131092861358884
+              ],
+              [
+                35.69717058616136,
+                31.131092414511457
+              ],
+              [
+                35.697170689746905,
+                31.13109196676613
+              ],
+              [
+                35.69717079438563,
+                31.131091519918726
+              ],
+              [
+                35.69717089692271,
+                31.131091072177405
+              ],
+              [
+                35.697171000508256,
+                31.131090624432073
+              ],
+              [
+                35.697171103049996,
+                31.131090177592643
+              ],
+              [
+                35.69717120558706,
+                31.13108972985135
+              ],
+              [
+                35.697171307075656,
+                31.131089282114058
+              ],
+              [
+                35.69717140856425,
+                31.131088834376733
+              ],
+              [
+                35.69717150900434,
+                31.13108838664344
+              ],
+              [
+                35.6971716094398,
+                31.131087938008253
+              ],
+              [
+                35.6971717098799,
+                31.13108749027496
+              ],
+              [
+                35.6971718092715,
+                31.131087042545676
+              ],
+              [
+                35.69717190865847,
+                31.131086593914503
+              ],
+              [
+                35.697172008050096,
+                31.13108614618522
+              ],
+              [
+                35.697172106388564,
+                31.13108569755805
+              ],
+              [
+                35.697172204731686,
+                31.13108524983276
+              ],
+              [
+                35.697172302021684,
+                31.131084801209607
+              ],
+              [
+                35.697172399311654,
+                31.131084352586434
+              ],
+              [
+                35.69717249555316,
+                31.13108390396728
+              ],
+              [
+                35.69717259179466,
+                31.13108345534811
+              ],
+              [
+                35.697172688036154,
+                31.131083006728957
+              ],
+              [
+                35.69717278322918,
+                31.1310825581138
+              ],
+              [
+                35.697172878422194,
+                31.131082109498657
+              ],
+              [
+                35.6971729736152,
+                31.131081660883524
+              ],
+              [
+                35.69717306775507,
+                31.131081211370468
+              ],
+              [
+                35.697173160851115,
+                31.131080762763347
+              ],
+              [
+                35.697173254990986,
+                31.131080313250305
+              ],
+              [
+                35.69717334703854,
+                31.13107986464718
+              ],
+              [
+                35.697173440129916,
+                31.131079415138142
+              ],
+              [
+                35.697173532172826,
+                31.13107896563314
+              ],
+              [
+                35.697173624220376,
+                31.131078517030005
+              ],
+              [
+                35.69717371521479,
+                31.131078067529
+              ],
+              [
+                35.6971738062092,
+                31.131077618027987
+              ],
+              [
+                35.69717389615513,
+                31.131077168530982
+              ],
+              [
+                35.697173986101056,
+                31.131076719033985
+              ],
+              [
+                35.697174076046984,
+                31.13107626953697
+              ],
+              [
+                35.69717416493976,
+                31.13107581914208
+              ],
+              [
+                35.697174253837204,
+                31.13107536964909
+              ],
+              [
+                35.69717434273465,
+                31.13107492015611
+              ],
+              [
+                35.69717443057893,
+                31.131074469765206
+              ],
+              [
+                35.697174517379416,
+                31.13107402028024
+              ],
+              [
+                35.697174605223715,
+                31.13107356988934
+              ],
+              [
+                35.6971746909757,
+                31.13107312040839
+              ],
+              [
+                35.697174777771515,
+                31.13107267002152
+              ],
+              [
+                35.697174863518825,
+                31.13107221963866
+              ],
+              [
+                35.697174949266156,
+                31.13107176925577
+              ],
+              [
+                35.69717503396499,
+                31.13107131887693
+              ],
+              [
+                35.69717511866384,
+                31.131070868498067
+              ],
+              [
+                35.69717520231419,
+                31.13107041812323
+              ],
+              [
+                35.69717528596453,
+                31.131069967748367
+              ],
+              [
+                35.69717536961489,
+                31.13106951737353
+              ],
+              [
+                35.69717545221676,
+                31.131069067002684
+              ],
+              [
+                35.69717553481863,
+                31.13106861663186
+              ],
+              [
+                35.69717561636736,
+                31.131068165363114
+              ],
+              [
+                35.69717569792075,
+                31.13106771499628
+              ],
+              [
+                35.69717577946946,
+                31.13106726372754
+              ],
+              [
+                35.69717585997436,
+                31.131066813364708
+              ],
+              [
+                35.697175940474615,
+                31.131066362100015
+              ],
+              [
+                35.69717601992636,
+                31.131065910839297
+              ],
+              [
+                35.69717609938277,
+                31.1310654604805
+              ],
+              [
+                35.69717617883452,
+                31.13106500921977
+              ],
+              [
+                35.6971762572378,
+                31.131064557963093
+              ],
+              [
+                35.69717633564105,
+                31.131064106706376
+              ],
+              [
+                35.69717641299585,
+                31.131063655453673
+              ],
+              [
+                35.69717649035063,
+                31.131063204200977
+              ],
+              [
+                35.697176567705405,
+                31.131062752948278
+              ],
+              [
+                35.697176644011726,
+                31.131062301699615
+              ],
+              [
+                35.69717672031802,
+                31.13106185045092
+              ],
+              [
+                35.697176795571174,
+                31.131061398304343
+              ],
+              [
+                35.697176870828976,
+                31.131060947059673
+              ],
+              [
+                35.69717694608213,
+                31.131060494913076
+              ],
+              [
+                35.69717702029146,
+                31.13106004367242
+              ],
+              [
+                35.697177094496126,
+                31.13105959152987
+              ],
+              [
+                35.69717716765696,
+                31.131059140293203
+              ],
+              [
+                35.69717724081316,
+                31.131058688154628
+              ],
+              [
+                35.69717731396935,
+                31.131058236016088
+              ],
+              [
+                35.6971773860817,
+                31.13105778478342
+              ],
+              [
+                35.6971774581894,
+                31.13105733264887
+              ],
+              [
+                35.697177529248606,
+                31.131056880518326
+              ],
+              [
+                35.69717760030783,
+                31.131056428387797
+              ],
+              [
+                35.69717767031857,
+                31.131055976261287
+              ],
+              [
+                35.69717774137778,
+                31.13105552413075
+              ],
+              [
+                35.69717781034,
+                31.13105507200823
+              ],
+              [
+                35.69717788035075,
+                31.13105461988167
+              ],
+              [
+                35.697177949313,
+                31.131054167759167
+              ],
+              [
+                35.69717801722209,
+                31.13105371473876
+              ],
+              [
+                35.69717808513586,
+                31.131053262620245
+              ],
+              [
+                35.69717815304962,
+                31.1310528105017
+              ],
+              [
+                35.69717821991023,
+                31.131052357485316
+              ],
+              [
+                35.697178286775504,
+                31.131051905370825
+              ],
+              [
+                35.69717835363611,
+                31.131051452354388
+              ],
+              [
+                35.69717841945291,
+                31.131051000243904
+              ],
+              [
+                35.697178485265034,
+                31.131050547231528
+              ],
+              [
+                35.69717855002869,
+                31.13105009422313
+              ],
+              [
+                35.69717861479233,
+                31.131049641214744
+              ],
+              [
+                35.69717867851215,
+                31.13104918911226
+              ],
+              [
+                35.697178742227315,
+                31.131048736107882
+              ],
+              [
+                35.697178805942464,
+                31.131048283103514
+              ],
+              [
+                35.69717886860915,
+                31.13104783010316
+              ],
+              [
+                35.69717893127583,
+                31.131047377102778
+              ],
+              [
+                35.69717899394251,
+                31.13104692410244
+              ],
+              [
+                35.697179055560696,
+                31.131046471106046
+              ],
+              [
+                35.697179116130414,
+                31.131046018113707
+              ],
+              [
+                35.697179176695464,
+                31.131045564219452
+              ],
+              [
+                35.69717923726517,
+                31.131045111227095
+              ],
+              [
+                35.69717929783487,
+                31.131044658234764
+              ],
+              [
+                35.6971793573561,
+                31.13104420524641
+              ],
+              [
+                35.697179415824166,
+                31.131043751360167
+              ],
+              [
+                35.69717947534539,
+                31.13104329837183
+              ],
+              [
+                35.69717953276499,
+                31.131042844489613
+              ],
+              [
+                35.697179591237735,
+                31.131042391505286
+              ],
+              [
+                35.69717964865733,
+                31.131041937623078
+              ],
+              [
+                35.69717970503311,
+                31.131041484646754
+              ],
+              [
+                35.697179762452684,
+                31.13104103076453
+              ],
+              [
+                35.69717981777531,
+                31.131040576890317
+              ],
+              [
+                35.69717987414642,
+                31.1310401230121
+              ],
+              [
+                35.697179929473705,
+                31.13103967003979
+              ],
+              [
+                35.69717998374785,
+                31.1310392161696
+              ],
+              [
+                35.697180039070474,
+                31.131038762295415
+              ],
+              [
+                35.697180092296136,
+                31.131038308429204
+              ],
+              [
+                35.69718014657028,
+                31.131037854559008
+              ],
+              [
+                35.69718019979594,
+                31.131037400692826
+              ],
+              [
+                35.697180251973116,
+                31.131036946830644
+              ],
+              [
+                35.69718030415029,
+                31.131036492968466
+              ],
+              [
+                35.697180356327465,
+                31.131036039106277
+              ],
+              [
+                35.69718040745149,
+                31.131035584346204
+              ],
+              [
+                35.69718045858018,
+                31.131035130488055
+              ],
+              [
+                35.697180509708865,
+                31.131034676629895
+              ],
+              [
+                35.697180559789075,
+                31.131034222775728
+              ],
+              [
+                35.697180609864624,
+                31.131033768019655
+              ],
+              [
+                35.69718065889634,
+                31.131033314169507
+              ],
+              [
+                35.69718070792805,
+                31.131032860319355
+              ],
+              [
+                35.69718075590664,
+                31.131032405571304
+              ],
+              [
+                35.69718080493836,
+                31.131031951721166
+              ],
+              [
+                35.69718085186845,
+                31.131031496977123
+              ],
+              [
+                35.69718089879855,
+                31.131031042233086
+              ],
+              [
+                35.697180945733294,
+                31.131030588390942
+              ],
+              [
+                35.697180992663384,
+                31.13103013364692
+              ],
+              [
+                35.697181038545,
+                31.131029678906902
+              ],
+              [
+                35.69718108443128,
+                31.13102922506879
+              ],
+              [
+                35.6971811292644,
+                31.131028770332772
+              ],
+              [
+                35.69718117409752,
+                31.13102831559676
+              ],
+              [
+                35.69718121788216,
+                31.131027860864744
+              ],
+              [
+                35.697181261666806,
+                31.131027406132738
+              ],
+              [
+                35.697181305456105,
+                31.13102695230262
+              ],
+              [
+                35.697181348192274,
+                31.131026497574613
+              ],
+              [
+                35.69718139092842,
+                31.131026042846628
+              ],
+              [
+                35.6971814326161,
+                31.131025588122622
+              ],
+              [
+                35.69718147430377,
+                31.131025133398644
+              ],
+              [
+                35.69718151598679,
+                31.13102467777276
+              ],
+              [
+                35.69718155662598,
+                31.131024223052783
+              ],
+              [
+                35.69718159726517,
+                31.131023768332785
+              ],
+              [
+                35.69718163685587,
+                31.131023313616822
+              ],
+              [
+                35.69718167644658,
+                31.13102285890086
+              ],
+              [
+                35.69718171603729,
+                31.131022404184886
+              ],
+              [
+                35.69718175457485,
+                31.131021948571014
+              ],
+              [
+                35.69718179311707,
+                31.131021493859052
+              ],
+              [
+                35.69718183061081,
+                31.131021039151104
+              ],
+              [
+                35.69718186809989,
+                31.131020583541236
+              ],
+              [
+                35.69718190454514,
+                31.13102012883729
+              ],
+              [
+                35.697181940985736,
+                31.13101967323145
+              ],
+              [
+                35.69718197743099,
+                31.131019218527516
+              ],
+              [
+                35.697182012823106,
+                31.13101876292567
+              ],
+              [
+                35.69718204821987,
+                31.131018308225737
+              ],
+              [
+                35.697182083612,
+                31.13101785262389
+              ],
+              [
+                35.69718211796029,
+                31.131017397927973
+              ],
+              [
+                35.69718215230393,
+                31.13101694233014
+              ],
+              [
+                35.697182185603715,
+                31.131016487638224
+              ],
+              [
+                35.69718221889886,
+                31.131016032044407
+              ],
+              [
+                35.69718225114552,
+                31.131015576454597
+              ],
+              [
+                35.69718228339218,
+                31.131015120864788
+              ],
+              [
+                35.6971823156435,
+                31.131014666176878
+              ],
+              [
+                35.697182346841686,
+                31.131014210591083
+              ],
+              [
+                35.69718237803986,
+                31.131013755005288
+              ],
+              [
+                35.697182408189555,
+                31.131013299423483
+              ],
+              [
+                35.697182438343916,
+                31.131012844743605
+              ],
+              [
+                35.6971824684936,
+                31.13101238916181
+              ],
+              [
+                35.69718249759482,
+                31.131011933584016
+              ],
+              [
+                35.69718252669603,
+                31.131011478006236
+              ],
+              [
+                35.697182555797234,
+                31.131011022428446
+              ],
+              [
+                35.697182583849965,
+                31.13101056685469
+              ],
+              [
+                35.697182610854206,
+                31.131010111284894
+              ],
+              [
+                35.697182637858475,
+                31.13100965571513
+              ],
+              [
+                35.69718266486271,
+                31.131009200145378
+              ],
+              [
+                35.697182690818465,
+                31.131008744579606
+              ],
+              [
+                35.69718271677422,
+                31.131008289013863
+              ],
+              [
+                35.697182742729986,
+                31.131007833448106
+              ],
+              [
+                35.69718276763726,
+                31.131007377886366
+              ],
+              [
+                35.69718279253988,
+                31.131006921422713
+              ],
+              [
+                35.69718281639869,
+                31.131006465864978
+              ],
+              [
+                35.697182840257476,
+                31.13100601030722
+              ],
+              [
+                35.69718286411628,
+                31.131005554749493
+              ],
+              [
+                35.69718288692658,
+                31.13100509919577
+              ],
+              [
+                35.69718290868376,
+                31.131004642744145
+              ],
+              [
+                35.697182931494055,
+                31.131004187190406
+              ],
+              [
+                35.69718295220742,
+                31.131003731644697
+              ],
+              [
+                35.69718297396925,
+                31.13100327609497
+              ],
+              [
+                35.69718299467792,
+                31.131002819647364
+              ],
+              [
+                35.697183015391275,
+                31.131002364101633
+              ],
+              [
+                35.69718303505613,
+                31.131001908559927
+              ],
+              [
+                35.69718305471633,
+                31.13100145211633
+              ],
+              [
+                35.69718307333271,
+                31.131000996578642
+              ],
+              [
+                35.69718309194443,
+                31.13100054013904
+              ],
+              [
+                35.69718311056081,
+                31.131000084601343
+              ],
+              [
+                35.697183128128714,
+                31.130999629067652
+              ],
+              [
+                35.69718314569195,
+                31.130999172632087
+              ],
+              [
+                35.69718316221136,
+                31.130998717102404
+              ],
+              [
+                35.69718317872612,
+                31.130998260670804
+              ],
+              [
+                35.69718319524552,
+                31.13099780514112
+              ],
+              [
+                35.6971832107118,
+                31.130997348713567
+              ],
+              [
+                35.69718322618273,
+                31.13099689318789
+              ],
+              [
+                35.697183240600516,
+                31.130996436764338
+              ],
+              [
+                35.69718325502296,
+                31.13099598124267
+              ],
+              [
+                35.69718326944076,
+                31.130995524819124
+              ],
+              [
+                35.697183282810066,
+                31.13099506839957
+              ],
+              [
+                35.69718329618403,
+                31.130994612881924
+              ],
+              [
+                35.69718330850485,
+                31.130994156466354
+              ],
+              [
+                35.69718332083034,
+                31.130993700952725
+              ],
+              [
+                35.69718333210267,
+                31.130993244541195
+              ],
+              [
+                35.69718334337501,
+                31.13099278812965
+              ],
+              [
+                35.69718335465201,
+                31.130992332620032
+              ],
+              [
+                35.69718336487586,
+                31.130991876212487
+              ],
+              [
+                35.69718337509972,
+                31.13099141980497
+              ],
+              [
+                35.697183385328245,
+                31.13099096429935
+              ],
+              [
+                35.697183394503625,
+                31.130990507895838
+              ],
+              [
+                35.697183403678984,
+                31.130990051492308
+              ],
+              [
+                35.69718341181054,
+                31.13098959599469
+              ],
+              [
+                35.69718341993744,
+                31.13098913959519
+              ],
+              [
+                35.697183427015844,
+                31.130988683199707
+              ],
+              [
+                35.69718343409891,
+                31.13098822770608
+              ],
+              [
+                35.69718344117734,
+                31.130987771310586
+              ],
+              [
+                35.69718344720725,
+                31.130987314919125
+              ],
+              [
+                35.69718345323718,
+                31.13098685852761
+              ],
+              [
+                35.697183458223286,
+                31.13098640304203
+              ],
+              [
+                35.69718346320472,
+                31.13098594665453
+              ],
+              [
+                35.697183468186175,
+                31.130985490267044
+              ],
+              [
+                35.69718347211913,
+                31.130985033883587
+              ],
+              [
+                35.697183476056765,
+                31.130984578402018
+              ],
+              [
+                35.69718347894123,
+                31.130984122022547
+              ],
+              [
+                35.69718348182572,
+                31.130983665643083
+              ],
+              [
+                35.6971834847102,
+                31.13098320926362
+              ],
+              [
+                35.69718348655085,
+                31.130982753790054
+              ],
+              [
+                35.697183487338364,
+                31.130982297418598
+              ],
+              [
+                35.69718348917437,
+                31.13098184104314
+              ],
+              [
+                35.697183489961866,
+                31.130981384671703
+              ],
+              [
+                35.69718348970089,
+                31.130980928304268
+              ],
+              [
+                35.6971834894446,
+                31.13098047283873
+              ],
+              [
+                35.69718348918363,
+                31.130980016471284
+              ],
+              [
+                35.69718348787418,
+                31.130979560107868
+              ],
+              [
+                35.69718348656474,
+                31.13097910374441
+              ],
+              [
+                35.69718348525529,
+                31.130978647380985
+              ],
+              [
+                35.697183482902,
+                31.130978191923475
+              ],
+              [
+                35.6971834794956,
+                31.130977735568056
+              ],
+              [
+                35.69718347713767,
+                31.130977279208636
+              ],
+              [
+                35.69718347268277,
+                31.130976822857225
+              ],
+              [
+                35.69718346927636,
+                31.13097636650182
+              ],
+              [
+                35.697183464826125,
+                31.13097591105231
+              ],
+              [
+                35.69718345932274,
+                31.130975454704906
+              ],
+              [
+                35.69718345486785,
+                31.1309749983535
+              ],
+              [
+                35.697183448315975,
+                31.13097454201011
+              ],
+              [
+                35.69718344281261,
+                31.130974085662718
+              ],
+              [
+                35.697183436265405,
+                31.13097363022123
+              ],
+              [
+                35.697183428665056,
+                31.130973173881838
+              ],
+              [
+                35.6971834221132,
+                31.130972717538466
+              ],
+              [
+                35.69718341346439,
+                31.130972261203077
+              ],
+              [
+                35.69718340586869,
+                31.130971805765597
+              ],
+              [
+                35.697183397219874,
+                31.130971349430236
+              ],
+              [
+                35.69718338752255,
+                31.13097089309888
+              ],
+              [
+                35.697183377825255,
+                31.130970436767512
+              ],
+              [
+                35.6971833681326,
+                31.130969981338048
+              ],
+              [
+                35.69718335738682,
+                31.1309695250107
+              ],
+              [
+                35.69718334664103,
+                31.13096906868334
+              ],
+              [
+                35.69718333589524,
+                31.130968612355968
+              ],
+              [
+                35.69718332410562,
+                31.13096815693453
+              ],
+              [
+                35.69718331231136,
+                31.130967700611198
+              ],
+              [
+                35.69718329946861,
+                31.130967244291856
+              ],
+              [
+                35.69718328663051,
+                31.13096678887441
+              ],
+              [
+                35.69718327273927,
+                31.130966332559076
+              ],
+              [
+                35.69718325884804,
+                31.130965876243764
+              ],
+              [
+                35.697183244961465,
+                31.13096542083035
+              ],
+              [
+                35.69718323002176,
+                31.13096496451902
+              ],
+              [
+                35.69718321508204,
+                31.13096450820769
+              ],
+              [
+                35.6971831990985,
+                31.13096405280227
+              ],
+              [
+                35.697183183110305,
+                31.130963596494958
+              ],
+              [
+                35.697183167122084,
+                31.13096314018763
+              ],
+              [
+                35.69718315009008,
+                31.130962684786244
+              ],
+              [
+                35.69718313305339,
+                31.13096222848294
+              ],
+              [
+                35.697183114972916,
+                31.130961773085538
+              ],
+              [
+                35.69718309688775,
+                31.130961316786273
+              ],
+              [
+                35.69718307880258,
+                31.13096086048698
+              ],
+              [
+                35.6971830596736,
+                31.130960405093568
+              ],
+              [
+                35.697183040539954,
+                31.13095994879829
+              ],
+              [
+                35.69718302036248,
+                31.13095949340891
+              ],
+              [
+                35.69718300018036,
+                31.13095903711763
+              ],
+              [
+                35.6971829800029,
+                31.130958581728247
+              ],
+              [
+                35.697182958772295,
+                31.130958125440994
+              ],
+              [
+                35.69718293754634,
+                31.13095767005562
+              ],
+              [
+                35.69718291526726,
+                31.13095721377236
+              ],
+              [
+                35.69718289299283,
+                31.130956758391005
+              ],
+              [
+                35.697182869669916,
+                31.130956303013658
+              ],
+              [
+                35.697182847390835,
+                31.130955846730373
+              ],
+              [
+                35.69718282301944,
+                31.13095539135702
+              ],
+              [
+                35.69718279864339,
+                31.130954935081775
+              ],
+              [
+                35.697182774272,
+                31.130954479708446
+              ],
+              [
+                35.697182749900605,
+                31.130954024335097
+              ],
+              [
+                35.697182724476065,
+                31.130953568063873
+              ],
+              [
+                35.6971826990562,
+                31.13095311269453
+              ],
+              [
+                35.69718267258785,
+                31.1309526573292
+              ],
+              [
+                35.69718264611483,
+                31.130952201061977
+              ],
+              [
+                35.69718261859799,
+                31.130951745700653
+              ],
+              [
+                35.697182591081166,
+                31.130951290339336
+              ],
+              [
+                35.69718256356433,
+                31.130950834978005
+              ],
+              [
+                35.69718253499901,
+                31.130950379620703
+              ],
+              [
+                35.69718250642903,
+                31.130949923361495
+              ],
+              [
+                35.69718247681525,
+                31.130949468008193
+              ],
+              [
+                35.69718244720144,
+                31.13094901265488
+              ],
+              [
+                35.69718241758765,
+                31.13094855730158
+              ],
+              [
+                35.69718238692537,
+                31.130948101952278
+              ],
+              [
+                35.697182356263085,
+                31.130947646602994
+              ],
+              [
+                35.69718232455234,
+                31.130947191257714
+              ],
+              [
+                35.69718229284157,
+                31.130946735912428
+              ],
+              [
+                35.69718226008232,
+                31.13094628057116
+              ],
+              [
+                35.69718222837156,
+                31.130945825225865
+              ],
+              [
+                35.697182194563844,
+                31.130945369888597
+              ],
+              [
+                35.6971821618046,
+                31.13094491454734
+              ],
+              [
+                35.69718212799687,
+                31.130944459210053
+              ],
+              [
+                35.697182093140675,
+                31.130944003876785
+              ],
+              [
+                35.69718205828447,
+                31.130943548543527
+              ],
+              [
+                35.69718202343294,
+                31.130943094112165
+              ],
+              [
+                35.69718198752824,
+                31.13094263878292
+              ],
+              [
+                35.697181951623556,
+                31.130942183453655
+              ],
+              [
+                35.69718191571887,
+                31.130941728124387
+              ],
+              [
+                35.69718187877037,
+                31.130941273701044
+              ],
+              [
+                35.69718184076872,
+                31.130940818379827
+              ],
+              [
+                35.697181803815546,
+                31.130940363054577
+              ],
+              [
+                35.69718176476542,
+                31.130939907737343
+              ],
+              [
+                35.697181726768434,
+                31.130939453318003
+              ],
+              [
+                35.69718168771831,
+                31.130938998000808
+              ],
+              [
+                35.69718164762435,
+                31.130938543589462
+              ],
+              [
+                35.69718160857424,
+                31.130938088272234
+              ],
+              [
+                35.69718156848028,
+                31.130937633860928
+              ],
+              [
+                35.6971815273332,
+                31.130937178551722
+              ],
+              [
+                35.69718148619077,
+                31.13093672414439
+              ],
+              [
+                35.697181445043675,
+                31.130936268835185
+              ],
+              [
+                35.69718140285277,
+                31.130935814431883
+              ],
+              [
+                35.69718135961337,
+                31.130935360032584
+              ],
+              [
+                35.69718131741781,
+                31.13093490472738
+              ],
+              [
+                35.69718127417842,
+                31.1309344503281
+              ],
+              [
+                35.697181229890546,
+                31.130933995932804
+              ],
+              [
+                35.69718118665116,
+                31.130933541533512
+              ],
+              [
+                35.69718114131013,
+                31.130933086240343
+              ],
+              [
+                35.69718109702227,
+                31.13093263184504
+              ],
+              [
+                35.69718105168592,
+                31.130932177453754
+              ],
+              [
+                35.69718100530108,
+                31.13093172306648
+              ],
+              [
+                35.69718095891624,
+                31.13093126867921
+              ],
+              [
+                35.69718091253142,
+                31.130930814291943
+              ],
+              [
+                35.69718086509809,
+                31.13093035990869
+              ],
+              [
+                35.69718081766478,
+                31.130929905525424
+              ],
+              [
+                35.69718077023147,
+                31.130929451142173
+              ],
+              [
+                35.697180721749675,
+                31.130928996762908
+              ],
+              [
+                35.69718067326789,
+                31.130928542383664
+              ],
+              [
+                35.697180623737616,
+                31.130928088008424
+              ],
+              [
+                35.697180574211984,
+                31.130927634535066
+              ],
+              [
+                35.69718052363324,
+                31.130927180163834
+              ],
+              [
+                35.697180473054495,
+                31.13092672579259
+              ],
+              [
+                35.697180422480365,
+                31.13092627232324
+              ],
+              [
+                35.69718037085315,
+                31.13092581795603
+              ],
+              [
+                35.697180319225915,
+                31.1309253635888
+              ],
+              [
+                35.69718026655485,
+                31.130924910127465
+              ],
+              [
+                35.697180213879136,
+                31.13092445576424
+              ],
+              [
+                35.69718016120808,
+                31.130924002302937
+              ],
+              [
+                35.69718010748389,
+                31.130923547943716
+              ],
+              [
+                35.69718005376435,
+                31.1309230944864
+              ],
+              [
+                35.69718000004481,
+                31.130922641029095
+              ],
+              [
+                35.697179945272126,
+                31.13092218667388
+              ],
+              [
+                35.697179889455626,
+                31.1309217332246
+              ],
+              [
+                35.697179833639126,
+                31.13092127977529
+              ],
+              [
+                35.69717977782263,
+                31.13092082632599
+              ],
+              [
+                35.69717971436854,
+                31.130920315183392
+              ],
+              [
+                35.69721023273039,
+                31.130886350572734
+              ]
+            ]
+          ],
+          "type": "Polygon"
+        },
+        "properties": {
+          "area": 1098.29487061,
+          "block_id": 2,
+          "block_name": "سدور بروك",
+          "department_id": 27,
+          "department_name": "اراضي الكرك",
+          "district_id": 6,
+          "district_name": "الكرك",
+          "dls_key": "050700200000359",
+          "perimeter": 132.91765689131898,
+          "plot_id": 359,
+          "prices": [
+            [
+              "سكني",
+              "أ",
+              "مميز",
+              10
+            ],
+            [
+              "سكني",
+              "أ",
+              "جيد",
+              7
+            ],
+            [
+              "سكني",
+              "أ",
+              "ضعيف",
+              6
+            ],
+            [
+              "سكني",
+              "ب",
+              "جيد",
+              8
+            ],
+            [
+              "سكني",
+              "ج",
+              "جيد",
+              10
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ميري",
+              "جيد",
+              2
+            ],
+            [
+              "تجاري",
+              "مركزي",
+              "مميز",
+              30
+            ],
+            [
+              "تجاري",
+              "مركزي",
+              "جيد",
+              30
+            ],
+            [
+              "تجاري",
+              "تجاري طولي",
+              "مميز",
+              3
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ميري",
+              "مميز",
+              2
+            ],
+            [
+              "تجاري",
+              "معارض",
+              "مميز",
+              3
+            ]
+          ],
+          "type": "plot",
+          "village_id": 507,
+          "village_name": "العدنانيه"
+        }
+      }
+    },
+    {
+      "id": 55209,
+      "caseId": 16045711,
+      "category": "أرض/ مجمع",
+      "header": "رقم المزاد :(55209)/ 21-11-2772-2026-سجل عام أرض/ مجمع - 2026/11/05 تنفيذ المفرق",
+      "court": "تنفيذ المفرق",
+      "caseNumber": "ا 21-11-2772-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان 30 يوم",
+      "announcementSerial": 1,
+      "announcementStart": "05/11/2026 00:00:00",
+      "announcementEnd": "06/12/2026 15:00:00",
+      "startingAmount": "9038",
+      "estimatedValue": "18076",
+      "currentAmount": "0",
+      "minIncrement": "50 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21250",
+      "publishedAt": "04/11/2026",
+      "endDate": "2026-12-06 15:00:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=55209",
+      "details": {
+        "المحافظة": "محافظة المفرق",
+        "المديرية": "اراضي المفرق",
+        "القرية": "ثغرة الجب",
+        "الحوض": "001/العلم",
+        "الحي": "جدول الأحياء",
+        "رقم القطعة": "1917",
+        "نوع القطعة": "ملك",
+        "مساحة القطعة": "9038",
+        "المحكمة / الدائرة": "تنفيذ المفرق",
+        "رقم الدعوى": "ا 21-11-2772-2026-سجل عام",
+        "الإعلان": "اعلان 30 يوم",
+        "تاريخ بداية الاعلان": "05/11/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "06/12/2026 15:00:00",
+        "القيمة الابتدائية للمزاد": "9038 دينار اردني",
+        "القيمة التقديرية": "18076 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "50 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21250",
+        "تاريخ النشر": "04/11/2026"
+      },
+      "firstSeenAt": "2026-11-29T21:57:13Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
+      "aradiPlot": {
+        "status": "ok",
+        "village": 453,
+        "block": 1,
+        "plot": 1917,
+        "geometry": {
+          "coordinates": [
+            [
+              [
+                36.25812890751094,
+                32.280477283721595
+              ],
+              [
+                36.256613199098595,
+                32.279184265989876
+              ],
+              [
+                36.25640433961588,
+                32.27939232833612
+              ],
+              [
+                36.25757909791936,
+                32.280795107189725
+              ],
+              [
+                36.25812890751094,
+                32.280477283721595
+              ]
+            ]
+          ],
+          "type": "Polygon"
+        },
+        "properties": {
+          "area": 9037.864620865,
+          "block_id": 1,
+          "block_name": "العلم",
+          "department_id": 25,
+          "department_name": "اراضي المفرق",
+          "district_id": 5,
+          "district_name": "المفرق",
+          "dls_key": "045300100001917",
+          "perimeter": 486.272176101014,
+          "plot_id": 1917,
+          "prices": [
+            [
+              "سكني",
+              "أ",
+              "ضعيف",
+              5
+            ],
+            [
+              "سكني",
+              "ب",
+              "جيد",
+              5
+            ],
+            [
+              "سكني",
+              "ج",
+              "جيد",
+              5
+            ],
+            [
+              "سكني",
+              "د",
+              "مميز",
+              5
+            ],
+            [
+              "سكني",
+              "شعبي",
+              "جيد",
+              5
+            ],
+            [
+              "تجاري",
+              "معارض",
+              "مميز",
+              10
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ميري",
+              "ضعيف",
+              2
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ملك",
+              "جيد",
+              3
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ملك",
+              "ضعيف",
+              2.5
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ملك",
+              "مشاع",
+              2.5
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ميري",
+              "مميز",
+              6
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ميري",
+              "جيد",
+              2
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ملك",
+              "مميز",
+              6
+            ]
+          ],
+          "type": "plot",
+          "village_id": 453,
+          "village_name": "ثغرة الجب"
+        }
+      }
+    },
+    {
+      "id": 55548,
+      "caseId": 6986947,
+      "category": "شقة/ مكتب",
+      "header": "رقم المزاد :(55548)/ 1-11-3497-2016-سجل عام شقة/ مكتب - 2026/11/04 تنفيذ عمان / قسم شمال عمان",
+      "court": "تنفيذ عمان / قسم شمال عمان",
+      "caseNumber": "ا 1-11-3497-2016-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان 30 يوم",
+      "announcementSerial": 1,
+      "announcementStart": "04/11/2026 00:00:00",
+      "announcementEnd": "03/12/2026 15:00:00",
+      "startingAmount": "130000",
+      "estimatedValue": "260000",
+      "currentAmount": "0",
+      "minIncrement": "500 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "20342",
+      "publishedAt": "03/11/2026",
+      "endDate": "2026-12-03 15:00:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=55548",
+      "details": {
+        "رقم الشقة": "131",
+        "رقم المبنى": "0",
+        "إسم الشارع": "",
+        "المحافظة": "محافظة العاصمة",
+        "المديرية": "اراضي شمال عمان",
+        "القرية": "تلاع العلي",
+        "الحوض": "008/الشمساني",
+        "الحي": "جدول الأحياء",
+        "رقم القطعة": "538",
+        "مساحة الشقة": "",
+        "العنوان": "",
+        "المحكمة / الدائرة": "تنفيذ عمان / قسم شمال عمان",
+        "رقم الدعوى": "ا 1-11-3497-2016-سجل عام",
+        "الإعلان": "اعلان 30 يوم",
+        "تاريخ بداية الاعلان": "04/11/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "03/12/2026 15:00:00",
+        "القيمة الابتدائية للمزاد": "130000 دينار اردني",
+        "القيمة التقديرية": "260000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "500 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "20342",
+        "تاريخ النشر": "03/11/2026"
+      },
+      "firstSeenAt": "2026-11-29T21:57:13Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
+      "aradiPlot": {
+        "status": "ok",
+        "village": 119,
+        "block": 8,
+        "plot": 538,
+        "geometry": {
+          "coordinates": [
+            [
+              [
+                35.88809572444914,
+                31.97451431940164
+              ],
+              [
+                35.88853369057908,
+                31.974434961258414
+              ],
+              [
+                35.88847113131577,
+                31.97423639398281
+              ],
+              [
+                35.88847104142071,
+                31.974236113111022
+              ],
+              [
+                35.88847098294804,
+                31.974235932167797
+              ],
+              [
+                35.88847092341744,
+                31.974235751230232
+              ],
+              [
+                35.88847086388684,
+                31.974235570292713
+              ],
+              [
+                35.888470803304976,
+                31.97423539026262
+              ],
+              [
+                35.88847074165848,
+                31.974235209336474
+              ],
+              [
+                35.88847067896073,
+                31.97423502931777
+              ],
+              [
+                35.88847061626299,
+                31.974234849299084
+              ],
+              [
+                35.8884705525073,
+                31.974234669286094
+              ],
+              [
+                35.88847048770034,
+                31.974234490180542
+              ],
+              [
+                35.88847042288671,
+                31.97423431017324
+              ],
+              [
+                35.888470357021816,
+                31.97423413107338
+              ],
+              [
+                35.88847029009899,
+                31.974233951979222
+              ],
+              [
+                35.88847022317614,
+                31.974233772885075
+              ],
+              [
+                35.88847015520206,
+                31.974233594698354
+              ],
+              [
+                35.88847008616334,
+                31.974233415615608
+              ],
+              [
+                35.88847001607334,
+                31.9742332374403
+              ],
+              [
+                35.88846994598337,
+                31.974233059264982
+              ],
+              [
+                35.88846987590008,
+                31.97423288199142
+              ],
+              [
+                35.8884698036942,
+                31.974232703827496
+              ],
+              [
+                35.88846973149502,
+                31.974232526565324
+              ],
+              [
+                35.888469658237895,
+                31.97423234930885
+              ],
+              [
+                35.88846958498075,
+                31.97423217205237
+              ],
+              [
+                35.88846951067239,
+                31.974231995703356
+              ],
+              [
+                35.88846943530606,
+                31.97423181936003
+              ],
+              [
+                35.88846935888179,
+                31.974231643022378
+              ],
+              [
+                35.888469282457514,
+                31.97423146668475
+              ],
+              [
+                35.888469204975294,
+                31.9742312903528
+              ],
+              [
+                35.88846912749977,
+                31.97423111492266
+              ],
+              [
+                35.88846904896631,
+                31.97423093949816
+              ],
+              [
+                35.88846896937488,
+                31.974230764079355
+              ],
+              [
+                35.88846888872552,
+                31.974230588666277
+              ],
+              [
+                35.88846880808287,
+                31.974230414154952
+              ],
+              [
+                35.888468726382236,
+                31.974230239649298
+              ],
+              [
+                35.888468644681616,
+                31.97423006514363
+              ],
+              [
+                35.888468561929734,
+                31.97422989154544
+              ],
+              [
+                35.88846847811992,
+                31.974229717952944
+              ],
+              [
+                35.888468394310095,
+                31.974229544360433
+              ],
+              [
+                35.88846830838441,
+                31.974229370779334
+              ],
+              [
+                35.88846822352331,
+                31.974229198094278
+              ],
+              [
+                35.888468136539686,
+                31.974229024518884
+              ],
+              [
+                35.88846804956271,
+                31.974228851845197
+              ],
+              [
+                35.88846796153449,
+                31.974228680078998
+              ],
+              [
+                35.88846787350627,
+                31.97422850831276
+              ],
+              [
+                35.888467784420115,
+                31.974228336552258
+              ],
+              [
+                35.88846769427601,
+                31.974228164797427
+              ],
+              [
+                35.88846760413189,
+                31.97422799304262
+              ],
+              [
+                35.888467512936536,
+                31.974227822195253
+              ],
+              [
+                35.88846742068321,
+                31.974227651353544
+              ],
+              [
+                35.88846732843659,
+                31.97422748141364
+              ],
+              [
+                35.88846723512533,
+                31.974227310577664
+              ],
+              [
+                35.88846714076284,
+                31.974227140649127
+              ],
+              [
+                35.888467046407,
+                31.97422697162234
+              ],
+              [
+                35.888466950986555,
+                31.97422680169951
+              ],
+              [
+                35.88846685557278,
+                31.974226632678405
+              ],
+              [
+                35.88846675804312,
+                31.97422646366871
+              ],
+              [
+                35.88846666052017,
+                31.974226295560786
+              ],
+              [
+                35.88846656299719,
+                31.974226127452834
+              ],
+              [
+                35.888466464416275,
+                31.974225959350605
+              ],
+              [
+                35.88846636477742,
+                31.974225791254046
+              ],
+              [
+                35.88846626514526,
+                31.97422562405924
+              ],
+              [
+                35.88846616445514,
+                31.974225456870137
+              ],
+              [
+                35.888466062713775,
+                31.974225290588475
+              ],
+              [
+                35.88846596096572,
+                31.97422512340506
+              ],
+              [
+                35.88846585817308,
+                31.97422495803084
+              ],
+              [
+                35.88846575431584,
+                31.974224791760598
+              ],
+              [
+                35.88846565046525,
+                31.974224626392083
+              ],
+              [
+                35.888465545556734,
+                31.974224461029255
+              ],
+              [
+                35.888465440648226,
+                31.97422429566643
+              ],
+              [
+                35.88846533468845,
+                31.974224131211052
+              ],
+              [
+                35.88846522767073,
+                31.974223966761382
+              ],
+              [
+                35.888465120653,
+                31.97422380231172
+              ],
+              [
+                35.88846501258403,
+                31.974223638769473
+              ],
+              [
+                35.88846490345713,
+                31.974223475232943
+              ],
+              [
+                35.8884647943369,
+                31.974223312598152
+              ],
+              [
+                35.88846468415871,
+                31.974223149969088
+              ],
+              [
+                35.88846457398055,
+                31.974222987339974
+              ],
+              [
+                35.888464462744416,
+                31.974222824716612
+              ],
+              [
+                35.88846435045705,
+                31.974222663000642
+              ],
+              [
+                35.88846423817635,
+                31.97422250218644
+              ],
+              [
+                35.88846412483103,
+                31.974222340476228
+              ],
+              [
+                35.88846401043445,
+                31.9742221796734
+              ],
+              [
+                35.88846389603788,
+                31.9742220188706
+              ],
+              [
+                35.88846378059004,
+                31.97422185897526
+              ],
+              [
+                35.888463665142204,
+                31.974221699079877
+              ],
+              [
+                35.88846354864311,
+                31.974221540091975
+              ],
+              [
+                35.888463432137335,
+                31.974221380202316
+              ],
+              [
+                35.88846331352904,
+                31.974221222127554
+              ],
+              [
+                35.88846319597201,
+                31.974221063145333
+              ],
+              [
+                35.88846307630577,
+                31.97422090507626
+              ],
+              [
+                35.88846295664621,
+                31.974220747908937
+              ],
+              [
+                35.88846283697998,
+                31.97422058983986
+              ],
+              [
+                35.888462716262474,
+                31.974220432678248
+              ],
+              [
+                35.88846259449373,
+                31.974220276424045
+              ],
+              [
+                35.88846247166703,
+                31.974220120175563
+              ],
+              [
+                35.88846234884033,
+                31.97421996392708
+              ],
+              [
+                35.888462226020316,
+                31.974219808580337
+              ],
+              [
+                35.88846210214237,
+                31.97421965323931
+              ],
+              [
+                35.888461977206475,
+                31.97421949790397
+              ],
+              [
+                35.88846185227727,
+                31.974219343470363
+              ],
+              [
+                35.88846172629011,
+                31.97421918904245
+              ],
+              [
+                35.88846159925169,
+                31.97421903552201
+              ],
+              [
+                35.88846147221329,
+                31.974218882001548
+              ],
+              [
+                35.88846134518156,
+                31.974218729382855
+              ],
+              [
+                35.888461216027245,
+                31.97421857587379
+              ],
+              [
+                35.888461086886316,
+                31.97421842416823
+              ],
+              [
+                35.8884609577454,
+                31.974218272462668
+              ],
+              [
+                35.88846082754654,
+                31.9742181207628
+              ],
+              [
+                35.88846069628972,
+                31.974217969068636
+              ],
+              [
+                35.88846056503959,
+                31.974217818276216
+              ],
+              [
+                35.88846043379614,
+                31.974217668385524
+              ],
+              [
+                35.88846030043012,
+                31.974217517604508
+              ],
+              [
+                35.888460167077476,
+                31.97421736862699
+              ],
+              [
+                35.88846003371815,
+                31.97421721874769
+              ],
+              [
+                35.88845989930756,
+                31.974217069775857
+              ],
+              [
+                35.88845976384572,
+                31.974216921711484
+              ],
+              [
+                35.88845962838388,
+                31.974216773647072
+              ],
+              [
+                35.88845949292203,
+                31.974216625582688
+              ],
+              [
+                35.88845935535098,
+                31.97421647843145
+              ],
+              [
+                35.88845921778661,
+                31.97421633218194
+              ],
+              [
+                35.88845908021558,
+                31.974216185030695
+              ],
+              [
+                35.88845894159327,
+                31.97421603878689
+              ],
+              [
+                35.88845880297764,
+                31.974215893444853
+              ],
+              [
+                35.88845866330409,
+                31.97421574810847
+              ],
+              [
+                35.88845852257927,
+                31.974215603679546
+              ],
+              [
+                35.88845838185445,
+                31.97421545925063
+              ],
+              [
+                35.888458240071685,
+                31.97421531482742
+              ],
+              [
+                35.88845809829561,
+                31.974215171305957
+              ],
+              [
+                35.8884579554616,
+                31.9742150277902
+              ],
+              [
+                35.88845781263426,
+                31.974214885176156
+              ],
+              [
+                35.88845766874897,
+                31.974214742567828
+              ],
+              [
+                35.888457523812434,
+                31.97421460086694
+              ],
+              [
+                35.88845737887592,
+                31.974214459166067
+              ],
+              [
+                35.88845723394607,
+                31.97421431836691
+              ],
+              [
+                35.88845708795827,
+                31.974214177573483
+              ],
+              [
+                35.88845694091253,
+                31.97421403678574
+              ],
+              [
+                35.88845679388017,
+                31.974213897801487
+              ],
+              [
+                35.88845664684111,
+                31.974213757915482
+              ],
+              [
+                35.88845649769286,
+                31.974213618942645
+              ],
+              [
+                35.888456349609235,
+                31.974213480865824
+              ],
+              [
+                35.888456199403045,
+                31.974213341898682
+              ],
+              [
+                35.88845605026816,
+                31.974213204729317
+              ],
+              [
+                35.88845589901738,
+                31.974213067571355
+              ],
+              [
+                35.888455748824576,
+                31.97421293040769
+              ],
+              [
+                35.88845559652254,
+                31.974212794157186
+              ],
+              [
+                35.8884554442272,
+                31.974212658808415
+              ],
+              [
+                35.88845529192518,
+                31.9742125225579
+              ],
+              [
+                35.888455138578585,
+                31.97421238811656
+              ],
+              [
+                35.88845498523199,
+                31.974212253675205
+              ],
+              [
+                35.88845483082744,
+                31.97421211923959
+              ],
+              [
+                35.88845467537165,
+                31.974211985711392
+              ],
+              [
+                35.88845451991585,
+                31.974211852183213
+              ],
+              [
+                35.88845436446674,
+                31.974211719556777
+              ],
+              [
+                35.88845420795969,
+                31.974211586936047
+              ],
+              [
+                35.888454051459306,
+                31.97421145521702
+              ],
+              [
+                35.88845389390769,
+                31.974211324405477
+              ],
+              [
+                35.88845373529142,
+                31.974211192697872
+              ],
+              [
+                35.88845357668854,
+                31.97421106279376
+              ],
+              [
+                35.88845341808566,
+                31.974210932889648
+              ],
+              [
+                35.888453258424825,
+                31.974210802991237
+              ],
+              [
+                35.888453097712734,
+                31.974210674000275
+              ],
+              [
+                35.88845293700066,
+                31.97421054500931
+              ],
+              [
+                35.888452776295246,
+                31.974210416920073
+              ],
+              [
+                35.8884526145386,
+                31.974210289738316
+              ],
+              [
+                35.888452452781934,
+                31.97421016255655
+              ],
+              [
+                35.88845228996733,
+                31.97421003538046
+              ],
+              [
+                35.88845212610147,
+                31.974209909111835
+              ],
+              [
+                35.88845196330024,
+                31.974209783739234
+              ],
+              [
+                35.88845179838313,
+                31.974209658378047
+              ],
+              [
+                35.888451633466005,
+                31.974209533016847
+              ],
+              [
+                35.88845146856225,
+                31.974209409459167
+              ],
+              [
+                35.888451302593886,
+                31.9742092850054
+              ],
+              [
+                35.8884511366322,
+                31.974209161453427
+              ],
+              [
+                35.8884509706772,
+                31.974209038803146
+              ],
+              [
+                35.8884508026063,
+                31.974208916164297
+              ],
+              [
+                35.888450635600044,
+                31.974208794421486
+              ],
+              [
+                35.88845046754252,
+                31.97420867358611
+              ],
+              [
+                35.88845029842706,
+                31.974208552756465
+              ],
+              [
+                35.888450129311614,
+                31.97420843192678
+              ],
+              [
+                35.88844996020283,
+                31.974208311998865
+              ],
+              [
+                35.888449790036084,
+                31.97420819207663
+              ],
+              [
+                35.8884496188248,
+                31.974208073963595
+              ],
+              [
+                35.888449447606824,
+                31.974207954948824
+              ],
+              [
+                35.88844927639553,
+                31.974207836835777
+              ],
+              [
+                35.88844910413299,
+                31.974207719630204
+              ],
+              [
+                35.88844893187042,
+                31.97420760242461
+              ],
+              [
+                35.88844875855661,
+                31.974207486126456
+              ],
+              [
+                35.888448585249506,
+                31.97420737073006
+              ],
+              [
+                35.88844841194238,
+                31.974207255333674
+              ],
+              [
+                35.88844823757731,
+                31.974207139942944
+              ],
+              [
+                35.888448062160975,
+                31.974207025459695
+              ],
+              [
+                35.888447887809285,
+                31.974206911872475
+              ],
+              [
+                35.88844771134171,
+                31.974206798296684
+              ],
+              [
+                35.88844753593876,
+                31.974206685616924
+              ],
+              [
+                35.8884473584199,
+                31.974206572948546
+              ],
+              [
+                35.8884471819657,
+                31.974206461176202
+              ],
+              [
+                35.888447004453546,
+                31.97420634940961
+              ],
+              [
+                35.888446825890135,
+                31.974206238550416
+              ],
+              [
+                35.888446648391344,
+                31.974206128587287
+              ],
+              [
+                35.88844646877668,
+                31.97420601863553
+              ],
+              [
+                35.88844629022665,
+                31.97420590957987
+              ],
+              [
+                35.88844611061865,
+                31.974205800529877
+              ],
+              [
+                35.88844592995942,
+                31.97420569238733
+              ],
+              [
+                35.888445749306854,
+                31.974205585146503
+              ],
+              [
+                35.888445568654305,
+                31.974205477905727
+              ],
+              [
+                35.88844538695049,
+                31.97420537157236
+              ],
+              [
+                35.888445205246676,
+                31.974205265238993
+              ],
+              [
+                35.888445022491595,
+                31.974205159813103
+              ],
+              [
+                35.88844483973652,
+                31.974205054387173
+              ],
+              [
+                35.88844465698814,
+                31.974204949863
+              ],
+              [
+                35.88844447318851,
+                31.97420484624628
+              ],
+              [
+                35.88844428938884,
+                31.974204742629567
+              ],
+              [
+                35.888444104537946,
+                31.97420463992027
+              ],
+              [
+                35.888443919687035,
+                31.974204537210994
+              ],
+              [
+                35.88844373484281,
+                31.974204435403486
+              ],
+              [
+                35.88844354894734,
+                31.974204334503366
+              ],
+              [
+                35.88844336305187,
+                31.974204233603317
+              ],
+              [
+                35.888443177163076,
+                31.974204133604964
+              ],
+              [
+                35.888442990216355,
+                31.97420403361231
+              ],
+              [
+                35.88844280327629,
+                31.97420393452141
+              ],
+              [
+                35.888442615285,
+                31.974203836337953
+              ],
+              [
+                35.88844242729369,
+                31.974203738154483
+              ],
+              [
+                35.88844223825112,
+                31.97420364087847
+              ],
+              [
+                35.888442050266505,
+                31.97420354359677
+              ],
+              [
+                35.888441861230625,
+                31.974203447222518
+              ],
+              [
+                35.8884416711435,
+                31.974203351755683
+              ],
+              [
+                35.88844148105634,
+                31.97420325628886
+              ],
+              [
+                35.8884412909759,
+                31.97420316172379
+              ],
+              [
+                35.88844109983751,
+                31.974203067164414
+              ],
+              [
+                35.888440908705796,
+                31.974202973506756
+              ],
+              [
+                35.88844071758078,
+                31.974202880750894
+              ],
+              [
+                35.88844052539781,
+                31.974202788000706
+              ],
+              [
+                35.888440333221524,
+                31.97420269615226
+              ],
+              [
+                35.88844014105194,
+                31.974202605205566
+              ],
+              [
+                35.88843994782438,
+                31.974202514264555
+              ],
+              [
+                35.88843975460354,
+                31.974202424225293
+              ],
+              [
+                35.88843956138268,
+                31.97420233418606
+              ],
+              [
+                35.88843936711056,
+                31.974202245054247
+              ],
+              [
+                35.888439172845146,
+                31.97420215682419
+              ],
+              [
+                35.88843897752176,
+                31.974202068599826
+              ],
+              [
+                35.888438783263034,
+                31.974201981271502
+              ],
+              [
+                35.888438586895084,
+                31.97420189485634
+              ],
+              [
+                35.888438391585076,
+                31.97420180843545
+              ],
+              [
+                35.88843819522383,
+                31.974201722921997
+              ],
+              [
+                35.88843799886257,
+                31.974201637408594
+              ],
+              [
+                35.88843780250801,
+                31.974201552796902
+              ],
+              [
+                35.88843760510217,
+                31.974201469092655
+              ],
+              [
+                35.88843740769632,
+                31.974201385388426
+              ],
+              [
+                35.888437209239235,
+                31.974201302591627
+              ],
+              [
+                35.88843701184679,
+                31.974201220690876
+              ],
+              [
+                35.888436813396375,
+                31.974201138795824
+              ],
+              [
+                35.888436613894726,
+                31.974201057808212
+              ],
+              [
+                35.88843641545769,
+                31.97420097771664
+              ],
+              [
+                35.8884362159627,
+                31.974200897630798
+              ],
+              [
+                35.88843601541648,
+                31.974200818452392
+              ],
+              [
+                35.88843581592819,
+                31.97420073926825
+              ],
+              [
+                35.88843561538864,
+                31.97420066099159
+              ],
+              [
+                35.88843541485578,
+                31.974200583616675
+              ],
+              [
+                35.88843521326496,
+                31.974200506247445
+              ],
+              [
+                35.88843501274547,
+                31.97420043067598
+              ],
+              [
+                35.88843481116133,
+                31.974200354208516
+              ],
+              [
+                35.88843460853265,
+                31.97420027955021
+              ],
+              [
+                35.888434406961906,
+                31.974200204886245
+              ],
+              [
+                35.888434204333215,
+                31.97420013022794
+              ],
+              [
+                35.88843400065994,
+                31.97420005737884
+              ],
+              [
+                35.888433798044616,
+                31.974199984524038
+              ],
+              [
+                35.88843359437135,
+                31.97419991167494
+              ],
+              [
+                35.88843339071144,
+                31.974199840629314
+              ],
+              [
+                35.88843318704487,
+                31.974199768681967
+              ],
+              [
+                35.8884329823337,
+                31.97419969854379
+              ],
+              [
+                35.88843277762255,
+                31.97419962840561
+              ],
+              [
+                35.88843257291808,
+                31.974199559169193
+              ],
+              [
+                35.88843236822029,
+                31.974199490834522
+              ],
+              [
+                35.888432162464575,
+                31.974199422505542
+              ],
+              [
+                35.88843195671552,
+                31.974199355078305
+              ],
+              [
+                35.88843175097316,
+                31.974199288552835
+              ],
+              [
+                35.8884315452308,
+                31.974199222027348
+              ],
+              [
+                35.8884313384372,
+                31.974199156409274
+              ],
+              [
+                35.888431131643564,
+                31.974199090791245
+              ],
+              [
+                35.88843092486332,
+                31.974199026976684
+              ],
+              [
+                35.888430717018444,
+                31.974198962266097
+              ],
+              [
+                35.88843051024489,
+                31.974198899353297
+              ],
+              [
+                35.88843030241338,
+                31.974198836446174
+              ],
+              [
+                35.88843009353062,
+                31.974198774446513
+              ],
+              [
+                35.88842988571248,
+                31.974198713342886
+              ],
+              [
+                35.88842967683641,
+                31.97419865224496
+              ],
+              [
+                35.888429467967,
+                31.9741985920488
+              ],
+              [
+                35.888429259104306,
+                31.974198532754365
+              ],
+              [
+                35.88842905024159,
+                31.97419847345995
+              ],
+              [
+                35.888428840327634,
+                31.97419841507295
+              ],
+              [
+                35.888428631471605,
+                31.974198356680276
+              ],
+              [
+                35.888428421571014,
+                31.974198300096795
+              ],
+              [
+                35.888428210612474,
+                31.974198243518984
+              ],
+              [
+                35.88842800071187,
+                31.974198186935485
+              ],
+              [
+                35.888427789766695,
+                31.974198132161174
+              ],
+              [
+                35.88842757882153,
+                31.9741980773869
+              ],
+              [
+                35.88842736788305,
+                31.974198023514315
+              ],
+              [
+                35.88842715694455,
+                31.97419796964175
+              ],
+              [
+                35.88842694495482,
+                31.974197916676655
+              ],
+              [
+                35.88842673402971,
+                31.974197864607596
+              ],
+              [
+                35.88842652204664,
+                31.97419781254421
+              ],
+              [
+                35.88842631007028,
+                31.974197761382584
+              ],
+              [
+                35.888426097042654,
+                31.974197711128415
+              ],
+              [
+                35.88842588507963,
+                31.974197661770273
+              ],
+              [
+                35.88842567205869,
+                31.974197612417846
+              ],
+              [
+                35.88842545904442,
+                31.974197563967167
+              ],
+              [
+                35.88842524603018,
+                31.974197515516487
+              ],
+              [
+                35.88842503302257,
+                31.974197467967524
+              ],
+              [
+                35.88842482002169,
+                31.974197421320326
+              ],
+              [
+                35.88842460596954,
+                31.974197375580577
+              ],
+              [
+                35.888424391917376,
+                31.97419732984081
+              ],
+              [
+                35.88842417787193,
+                31.97419728500281
+              ],
+              [
+                35.88842396383314,
+                31.974197241066555
+              ],
+              [
+                35.88842374979437,
+                31.97419719713029
+              ],
+              [
+                35.888423534704344,
+                31.974197154101468
+              ],
+              [
+                35.888423320678925,
+                31.974197111968692
+              ],
+              [
+                35.888423105602236,
+                31.974197070743372
+              ],
+              [
+                35.88842289052557,
+                31.974197029518034
+              ],
+              [
+                35.8884226754556,
+                31.974196989194454
+              ],
+              [
+                35.888422459327664,
+                31.97419694887658
+              ],
+              [
+                35.88842224426436,
+                31.974196909454744
+              ],
+              [
+                35.88842202814981,
+                31.974196870940343
+              ],
+              [
+                35.88842181204194,
+                31.974196833327696
+              ],
+              [
+                35.888421596992,
+                31.974196795709368
+              ],
+              [
+                35.88842137983287,
+                31.974196759004137
+              ],
+              [
+                35.88842116373837,
+                31.97419672319499
+              ],
+              [
+                35.888420947650545,
+                31.974196688287577
+              ],
+              [
+                35.888420731562725,
+                31.97419665338017
+              ],
+              [
+                35.88842051442364,
+                31.97419661938019
+              ],
+              [
+                35.88842029728458,
+                31.97419658538024
+              ],
+              [
+                35.88842008015219,
+                31.974196552282006
+              ],
+              [
+                35.888419863026485,
+                31.974196520085545
+              ],
+              [
+                35.888419645907454,
+                31.974196488790813
+              ],
+              [
+                35.88841942878843,
+                31.97419645749609
+              ],
+              [
+                35.8884192116761,
+                31.97419642710309
+              ],
+              [
+                35.88841899351249,
+                31.974196397617554
+              ],
+              [
+                35.88841877640685,
+                31.974196368126314
+              ],
+              [
+                35.888418558256596,
+                31.974196340444262
+              ],
+              [
+                35.88841834009969,
+                31.974196311860474
+              ],
+              [
+                35.888418121956164,
+                31.97419628508017
+              ],
+              [
+                35.88841790381261,
+                31.974196258299877
+              ],
+              [
+                35.888417685675755,
+                31.974196232421303
+              ],
+              [
+                35.88841746754558,
+                31.97419620744449
+              ],
+              [
+                35.888417248357456,
+                31.97419618247338
+              ],
+              [
+                35.888417030233974,
+                31.97419615839831
+              ],
+              [
+                35.88841681105923,
+                31.974196135230695
+              ],
+              [
+                35.888416592949106,
+                31.97419611295912
+              ],
+              [
+                35.888416373781055,
+                31.974196090693233
+              ],
+              [
+                35.88841615461966,
+                31.974196069329086
+              ],
+              [
+                35.88841593545829,
+                31.974196047964963
+              ],
+              [
+                35.888415716310284,
+                31.974196028404315
+              ],
+              [
+                35.888415497162285,
+                31.974196008843688
+              ],
+              [
+                35.888415278014264,
+                31.974195989283047
+              ],
+              [
+                35.88841505887962,
+                31.974195971525898
+              ],
+              [
+                35.88841483974498,
+                31.974195953768746
+              ],
+              [
+                35.888414619559086,
+                31.97419593691903
+              ],
+              [
+                35.88841440043113,
+                31.97419592006361
+              ],
+              [
+                35.8884141802586,
+                31.974195905017424
+              ],
+              [
+                35.888413961144025,
+                31.9741958899655
+              ],
+              [
+                35.88841374097148,
+                31.974195874919296
+              ],
+              [
+                35.88841352187027,
+                31.974195861670868
+              ],
+              [
+                35.8884133017111,
+                31.974195848428145
+              ],
+              [
+                35.88841308155864,
+                31.974195836087155
+              ],
+              [
+                35.88841286140617,
+                31.97419582374619
+              ],
+              [
+                35.888412642318315,
+                31.974195812301268
+              ],
+              [
+                35.88841242217921,
+                31.974195801763766
+              ],
+              [
+                35.88841220204679,
+                31.974195792128015
+              ],
+              [
+                35.888411981921045,
+                31.974195783394027
+              ],
+              [
+                35.88841176179531,
+                31.974195774660025
+              ],
+              [
+                35.88841154166957,
+                31.97419576592603
+              ],
+              [
+                35.88841132049926,
+                31.97419575900121
+              ],
+              [
+                35.88841110038689,
+                31.974195752070727
+              ],
+              [
+                35.8884108802812,
+                31.97419574604198
+              ],
+              [
+                35.8884106601822,
+                31.974195740914933
+              ],
+              [
+                35.888410440083206,
+                31.97419573578794
+              ],
+              [
+                35.88841021999088,
+                31.974195731562656
+              ],
+              [
+                35.888409998847315,
+                31.974195728244847
+              ],
+              [
+                35.88840977876837,
+                31.974195725823055
+              ],
+              [
+                35.88840955868943,
+                31.97419572340129
+              ],
+              [
+                35.88840933755922,
+                31.974195721886964
+              ],
+              [
+                35.88840911748696,
+                31.974195720366907
+              ],
+              [
+                35.888408897428064,
+                31.97419572065038
+              ],
+              [
+                35.88840867736918,
+                31.974195720933835
+              ],
+              [
+                35.88840845625902,
+                31.974195722124737
+              ],
+              [
+                35.888408236206814,
+                31.97419572330994
+              ],
+              [
+                35.88840801616129,
+                31.974195725396896
+              ],
+              [
+                35.8884077950645,
+                31.974195728391283
+              ],
+              [
+                35.88840757503235,
+                31.974195732281718
+              ],
+              [
+                35.8884073550002,
+                31.974195736172167
+              ],
+              [
+                35.88840713391679,
+                31.974195740970032
+              ],
+              [
+                35.888406913898,
+                31.974195746663995
+              ],
+              [
+                35.888406693879205,
+                31.974195752357893
+              ],
+              [
+                35.888406473873786,
+                31.974195759855338
+              ],
+              [
+                35.88840625281046,
+                31.974195767358477
+              ],
+              [
+                35.888406032805015,
+                31.97419577485588
+              ],
+              [
+                35.888405812812955,
+                31.974195784156795
+              ],
+              [
+                35.888405592820924,
+                31.974195793457714
+              ],
+              [
+                35.88840537282887,
+                31.974195802758636
+              ],
+              [
+                35.8884051528502,
+                31.97419581386304
+              ],
+              [
+                35.888404932871524,
+                31.974195824967445
+              ],
+              [
+                35.88840471289952,
+                31.974195836973593
+              ],
+              [
+                35.88840449293421,
+                31.974195849881493
+              ],
+              [
+                35.888404272968906,
+                31.974195862789387
+              ],
+              [
+                35.88840405301027,
+                31.974195876599016
+              ],
+              [
+                35.888403833058334,
+                31.97419589131043
+              ],
+              [
+                35.888403614164325,
+                31.974195906016096
+              ],
+              [
+                35.88840339421907,
+                31.974195921629246
+              ],
+              [
+                35.888403174280484,
+                31.97419593814411
+              ],
+              [
+                35.888402955406555,
+                31.974195955555047
+              ],
+              [
+                35.88840273547467,
+                31.974195972971657
+              ],
+              [
+                35.88840251660741,
+                31.974195991284343
+              ],
+              [
+                35.88840229668888,
+                31.97419601050446
+              ],
+              [
+                35.88840207782829,
+                31.97419602971889
+              ],
+              [
+                35.8884018589744,
+                31.974196049835047
+              ],
+              [
+                35.8884016401272,
+                31.97419607085295
+              ],
+              [
+                35.88840142128666,
+                31.97419609277259
+              ],
+              [
+                35.88840120244614,
+                31.974196114692262
+              ],
+              [
+                35.8884009836123,
+                31.974196137513644
+              ],
+              [
+                35.88840076477846,
+                31.974196160335058
+              ],
+              [
+                35.88840054595798,
+                31.974196184959958
+              ],
+              [
+                35.88840032713752,
+                31.97419620958485
+              ],
+              [
+                35.88840010938167,
+                31.974196235105783
+              ],
+              [
+                35.88839989056789,
+                31.974196260632432
+              ],
+              [
+                35.888399672818714,
+                31.974196287055108
+              ],
+              [
+                35.888399455076254,
+                31.97419631437954
+              ],
+              [
+                35.88839923628251,
+                31.974196342611407
+              ],
+              [
+                35.888399018546714,
+                31.97419637083761
+              ],
+              [
+                35.888398800817605,
+                31.974196399965493
+              ],
+              [
+                35.88839858309518,
+                31.97419642999515
+              ],
+              [
+                35.88839836643069,
+                31.974196460019122
+              ],
+              [
+                35.88839814872164,
+                31.97419649185229
+              ],
+              [
+                35.888397931005905,
+                31.974196522783693
+              ],
+              [
+                35.888397714361474,
+                31.97419655551291
+              ],
+              [
+                35.888397497717044,
+                31.974196588242116
+              ],
+              [
+                35.88839728002136,
+                31.974196621878765
+              ],
+              [
+                35.8883970633903,
+                31.974196656411454
+              ],
+              [
+                35.88839684675923,
+                31.97419669094416
+              ],
+              [
+                35.88839663119281,
+                31.97419672637289
+              ],
+              [
+                35.888396414575105,
+                31.974196762709088
+              ],
+              [
+                35.88839619795741,
+                31.974196799045266
+              ],
+              [
+                35.88839598240435,
+                31.9741968362775
+              ],
+              [
+                35.88839576685796,
+                31.9741968744115
+              ],
+              [
+                35.888395551318276,
+                31.974196913447223
+              ],
+              [
+                35.88839533577858,
+                31.97419695248294
+              ],
+              [
+                35.88839512024556,
+                31.974196992420396
+              ],
+              [
+                35.888394904719235,
+                31.974197033259607
+              ],
+              [
+                35.888394689192914,
+                31.97419707409883
+              ],
+              [
+                35.88839447473121,
+                31.974197115834123
+              ],
+              [
+                35.888394260276186,
+                31.974197158471117
+              ],
+              [
+                35.88839404582118,
+                31.974197201108133
+              ],
+              [
+                35.88839383137283,
+                31.97419724464688
+              ],
+              [
+                35.8883936169312,
+                31.974197289087396
+              ],
+              [
+                35.88839340249622,
+                31.97419733442964
+              ],
+              [
+                35.888393189119206,
+                31.974197379766192
+              ],
+              [
+                35.8879975451013,
+                31.974269248465607
+              ],
+              [
+                35.88809572444914,
+                31.97451431940164
+              ]
+            ]
+          ],
+          "type": "Polygon"
+        },
+        "properties": {
+          "area": 1227.5182425,
+          "block_id": 8,
+          "block_name": "الشمساني",
+          "department_id": 4,
+          "department_name": "اراضي شمال عمان",
+          "district_id": 1,
+          "district_name": "العاصمة",
+          "dls_key": "011900800000538",
+          "perimeter": 141.545184556548,
+          "plot_id": 538,
+          "prices": [
+            [
+              "سكني",
+              "أ",
+              "مميز",
+              600
+            ],
+            [
+              "سكني",
+              "أ",
+              "جيد",
+              500
+            ],
+            [
+              "سكني",
+              "ب",
+              "مميز",
+              900
+            ],
+            [
+              "تجاري",
+              "محلي سكن د",
+              "مميز",
+              900
+            ],
+            [
+              "تجاري",
+              "معارض",
+              "مميز",
+              1300
+            ],
+            [
+              "تجاري",
+              "عادي سكن ب",
+              "مميز",
+              1300
+            ],
+            [
+              "تجاري",
+              "محلي سكن أ",
+              "مميز",
+              900
+            ],
+            [
+              "سكني",
+              "ج",
+              "جيد",
+              300
+            ]
+          ],
+          "type": "plot",
+          "village_id": 119,
+          "village_name": "تلاع العلي"
+        }
+      }
+    },
+    {
+      "id": 55195,
+      "caseId": 14845032,
+      "category": "شقة/ مكتب",
+      "header": "رقم المزاد :(55195)/ 4-11-190-2025-سجل عام شقة/ مكتب - 2026/11/13 تنفيذ عمان / قسم غرب عمان",
+      "court": "تنفيذ عمان / قسم غرب عمان",
+      "caseNumber": "ا 4-11-190-2025-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان 30 يوم",
+      "announcementSerial": 1,
+      "announcementStart": "13/11/2026 00:00:00",
+      "announcementEnd": "13/12/2026 15:00:00",
+      "startingAmount": "124740",
+      "estimatedValue": "249480",
+      "currentAmount": "0",
+      "minIncrement": "500 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21272",
+      "publishedAt": "12/11/2026",
+      "endDate": "2026-12-13 15:00:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=55195",
+      "details": {
+        "رقم الشقة": "111",
+        "رقم المبنى": "0",
+        "إسم الشارع": "",
+        "المحافظة": "محافظة العاصمة",
+        "المديرية": "اراضي غرب عمان",
+        "القرية": "وادي السير",
+        "الحوض": "016/دير غبار",
+        "الحي": "جدول الأحياء",
+        "رقم القطعة": "2204",
+        "مساحة الشقة": "324",
+        "العنوان": "",
+        "المحكمة / الدائرة": "تنفيذ عمان / قسم غرب عمان",
+        "رقم الدعوى": "ا 4-11-190-2025-سجل عام",
+        "الإعلان": "اعلان 30 يوم",
+        "تاريخ بداية الاعلان": "13/11/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "13/12/2026 15:00:00",
+        "القيمة الابتدائية للمزاد": "124740 دينار اردني",
+        "القيمة التقديرية": "249480 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "500 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21272",
+        "تاريخ النشر": "12/11/2026"
+      },
+      "firstSeenAt": "2026-11-29T21:57:13Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z",
+      "aradiPlot": {
+        "status": "ok",
+        "village": 62,
+        "block": 16,
+        "plot": 2204,
+        "geometry": {
+          "coordinates": [
+            [
+              [
+                35.86691509222034,
+                31.948097417977586
+              ],
+              [
+                35.866705810958834,
+                31.94811699572335
+              ],
+              [
+                35.86666916091476,
+                31.948559378258995
+              ],
+              [
+                35.866880128788594,
+                31.948560839491343
+              ],
+              [
+                35.86688265196947,
+                31.948529362971293
+              ],
+              [
+                35.866887097413965,
+                31.948470813786653
+              ],
+              [
+                35.86691509222034,
+                31.948097417977586
+              ]
+            ]
+          ],
+          "type": "Polygon"
+        },
+        "properties": {
+          "area": 994.85100775,
+          "block_id": 16,
+          "block_name": "دير غبار",
+          "department_id": 2,
+          "department_name": "اراضي غرب عمان",
+          "district_id": 1,
+          "district_name": "العاصمة",
+          "dls_key": "006201600002204",
+          "perimeter": 140.528710733805,
+          "plot_id": 2204,
+          "prices": [
+            [
+              "سكني",
+              "أ",
+              "مميز",
+              800
+            ],
+            [
+              "تجاري",
+              "ابراج",
+              "جيد",
+              650
+            ],
+            [
+              "سكني",
+              "أ",
+              "ضعيف",
+              600
+            ],
+            [
+              "سكني",
+              "أ",
+              "مشاع",
+              400
+            ],
+            [
+              "سكني",
+              "ب",
+              "مميز",
+              800
+            ],
+            [
+              "سكني",
+              "ب",
+              "جيد",
+              700
+            ],
+            [
+              "سكني",
+              "ب",
+              "ضعيف",
+              600
+            ],
+            [
+              "سكني",
+              "ب",
+              "مشاع",
+              400
+            ],
+            [
+              "سكني",
+              "ج",
+              "مميز",
+              800
+            ],
+            [
+              "سكني",
+              "ج",
+              "جيد",
+              700
+            ],
+            [
+              "سكني",
+              "ج",
+              "ضعيف",
+              600
+            ],
+            [
+              "سكني",
+              "ج",
+              "مشاع",
+              400
+            ],
+            [
+              "سكني",
+              "د",
+              "مميز",
+              800
+            ],
+            [
+              "سكني",
+              "د",
+              "جيد",
+              700
+            ],
+            [
+              "سكني",
+              "د",
+              "ضعيف",
+              600
+            ],
+            [
+              "سكني",
+              "د",
+              "مشاع",
+              400
+            ],
+            [
+              "سكني",
+              "سكن خاص",
+              "مميز",
+              800
+            ],
+            [
+              "سكني",
+              "سكن خاص",
+              "جيد",
+              700
+            ],
+            [
+              "سكني",
+              "سكن خاص",
+              "ضعيف",
+              600
+            ],
+            [
+              "سكني",
+              "سكن خاص",
+              "مشاع",
+              400
+            ],
+            [
+              "تجاري",
+              "معارض",
+              "ضعيف",
+              500
+            ],
+            [
+              "تجاري",
+              "مركزي",
+              "مميز",
+              1200
+            ],
+            [
+              "تجاري",
+              "مركزي",
+              "جيد",
+              900
+            ],
+            [
+              "تجاري",
+              "مركزي",
+              "ضعيف",
+              500
+            ],
+            [
+              "تجاري",
+              "عادي سكن أ",
+              "جيد",
+              900
+            ],
+            [
+              "تجاري",
+              "عادي سكن ب",
+              "مميز",
+              1200
+            ],
+            [
+              "تجاري",
+              "عادي سكن ب",
+              "جيد",
+              900
+            ],
+            [
+              "تجاري",
+              "عادي سكن ب",
+              "ضعيف",
+              500
+            ],
+            [
+              "تجاري",
+              "محلي سكن أ",
+              "مميز",
+              1200
+            ],
+            [
+              "تجاري",
+              "محلي سكن أ",
+              "جيد",
+              900
+            ],
+            [
+              "تجاري",
+              "محلي سكن أ",
+              "ضعيف",
+              500
+            ],
+            [
+              "تجاري",
+              "محلي سكن ب",
+              "مميز",
+              1200
+            ],
+            [
+              "تجاري",
+              "محلي سكن ب",
+              "جيد",
+              900
+            ],
+            [
+              "تجاري",
+              "محلي سكن ب",
+              "ضعيف",
+              500
+            ],
+            [
+              "سكني",
+              "أ",
+              "جيد",
+              700
+            ]
+          ],
+          "type": "plot",
+          "village_id": 62,
+          "village_name": "وادي السير"
+        }
+      }
+    },
+    {
+      "id": 55537,
+      "caseId": 15965290,
+      "category": "أُخرى",
+      "header": "رقم المزاد :(55537)/ 57-11-273-2026-سجل عام أُخرى - 2026/11/24 تنفيذ البادية الشمالية",
+      "court": "تنفيذ البادية الشمالية",
+      "caseNumber": "ا 57-11-273-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "24/11/2026 00:00:00",
+      "announcementEnd": "06/12/2026 15:00:00",
+      "startingAmount": "5687.50",
+      "estimatedValue": "11375",
+      "currentAmount": "6000",
+      "minIncrement": "50 دينار اردني",
+      "numBids": "3",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "20362",
+      "publishedAt": "23/11/2026",
+      "endDate": "2026-12-06 15:00:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu05vlj_v_JwN7CVz9XmLAnSY&auction=55537",
+      "details": {
+        "الإسم": "اخرى",
+        "النوع": "اسطوانات غاز",
+        "المحكمة / الدائرة": "تنفيذ البادية الشمالية",
+        "رقم الدعوى": "ا 57-11-273-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "24/11/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "06/12/2026 15:00:00",
+        "القيمة الابتدائية للمزاد": "5687.50 دينار اردني",
+        "القيمة التقديرية": "11375 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "50 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "20362",
+        "تاريخ النشر": "23/11/2026"
+      },
+      "firstSeenAt": "2026-11-29T21:57:13Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
+    },
+    {
+      "id": 55540,
+      "caseId": 15311495,
+      "category": "أُخرى",
+      "header": "رقم المزاد :(55540)/ 21-11-61-2025-سجل انابات أُخرى - 2026/11/26 تنفيذ المفرق",
+      "court": "تنفيذ المفرق",
+      "caseNumber": "ا 21-11-61-2025-سجل انابات",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "26/11/2026 00:00:00",
+      "announcementEnd": "09/12/2026 15:00:00",
+      "startingAmount": "523.50",
+      "estimatedValue": "1047",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الغد",
+      "newspaperIssue": "7977",
+      "publishedAt": "25/11/2026",
+      "endDate": "2026-12-09 15:00:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu05vlj_v_JwN7CVz9XmLAnSY&auction=55540",
+      "details": {
+        "الإسم": "اثاث وموجودات",
+        "النوع": "",
+        "المحكمة / الدائرة": "تنفيذ المفرق",
+        "رقم الدعوى": "ا 21-11-61-2025-سجل انابات",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "26/11/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "09/12/2026 15:00:00",
+        "القيمة الابتدائية للمزاد": "523.50 دينار اردني",
+        "القيمة التقديرية": "1047 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الغد",
+        "العدد": "7977",
+        "تاريخ النشر": "25/11/2026"
+      },
+      "firstSeenAt": "2026-11-29T21:57:13Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
+    },
+    {
+      "id": 55481,
+      "caseId": 15927871,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55481)/ 2-11-3446-2026-سجل عام مركبة - 2026/11/23 تنفيذ عمان / قسم جنوب عمان",
+      "court": "تنفيذ عمان / قسم جنوب عمان",
+      "caseNumber": "ا 2-11-3446-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "23/11/2026 00:00:00",
+      "announcementEnd": "30/11/2026 13:00:00",
+      "startingAmount": "4000",
+      "estimatedValue": "8000",
+      "currentAmount": "7000",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "1",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "20361",
+      "publishedAt": "22/11/2026",
+      "endDate": "2026-11-30 13:00:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55481",
+      "details": {
+        "نوع المركبة": "هونداي ايونيك",
+        "سنة الصنع": "2022",
+        "اللون": "خمري",
+        "رقم الشاصي": "0",
+        "رقم اللوحة": "49 - 27418",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "",
+        "نوع الوقود": "هجينية (هايبرد)",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "ساحة حجز ماركا الثانية (عمان- ماركا - شمال درك المهام)",
+        "سعة المحرك": "1600",
+        "المحكمة / الدائرة": "تنفيذ عمان / قسم جنوب عمان",
+        "رقم الدعوى": "ا 2-11-3446-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "23/11/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "30/11/2026 13:00:00",
+        "القيمة الابتدائية للمزاد": "4000 دينار اردني",
+        "القيمة التقديرية": "8000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "20361",
+        "تاريخ النشر": "22/11/2026"
+      },
+      "firstSeenAt": "2026-11-29T21:57:13Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
+    },
+    {
+      "id": 55558,
+      "caseId": 14913392,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55558)/ 3-11-904-2025-سجل عام مركبة - 2026/11/24 تنفيذ عمان / قسم شرق عمان",
+      "court": "تنفيذ عمان / قسم شرق عمان",
+      "caseNumber": "ا 3-11-904-2025-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "24/11/2026 00:00:00",
+      "announcementEnd": "02/12/2026 14:30:00",
+      "startingAmount": "3500",
+      "estimatedValue": "7000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "20362",
+      "publishedAt": "23/11/2026",
+      "endDate": "2026-12-02 14:30:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55558",
+      "details": {
+        "نوع المركبة": "هونداي",
+        "سنة الصنع": "2019",
+        "اللون": "فيراني/ميتالك",
+        "رقم الشاصي": "3kpc24a39ke071876",
+        "رقم اللوحة": "37 - 54425",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "",
+        "نوع الوقود": "بنزين",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "ساحة حجز الموقر (عمان- الموقر- بجانب مستودعات الأمن العام)",
+        "سعة المحرك": "1600",
+        "المحكمة / الدائرة": "تنفيذ عمان / قسم شرق عمان",
+        "رقم الدعوى": "ا 3-11-904-2025-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "24/11/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "02/12/2026 14:30:00",
+        "القيمة الابتدائية للمزاد": "3500 دينار اردني",
+        "القيمة التقديرية": "7000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "20362",
+        "تاريخ النشر": "23/11/2026"
+      },
+      "firstSeenAt": "2026-11-29T21:57:13Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
+    },
+    {
+      "id": 55555,
+      "caseId": 15902838,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55555)/ 3-11-3897-2026-سجل عام مركبة - 2026/10/26 تنفيذ عمان / قسم شرق عمان",
+      "court": "تنفيذ عمان / قسم شرق عمان",
+      "caseNumber": "ا 3-11-3897-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "26/10/2026 00:00:00",
+      "announcementEnd": "02/12/2026 14:35:00",
+      "startingAmount": "3625",
+      "estimatedValue": "7250",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "20333",
+      "publishedAt": "25/10/2026",
+      "endDate": "2026-12-02 14:35:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55555",
+      "details": {
+        "نوع المركبة": "كيا",
+        "سنة الصنع": "2018",
+        "اللون": "سلفر اميتاك",
+        "رقم الشاصي": "knab1911bjt321781",
+        "رقم اللوحة": "36 - 44157",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "0",
+        "نوع الوقود": "هجينية (هايبرد)",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "ساحة حجز الموقر (عمان- الموقر- بجانب مستودعات الأمن العام)",
+        "سعة المحرك": "1000",
+        "المحكمة / الدائرة": "تنفيذ عمان / قسم شرق عمان",
+        "رقم الدعوى": "ا 3-11-3897-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "26/10/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "02/12/2026 14:35:00",
+        "القيمة الابتدائية للمزاد": "3625 دينار اردني",
+        "القيمة التقديرية": "7250 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "20333",
+        "تاريخ النشر": "25/10/2026"
+      },
+      "firstSeenAt": "2026-11-29T21:57:13Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
+    },
+    {
+      "id": 55554,
+      "caseId": 16208761,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55554)/ 11-11-2485-2026-سجل عام مركبة - 2026/11/27 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-2485-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "27/11/2026 00:00:00",
+      "announcementEnd": "02/12/2026 15:00:00",
+      "startingAmount": "19000",
+      "estimatedValue": "38000",
+      "currentAmount": "0",
+      "minIncrement": "100 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "20365",
+      "publishedAt": "26/11/2026",
+      "endDate": "2026-12-02 15:00:00",
+      "image": "",
+      "notes": "مرسيدس E200 موديل 2022 تم تقديرها بمبلغ 38000 دينار كما ورد في تقرير الخبرة .",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55554",
+      "details": {
+        "نوع المركبة": "مرسيدس",
+        "سنة الصنع": "2022",
+        "اللون": "ابيض",
+        "رقم الشاصي": "W1K2130871B018591",
+        "رقم اللوحة": "49 - 62710",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "26492030437664",
+        "نوع الوقود": "هجينية (هايبرد)",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "ساحة حجز ام العمد (البلقاء - ام العمد)",
+        "سعة المحرك": "2000",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-2485-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "27/11/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "02/12/2026 15:00:00",
+        "القيمة الابتدائية للمزاد": "19000 دينار اردني",
+        "القيمة التقديرية": "38000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "100 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "20365",
+        "تاريخ النشر": "26/11/2026"
+      },
+      "firstSeenAt": "2026-11-29T21:57:13Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
+    },
+    {
+      "id": 55551,
+      "caseId": 16005658,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55551)/ 31-11-931-2026-سجل عام مركبة - 2026/11/29 تنفيذ الاغوار الشمالية",
+      "court": "تنفيذ الاغوار الشمالية",
+      "caseNumber": "ا 31-11-931-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "29/11/2026 08:00:00",
+      "announcementEnd": "03/12/2026 15:00:00",
+      "startingAmount": "1250",
+      "estimatedValue": "2500",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "2026,21289",
+      "publishedAt": "29/11/2026",
+      "endDate": "2026-12-03 15:00:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55551",
+      "details": {
+        "نوع المركبة": "دوج",
+        "سنة الصنع": "2009",
+        "اللون": "أزرق",
+        "رقم الشاصي": "0",
+        "رقم اللوحة": "18 - 92589",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "",
+        "نوع الوقود": "بنزين",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "ساحة حجز الشونة الشمالية (اربد - الشونة الشمالية)",
+        "سعة المحرك": "3700",
+        "المحكمة / الدائرة": "تنفيذ الاغوار الشمالية",
+        "رقم الدعوى": "ا 31-11-931-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "29/11/2026 08:00:00",
+        "تاريخ انتهاء الاعلان": "03/12/2026 15:00:00",
+        "القيمة الابتدائية للمزاد": "1250 دينار اردني",
+        "القيمة التقديرية": "2500 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "2026,21289",
+        "تاريخ النشر": "29/11/2026"
+      },
+      "firstSeenAt": "2026-11-29T21:57:13Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
+    },
+    {
+      "id": 55553,
+      "caseId": 14984253,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55553)/ 15-11-2803-2025-سجل عام مركبة - 2026/12/03 تنفيذ اربد",
+      "court": "تنفيذ اربد",
+      "caseNumber": "ا 15-11-2803-2025-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "03/12/2026 08:00:00",
+      "announcementEnd": "03/12/2026 21:00:00",
+      "startingAmount": "1500",
+      "estimatedValue": "3000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "20365",
+      "publishedAt": "26/11/2026",
+      "endDate": "2026-12-03 21:00:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55553",
+      "details": {
+        "نوع المركبة": "كيا سيراتو",
+        "سنة الصنع": "2010",
+        "اللون": "خمري",
+        "رقم الشاصي": "0",
+        "رقم اللوحة": "18 - 13845",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "",
+        "نوع الوقود": "بنزين",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "ساحة حجز الشونة الشمالية (اربد - الشونة الشمالية)",
+        "سعة المحرك": "",
+        "المحكمة / الدائرة": "تنفيذ اربد",
+        "رقم الدعوى": "ا 15-11-2803-2025-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "03/12/2026 08:00:00",
+        "تاريخ انتهاء الاعلان": "03/12/2026 21:00:00",
+        "القيمة الابتدائية للمزاد": "1500 دينار اردني",
+        "القيمة التقديرية": "3000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "20365",
+        "تاريخ النشر": "26/11/2026"
+      },
+      "firstSeenAt": "2026-11-29T21:57:13Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
+    },
+    {
+      "id": 55543,
+      "caseId": 16226808,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55543)/ 67-11-4135-2026-سجل عام مركبة - 2026/11/27 تنفيذ الوسطية",
+      "court": "تنفيذ الوسطية",
+      "caseNumber": "ا 67-11-4135-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "27/11/2026 00:00:00",
+      "announcementEnd": "06/12/2026 15:00:00",
+      "startingAmount": "11000",
+      "estimatedValue": "22000",
+      "currentAmount": "0",
+      "minIncrement": "100 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21286",
+      "publishedAt": "26/11/2026",
+      "endDate": "2026-12-06 15:00:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55543",
+      "details": {
+        "نوع المركبة": "B.M.W",
+        "سنة الصنع": "2017",
+        "اللون": "كحلي",
+        "رقم الشاصي": ".................",
+        "رقم اللوحة": "48 - 6648",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "",
+        "نوع الوقود": "هجينية (هايبرد)",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "ساحة حجز الشونة الشمالية (اربد - الشونة الشمالية)",
+        "سعة المحرك": "",
+        "المحكمة / الدائرة": "تنفيذ الوسطية",
+        "رقم الدعوى": "ا 67-11-4135-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "27/11/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "06/12/2026 15:00:00",
+        "القيمة الابتدائية للمزاد": "11000 دينار اردني",
+        "القيمة التقديرية": "22000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "100 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21286",
+        "تاريخ النشر": "26/11/2026"
+      },
+      "firstSeenAt": "2026-11-29T21:57:13Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
+    },
+    {
+      "id": 55538,
+      "caseId": 12498517,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55538)/ 15-11-58-2022-سجل خزينة مركبة - 2026/12/06 تنفيذ اربد",
+      "court": "تنفيذ اربد",
+      "caseNumber": "ا 15-11-58-2022-سجل خزينة",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "06/12/2026 08:00:00",
+      "announcementEnd": "06/12/2026 23:00:00",
+      "startingAmount": "500",
+      "estimatedValue": "1000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "20361",
+      "publishedAt": "22/11/2026",
+      "endDate": "2026-12-06 23:00:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55538",
+      "details": {
+        "نوع المركبة": "هونداي",
+        "سنة الصنع": "2013",
+        "اللون": "رمادي",
+        "رقم الشاصي": "0",
+        "رقم اللوحة": "17 - 10516",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "",
+        "نوع الوقود": "بنزين",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "كراج الحموري (اربد)",
+        "سعة المحرك": "",
+        "المحكمة / الدائرة": "تنفيذ اربد",
+        "رقم الدعوى": "ا 15-11-58-2022-سجل خزينة",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "06/12/2026 08:00:00",
+        "تاريخ انتهاء الاعلان": "06/12/2026 23:00:00",
+        "القيمة الابتدائية للمزاد": "500 دينار اردني",
+        "القيمة التقديرية": "1000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "20361",
+        "تاريخ النشر": "22/11/2026"
+      },
+      "firstSeenAt": "2026-11-29T21:57:13Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
+    },
+    {
+      "id": 55535,
+      "caseId": 15367808,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55535)/ 10-11-9219-2025-سجل عام مركبة - 2026/11/26 تنفيذ الزرقاء",
+      "court": "تنفيذ الزرقاء",
+      "caseNumber": "ا 10-11-9219-2025-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "26/11/2026 00:00:00",
+      "announcementEnd": "09/12/2026 15:00:00",
+      "startingAmount": "4000",
+      "estimatedValue": "8000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "20364",
+      "publishedAt": "25/11/2026",
+      "endDate": "2026-12-09 15:00:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55535",
+      "details": {
+        "نوع المركبة": "تسلا",
+        "سنة الصنع": "2023",
+        "اللون": "فبراني",
+        "رقم الشاصي": "5yj3e1ec7pf510817",
+        "رقم اللوحة": "48 - 81891",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "*",
+        "نوع الوقود": "كهرباء",
+        "ناقل الحركة": "تبترونك",
+        "مكان الحجز": "ساحة حجز الموقر (عمان- الموقر- بجانب مستودعات الأمن العام)",
+        "سعة المحرك": "0",
+        "المحكمة / الدائرة": "تنفيذ الزرقاء",
+        "رقم الدعوى": "ا 10-11-9219-2025-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "26/11/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "09/12/2026 15:00:00",
+        "القيمة الابتدائية للمزاد": "4000 دينار اردني",
+        "القيمة التقديرية": "8000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "20364",
+        "تاريخ النشر": "25/11/2026"
+      },
+      "firstSeenAt": "2026-11-29T21:57:13Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
+    },
+    {
+      "id": 55557,
+      "caseId": 15370242,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55557)/ 1-11-6381-2025-سجل عام مركبة - 2026/11/23 تنفيذ عمان / قسم شمال عمان",
+      "court": "تنفيذ عمان / قسم شمال عمان",
+      "caseNumber": "ا 1-11-6381-2025-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "23/11/2026 00:00:00",
+      "announcementEnd": "13/12/2026 15:00:00",
+      "startingAmount": "3800",
+      "estimatedValue": "7600",
+      "currentAmount": "0",
+      "minIncrement": "50 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "20361",
+      "publishedAt": "22/11/2026",
+      "endDate": "2026-12-13 15:00:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55557",
+      "details": {
+        "نوع المركبة": "تويوتا - كامري",
+        "سنة الصنع": "2013",
+        "اللون": "اسود",
+        "رقم الشاصي": "4t1bd1fk4du065522",
+        "رقم اللوحة": "21 - 73636",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "2شق0781431",
+        "نوع الوقود": "هجينية (هايبرد)",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "ساحة حجز الموقر (عمان- الموقر- بجانب مستودعات الأمن العام)",
+        "سعة المحرك": "2500",
+        "المحكمة / الدائرة": "تنفيذ عمان / قسم شمال عمان",
+        "رقم الدعوى": "ا 1-11-6381-2025-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "23/11/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "13/12/2026 15:00:00",
+        "القيمة الابتدائية للمزاد": "3800 دينار اردني",
+        "القيمة التقديرية": "7600 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "50 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "20361",
+        "تاريخ النشر": "22/11/2026"
+      },
+      "firstSeenAt": "2026-11-29T21:57:13Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
+    },
+    {
+      "id": 55559,
+      "caseId": 14870589,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55559)/ 1-11-444-2025-سجل عام مركبة - 2026/11/25 تنفيذ عمان / قسم شمال عمان",
+      "court": "تنفيذ عمان / قسم شمال عمان",
+      "caseNumber": "ا 1-11-444-2025-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "25/11/2026 00:00:00",
+      "announcementEnd": "20/12/2026 14:00:00",
+      "startingAmount": "4600",
+      "estimatedValue": "9200",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "20363",
+      "publishedAt": "24/11/2026",
+      "endDate": "2026-12-20 14:00:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55559",
+      "details": {
+        "نوع المركبة": "فورد",
+        "سنة الصنع": "2017",
+        "اللون": "ابيض",
+        "رقم الشاصي": "3fa6polu2hr285550",
+        "رقم اللوحة": "24 - 48791",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "hr285550",
+        "نوع الوقود": "هجينية (هايبرد)",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "ساحة حجز الفيحاء (مادبا - قرب مركز أمن مادبا الغربي)",
+        "سعة المحرك": "2000",
+        "المحكمة / الدائرة": "تنفيذ عمان / قسم شمال عمان",
+        "رقم الدعوى": "ا 1-11-444-2025-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "25/11/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "20/12/2026 14:00:00",
+        "القيمة الابتدائية للمزاد": "4600 دينار اردني",
+        "القيمة التقديرية": "9200 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "20363",
+        "تاريخ النشر": "24/11/2026"
+      },
+      "firstSeenAt": "2026-11-29T21:57:13Z",
+      "lastSeenInListingAt": "2026-11-29T21:57:13Z"
+    },
+    {
+      "id": 55400,
+      "caseId": 15820292,
+      "category": "أرض/ مجمع",
+      "header": "رقم المزاد :(55400)/ 11-11-843-2026-سجل عام أرض/ مجمع - 2026/11/06 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-843-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان 30 يوم",
+      "announcementSerial": 1,
+      "announcementStart": "06/11/2026 00:00:00",
+      "announcementEnd": "06/12/2026 15:00:00",
+      "startingAmount": "176374.70",
+      "estimatedValue": "352749",
+      "currentAmount": "0",
+      "minIncrement": "500 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "20344",
+      "publishedAt": "05/11/2026",
+      "endDate": "2026-12-06 15:00:00",
+      "image": "",
+      "notes": "كامل حصص المحكوم عليه في قطعة الارض رقم 113 حوض 3 العزب من اراضي بيوضة التابعة لمديرية اراضي السلط مساحتها 7243.98 متراً تحتوي بناء مكون من طابقين ارض وأول واشجار مثمرة وزينة وبركة سباحة ومحاطة بأسوار وسلاسل حجرية وبركة سباحة تم تقدير قيمة حصص المحكوم عليه كاملة بمبلغ 352749.400 دينار كما ورد في تقرير الخبرة .",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=55400",
+      "details": {
+        "المحافظة": "محافظة البلقاء",
+        "المديرية": "اراضي السلط",
+        "القرية": "بيوضة",
+        "الحوض": "003/العزب",
+        "الحي": "جدول الأحياء",
+        "رقم القطعة": "113",
+        "نوع القطعة": "ملك",
+        "مساحة القطعة": "7243.98",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-843-2026-سجل عام",
+        "الإعلان": "اعلان 30 يوم",
+        "تاريخ بداية الاعلان": "06/11/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "06/12/2026 15:00:00",
+        "القيمة الابتدائية للمزاد": "176374.70 دينار اردني",
+        "القيمة التقديرية": "352749 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "500 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "20344",
+        "تاريخ النشر": "05/11/2026"
+      },
+      "firstSeenAt": "2026-11-29T22:03:23Z",
+      "lastSeenInListingAt": "2026-11-29T22:03:23Z",
+      "aradiPlot": {
+        "status": "ok",
+        "village": 398,
+        "block": 3,
+        "plot": 113,
+        "geometry": {
+          "coordinates": [
+            [
+              [
+                35.7446061519545,
+                32.15191303166385
+              ],
+              [
+                35.74468391575129,
+                32.15161294970388
+              ],
+              [
+                35.744684397205134,
+                32.15161100614441
+              ],
+              [
+                35.74468469491471,
+                32.15160972075736
+              ],
+              [
+                35.74468497776307,
+                32.15160843182662
+              ],
+              [
+                35.74468524365152,
+                32.15160714296824
+              ],
+              [
+                35.74468549467876,
+                32.15160585056618
+              ],
+              [
+                35.74468572872479,
+                32.151604554629515
+              ],
+              [
+                35.744685947930904,
+                32.15160325875614
+              ],
+              [
+                35.744686150166444,
+                32.15160196115165
+              ],
+              [
+                35.74468633966078,
+                32.15160065999443
+              ],
+              [
+                35.744686510075184,
+                32.1515993589186
+              ],
+              [
+                35.74468666563904,
+                32.1515980561026
+              ],
+              [
+                35.74468680635231,
+                32.15159675154642
+              ],
+              [
+                35.74468693009505,
+                32.15159544525909
+              ],
+              [
+                35.74468703899784,
+                32.15159413903508
+              ],
+              [
+                35.74468713305008,
+                32.15159283107091
+              ],
+              [
+                35.74468720802237,
+                32.1515915231881
+              ],
+              [
+                35.744687270264116,
+                32.151590213556084
+              ],
+              [
+                35.74468731554593,
+                32.15158890399643
+              ],
+              [
+                35.744687343867845,
+                32.151587594509124
+              ],
+              [
+                35.744687357349804,
+                32.151586285085116
+              ],
+              [
+                35.744687353871846,
+                32.15158497573347
+              ],
+              [
+                35.744687335543325,
+                32.151583664641635
+              ],
+              [
+                35.74468730026554,
+                32.151582355425674
+              ],
+              [
+                35.74468725014779,
+                32.15158104627296
+              ],
+              [
+                35.74468718519014,
+                32.1515797371836
+              ],
+              [
+                35.74468710116321,
+                32.15157842997914
+              ],
+              [
+                35.744687004416335,
+                32.15157712282892
+              ],
+              [
+                35.74468689070955,
+                32.15157581575106
+              ],
+              [
+                35.74468676005349,
+                32.151574510549054
+              ],
+              [
+                35.74468661456812,
+                32.15157320721383
+              ],
+              [
+                35.74468645212285,
+                32.151571903950966
+              ],
+              [
+                35.74468627484829,
+                32.151570602554905
+              ],
+              [
+                35.74468608274442,
+                32.151569303025624
+              ],
+              [
+                35.74468587369129,
+                32.151568005372184
+              ],
+              [
+                35.74468564980886,
+                32.15156670958558
+              ],
+              [
+                35.74468540897715,
+                32.15156541567479
+              ],
+              [
+                35.744685153326785,
+                32.151564125434284
+              ],
+              [
+                35.744684880716505,
+                32.15156283526614
+              ],
+              [
+                35.74468459328757,
+                32.15156154876829
+              ],
+              [
+                35.744684291029365,
+                32.15156026413721
+              ],
+              [
+                35.7446839718325,
+                32.1515589831855
+              ],
+              [
+                35.74468363780636,
+                32.151557704100576
+              ],
+              [
+                35.74468328896155,
+                32.15155642868595
+              ],
+              [
+                35.74468292528747,
+                32.1515551551381
+              ],
+              [
+                35.74468254468536,
+                32.15155388707306
+              ],
+              [
+                35.744682147134,
+                32.15155262088387
+              ],
+              [
+                35.744681736883976,
+                32.15155135835594
+              ],
+              [
+                35.74468130969529,
+                32.15155009950734
+              ],
+              [
+                35.74468086768796,
+                32.15154884432902
+              ],
+              [
+                35.74468041086199,
+                32.151547592820975
+              ],
+              [
+                35.74467993922798,
+                32.15154634678672
+              ],
+              [
+                35.74467945277535,
+                32.15154510442275
+              ],
+              [
+                35.74467894938406,
+                32.15154386573809
+              ],
+              [
+                35.744678433304756,
+                32.15154263251818
+              ],
+              [
+                35.74467790028681,
+                32.15154140297761
+              ],
+              [
+                35.744677354580844,
+                32.15154017890176
+              ],
+              [
+                35.74467679193622,
+                32.151538958505206
+              ],
+              [
+                35.744676214494234,
+                32.15153774538597
+              ],
+              [
+                35.744675624353576,
+                32.15153653592796
+              ],
+              [
+                35.744675017274304,
+                32.15153533014925
+              ],
+              [
+                35.74467439751761,
+                32.151534131638776
+              ],
+              [
+                35.74467376083294,
+                32.15153293861114
+              ],
+              [
+                35.74467311146023,
+                32.151531751048225
+              ],
+              [
+                35.7446724472795,
+                32.15153056895905
+              ],
+              [
+                35.7446717704214,
+                32.15152939413812
+              ],
+              [
+                35.744671076624655,
+                32.151528222996525
+              ],
+              [
+                35.744670370150516,
+                32.15152705912315
+              ],
+              [
+                35.744669648879,
+                32.15152590252704
+              ],
+              [
+                35.74466891491946,
+                32.15152475139563
+              ],
+              [
+                35.74466816616255,
+                32.1515236075415
+              ],
+              [
+                35.74466740259761,
+                32.1515224691611
+              ],
+              [
+                35.744666626355304,
+                32.15152133804899
+              ],
+              [
+                35.74466583743559,
+                32.15152021420507
+              ],
+              [
+                35.74466503370787,
+                32.15151909583491
+              ],
+              [
+                35.7446642151934,
+                32.15151798654549
+              ],
+              [
+                35.74466338399092,
+                32.151516882720806
+              ],
+              [
+                35.744662540121666,
+                32.15151578796784
+              ],
+              [
+                35.744661683564395,
+                32.15151469867959
+              ],
+              [
+                35.74466081434039,
+                32.151513618463035
+              ],
+              [
+                35.74465993031899,
+                32.15151254552375
+              ],
+              [
+                35.744659033630825,
+                32.151511481656186
+              ],
+              [
+                35.74465812425466,
+                32.15151042325333
+              ],
+              [
+                35.74465720222236,
+                32.151509375725674
+              ],
+              [
+                35.744656267502044,
+                32.15150833366273
+              ],
+              [
+                35.744655320114965,
+                32.15150730067149
+              ],
+              [
+                35.74465436006112,
+                32.15150627675196
+              ],
+              [
+                35.74465338734053,
+                32.15150526190413
+              ],
+              [
+                35.74465240194256,
+                32.15150425432453
+              ],
+              [
+                35.744651405997814,
+                32.15150325580755
+              ],
+              [
+                35.74465039738631,
+                32.151502266362314
+              ],
+              [
+                35.74464937610805,
+                32.15150128598878
+              ],
+              [
+                35.744648344283014,
+                32.151500314677875
+              ],
+              [
+                35.7446472997806,
+                32.15149935063519
+              ],
+              [
+                35.74464624262207,
+                32.1514983974677
+              ],
+              [
+                35.744645177036745,
+                32.15149745335382
+              ],
+              [
+                35.74464409667531,
+                32.151496520124184
+              ],
+              [
+                35.74464300787647,
+                32.15149559414465
+              ],
+              [
+                35.744641906421485,
+                32.15149467904032
+              ],
+              [
+                35.74464079229977,
+                32.15149377300771
+              ],
+              [
+                35.74463966976188,
+                32.15149287783217
+              ],
+              [
+                35.74463853667724,
+                32.151491991719304
+              ],
+              [
+                35.74463739093647,
+                32.15149111648161
+              ],
+              [
+                35.74463623464892,
+                32.151490250306594
+              ],
+              [
+                35.74463506994523,
+                32.15148939498867
+              ],
+              [
+                35.74463389257479,
+                32.15148854874241
+              ],
+              [
+                35.74463270678819,
+                32.151487713353276
+              ],
+              [
+                35.74463151046546,
+                32.15148688883032
+              ],
+              [
+                35.74463030360657,
+                32.15148607517347
+              ],
+              [
+                35.744629088331536,
+                32.15148527237371
+              ],
+              [
+                35.744627862520375,
+                32.15148448044011
+              ],
+              [
+                35.744626626162436,
+                32.15148369756916
+              ],
+              [
+                35.744625381398976,
+                32.1514829273588
+              ],
+              [
+                35.74462412609937,
+                32.151482168014596
+              ],
+              [
+                35.74462286449297,
+                32.15148141771494
+              ],
+              [
+                35.74462159236107,
+                32.151480680084916
+              ],
+              [
+                35.74462030970364,
+                32.15147995512454
+              ],
+              [
+                35.74461902073943,
+                32.15147923920872
+              ],
+              [
+                35.7446177212497,
+                32.15147853596252
+              ],
+              [
+                35.74461641334382,
+                32.15147784357342
+              ],
+              [
+                35.74461509914177,
+                32.151477162032386
+              ],
+              [
+                35.74461377441422,
+                32.151476493160985
+              ],
+              [
+                35.74461244339049,
+                32.151475835137596
+              ],
+              [
+                35.744611103961226,
+                32.15147518977484
+              ],
+              [
+                35.744609756115835,
+                32.15147455526915
+              ],
+              [
+                35.74460840198486,
+                32.15147393341501
+              ],
+              [
+                35.74460703943776,
+                32.15147332241798
+              ],
+              [
+                35.74460566849577,
+                32.15147272588502
+              ],
+              [
+                35.74460429124697,
+                32.15147213839662
+              ],
+              [
+                35.744602907723255,
+                32.15147156536325
+              ],
+              [
+                35.74460151790337,
+                32.15147100317791
+              ],
+              [
+                35.744600119677955,
+                32.151470453653175
+              ],
+              [
+                35.744598715166994,
+                32.151469916779995
+              ],
+              [
+                35.744597304359864,
+                32.151469390754855
+              ],
+              [
+                35.74459588727782,
+                32.15146887918473
+              ],
+              [
+                35.7445944638996,
+                32.15146837846268
+              ],
+              [
+                35.744593034246485,
+                32.15146789219565
+              ],
+              [
+                35.74459160041716,
+                32.151467416767616
+              ],
+              [
+                35.74459016030229,
+                32.151466953991125
+              ],
+              [
+                35.74458871390189,
+                32.151466503866175
+              ],
+              [
+                35.74458726122657,
+                32.15146606819629
+              ],
+              [
+                35.74458580437504,
+                32.15146564336535
+              ],
+              [
+                35.74458434336861,
+                32.151465232980456
+              ],
+              [
+                35.74458287606598,
+                32.151464833443555
+              ],
+              [
+                35.744581404608425,
+                32.15146444835268
+              ],
+              [
+                35.74457992898532,
+                32.1514640759043
+              ],
+              [
+                35.74457844707664,
+                32.151463716107436
+              ],
+              [
+                35.74457696313303,
+                32.15146337074754
+              ],
+              [
+                35.74457547289324,
+                32.1514630362357
+              ],
+              [
+                35.74457398061849,
+                32.151462716160765
+              ],
+              [
+                35.744572484178185,
+                32.151462408728335
+              ],
+              [
+                35.74457098251764,
+                32.15146211484468
+              ],
+              [
+                35.74426917510933,
+                32.151404786870245
+              ],
+              [
+                35.74365369057112,
+                32.15138044623663
+              ],
+              [
+                35.7435554254254,
+                32.15213708691811
+              ],
+              [
+                35.74374626006755,
+                32.15217364268688
+              ],
+              [
+                35.7441495848901,
+                32.152250849774255
+              ],
+              [
+                35.74424749775553,
+                32.151881733967365
+              ],
+              [
+                35.7446061519545,
+                32.15191303166385
+              ]
+            ]
+          ],
+          "type": "Polygon"
+        },
+        "properties": {
+          "area": 7245.810976365,
+          "block_id": 3,
+          "block_name": "العزب",
+          "department_id": 22,
+          "department_name": "اراضي السلط",
+          "district_id": 4,
+          "district_name": "البلقاء",
+          "dls_key": "039800300000113",
+          "perimeter": 361.23316013489705,
+          "plot_id": 113,
+          "prices": [
+            [
+              "خارج التنظيم",
+              "زراعي ملك",
+              "مميز",
+              15
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ملك",
+              "جيد",
+              10
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ملك",
+              "ضعيف",
+              4
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ميري",
+              "مشاع",
+              4
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ميري",
+              "مميز",
+              15
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ميري",
+              "جيد",
+              10
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ميري",
+              "ضعيف",
+              4
+            ],
+            [
+              "خارج التنظيم",
+              "زراعي ملك",
+              "مشاع",
+              4
+            ]
+          ],
+          "type": "plot",
+          "village_id": 398,
+          "village_name": "بيوضة"
+        }
+      }
     }
   ],
-  "lastRunAt": "2026-11-28 22:40:42"
+  "lastRunAt": "2026-11-29 22:43:23"
 };
