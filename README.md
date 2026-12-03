@@ -96,7 +96,7 @@ The MoJ site is the official listings portal for court-ordered auctions (vehicle
 
 ## Daily pipeline
 
-`overnight_run.ps1` runs 6× daily on `windows-latest` via GitHub Actions and goes through 8 phases.
+`overnight_run.ps1` runs 11× daily on `windows-latest` via GitHub Actions and goes through 9 phases.
 
 **The scrape runs first.** MoJ blocks us well before a run finishes, so whatever requests we win before the wall must go to the one phase that refreshes `endDate`, bid counts and new listings — not to image or report enrichment. It used to run third, behind two enrichment passes, which is why so little data was arriving.
 
@@ -130,7 +130,7 @@ The MoJ site is the official listings portal for court-ordered auctions (vehicle
 | `resize_images.ps1` | Shrinks anything > 80 KB and > 600 px wide to 600 px JPEG @ q=75. PNG → JPG conversion auto-retags `auction.image` field in JSON. |
 | `backfill_caseid.ps1` | Targeted walk of every listing page that extracts `(auctionId, caseId)` pairs from inline `SetAuctionData()` JS calls. Used when older rows are missing caseId. |
 | `download_existing_reports.ps1` | Bulk-downloads PDF for every row that has `reportUrl` but no `pdfPath` yet (used after the lbtnDetails → lbtnViewAllImages migration to re-pull). |
-| `overnight_run.ps1` | The orchestrator that wires Phases 1-7 together. |
+| `overnight_run.ps1` | The orchestrator that wires Phases 1-7b together. Re-execs itself under `pwsh` if started by Windows PowerShell 5.1 — Phase 8 serialises `auctions.json` in its own shell, and 5.1's `ConvertTo-Json` inflates it past GitHub's 100 MiB file limit. |
 | `overnight_run2.ps1` / `_run3.ps1` / `_slow.ps1` | One-off recovery orchestrators (refresh scrape, deep caseId backfill, captcha-cooldown retry). |
 | `serve.ps1` | Local dev HTTP server (port 8123). Serves the static files PLUS `/api/auction`, `/api/bids`, `/api/report` — same routes as the Cloudflare Worker but using `curl --insecure` (so it can hit MoJ's incomplete SSL chain that Workers reject). |
 | `probe_*.ps1` / `test_*.ps1` | Diagnostic one-shots used during reverse-engineering of the MoJ endpoints. Safe to delete; kept as references. |
@@ -152,7 +152,7 @@ The MoJ site is the official listings portal for court-ordered auctions (vehicle
 ### Infrastructure
 | File | Role |
 |---|---|
-| `.github/workflows/daily-scrape.yml` | GitHub Actions: cron `17 1,4,16,19,22 * * *` + `47 14 * * *` (Amman 04:17, 07:17, 17:47, 19:17, 22:17, 01:17 — minutes deliberately off the hour, see the workflow header), `windows-latest`, 90 min timeout. A gate step skips the job when it would run inside 11:00-17:00 Amman. Uploads `overnight.log` as a 7-day artifact. |
+| `.github/workflows/daily-scrape.yml` | GitHub Actions: cron `17 1,4,16,19,22 * * *` + `47 2,5,14,17,20,23 * * *` — 11 slots, roughly every 90 min across the whole safe stretch (Amman 17:47, 19:17, 20:47, 22:17, 23:47, 01:17, 02:47, 04:17, 05:47, 07:17, 08:47; minutes deliberately off the hour, see the workflow header), `windows-latest`, 90 min timeout. A gate step skips the job when it would run inside 11:00-17:00 Amman. Uploads `overnight.log` as a 7-day artifact. |
 | `.gitignore` | Excludes cookie jars, logs, probe HTML files |
 
 ---

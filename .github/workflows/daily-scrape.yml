@@ -144,6 +144,23 @@ jobs:
           curl.exe --version | Select-Object -First 1
           Get-Item .\auctions.json | Select-Object Name, Length, LastWriteTime
 
+      - name: Install PyMuPDF for report compression
+        if: steps.window.outputs.blocked != 'true' && steps.gate.outputs.skip != 'true'
+        shell: pwsh
+        # Phase 7b shrinks the mirrored report PDFs, which MoJ serves as
+        # losslessly-encoded scans. windows-latest ships Python but not
+        # PyMuPDF. Pinned, because this package decides the output of a step
+        # that rewrites already-committed files; a silent upstream change
+        # there is not something we want to discover from a diff.
+        #
+        # continue-on-error because this is an optimisation, not a
+        # requirement: without it Phase 7b skips itself and the PDFs stay
+        # large. That must never cost us the publish.
+        continue-on-error: true
+        run: |
+          python -m pip install --quiet --disable-pip-version-check pymupdf==1.28.0
+          python -c "import fitz; print(fitz.__doc__.splitlines()[0])"
+
       - name: Run overnight orchestration
         if: steps.window.outputs.blocked != 'true' && steps.gate.outputs.skip != 'true'
         shell: pwsh

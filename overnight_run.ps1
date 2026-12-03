@@ -11,9 +11,56 @@
 #>
 [CmdletBinding()] param()
 
+# Re-exec under PowerShell 7 if we were started by Windows PowerShell 5.1.
+#
+# This is the real fix for the 100 MiB auctions.json, and it has to happen
+# here rather than per-child. Phase 8 re-serialises auctions.json with
+# ConvertTo-Json in THIS shell, so pinning only the child scripts leaves the
+# inflation path wide open: 5.1 indents 4 spaces and puts two spaces after
+# every colon, taking a ~36 MiB file to ~100 MiB of byte-identical data and
+# past GitHub's per-file ceiling, at which point the push just fails.
+#
+# CI never hit this because every step in daily-scrape.yml declares
+# `shell: pwsh`, which is why every published auctions.json is 2-space even
+# though the child scripts were invoked through powershell.exe.
+#
+# MOJ_REEXEC guards against recursion if pwsh itself ever reports < 6.
+if ($PSVersionTable.PSVersion.Major -lt 6 -and -not $env:MOJ_REEXEC) {
+  $pwsh7 = Get-Command pwsh -ErrorAction SilentlyContinue
+  if ($pwsh7) {
+    Write-Host "Started under PowerShell $($PSVersionTable.PSVersion); re-exec under pwsh." -ForegroundColor Cyan
+    $env:MOJ_REEXEC = '1'
+    try {
+      & $pwsh7.Source -NoLogo -NoProfile -ExecutionPolicy Bypass -File $PSCommandPath
+      exit $LASTEXITCODE
+    } finally {
+      Remove-Item Env:\MOJ_REEXEC -ErrorAction SilentlyContinue
+    }
+  }
+  Write-Host "WARNING: running under Windows PowerShell and pwsh is not installed." -ForegroundColor Yellow
+  Write-Host "         auctions.json will be written ~2.75x larger and may exceed" -ForegroundColor Yellow
+  Write-Host "         GitHub's 100 MiB file limit, making the push fail." -ForegroundColor Yellow
+}
+
 $ErrorActionPreference = 'Continue'
 $Root = $PSScriptRoot
 $Log  = Join-Path $Root 'overnight.log'
+
+# Which PowerShell runs the child scripts. This is not cosmetic: the JSON
+# writer in scrape.ps1 is `ConvertTo-Json`, whose formatting is shell-dependent.
+# Windows PowerShell 5.1 indents 4 spaces and puts TWO spaces after every
+# colon, which inflates auctions.json from ~36 MiB to ~100 MiB of byte-identical
+# data - past GitHub's 100 MiB per-file ceiling, so the push simply fails.
+# PowerShell 7 emits the 2-space form that every published file already uses.
+# Resolve it once here rather than trusting what `powershell.exe` happens to
+# mean on a given machine; it differs between this box and the CI runner.
+$pwshCmd = Get-Command pwsh -ErrorAction SilentlyContinue
+$Shell   = if ($pwshCmd) { $pwshCmd.Source } else { 'powershell.exe' }
+if (-not $pwshCmd) {
+  Write-Host "WARNING: pwsh not found - falling back to Windows PowerShell." -ForegroundColor Yellow
+  Write-Host "         auctions.json will be written ~2.75x larger and may exceed" -ForegroundColor Yellow
+  Write-Host "         GitHub's 100 MiB file limit, making the push fail." -ForegroundColor Yellow
+}
 
 function Step([string]$name, [scriptblock]$cmd) {
   $ts = Get-Date -Format 'HH:mm:ss'
@@ -149,7 +196,7 @@ Set-Content -Path $Log -Value "===== Overnight run started $start =====" -Encodi
 
 # Phase 1: fresh full scrape - new listings, refreshed endDate/bids, caseId backfill.
 FetchStep 'Phase 1: full scrape (new listings + backfill caseId)' {
-  & powershell.exe -ExecutionPolicy Bypass -File (Join-Path $Root 'scrape.ps1') -Full -MaxMinutes $script:PhaseBudgetMin
+  & $Shell -ExecutionPolicy Bypass -File (Join-Path $Root 'scrape.ps1') -Full -MaxMinutes $script:PhaseBudgetMin
 }
 
 # Phase 2: per-lot permalinks. MoJ's AuctionInfo.aspx?token=<perLotToken> is a
@@ -168,19 +215,19 @@ FetchStep 'Phase 1: full scrape (new listings + backfill caseId)' {
 # lots have one. A small guaranteed slice each run accumulates across runs
 # without starving the phase below it; a big slice would just move the problem.
 FetchStep 'Phase 2: harvest per-lot MoJ permalinks (active)' {
-  & powershell.exe -ExecutionPolicy Bypass -File (Join-Path $Root 'enrich_links.ps1') -MaxLots 150 -DelayMs 900 -MaxMinutes ([Math]::Min(8, $script:PhaseBudgetMin))
+  & $Shell -ExecutionPolicy Bypass -File (Join-Path $Root 'enrich_links.ps1') -MaxLots 150 -DelayMs 900 -MaxMinutes ([Math]::Min(8, $script:PhaseBudgetMin))
 }
 
 # Phase 3: expert reports, now with caseIds the scrape backfilled this run.
 # Highest-value enrichment for the "spot undervalued lots" job, so it sits ahead
 # of images and maps.
 FetchStep 'Phase 3: enrich reports (active)' {
-  & powershell.exe -ExecutionPolicy Bypass -File (Join-Path $Root 'enrich_reports.ps1') -ActiveOnly -MaxItems 2000 -DelayMs 1200 -MaxMinutes $script:PhaseBudgetMin
+  & $Shell -ExecutionPolicy Bypass -File (Join-Path $Root 'enrich_reports.ps1') -ActiveOnly -MaxItems 2000 -DelayMs 1200 -MaxMinutes $script:PhaseBudgetMin
 }
 
 # Phase 4: images for active listings, including everything the scrape just found.
 FetchStep 'Phase 4: enrich images (active)' {
-  & powershell.exe -ExecutionPolicy Bypass -File (Join-Path $Root 'enrich_images.ps1') -ActiveOnly -MaxItems 2000 -DelayMs 400 -MaxMinutes $script:PhaseBudgetMin
+  & $Shell -ExecutionPolicy Bypass -File (Join-Path $Root 'enrich_images.ps1') -ActiveOnly -MaxItems 2000 -DelayMs 400 -MaxMinutes $script:PhaseBudgetMin
 }
 
 # Phase 5: aradi.io parcel polygons (fetched server-side, embedded so the
@@ -201,18 +248,41 @@ FetchStep 'Phase 4: enrich images (active)' {
 # Its own fixed ceiling, independent of $script:PhaseBudgetMin, so a starved
 # MoJ night no longer starves the map.
 Step 'Phase 5: enrich aradi polygons (active land rows)' {
-  & powershell.exe -ExecutionPolicy Bypass -File (Join-Path $Root 'enrich_aradi.ps1') -MaxItems 600 -DelayMs 250 -MaxMinutes 20
+  & $Shell -ExecutionPolicy Bypass -File (Join-Path $Root 'enrich_aradi.ps1') -MaxItems 600 -DelayMs 250 -MaxMinutes 20
 }
 
 # Phase 6: rebuild summary.json — the landing page (index.html) reads this
 # few-KB digest instead of the ~17 MB auctions.json.
 Step 'Phase 6: build landing-page summary' {
-  & powershell.exe -ExecutionPolicy Bypass -File (Join-Path $Root 'build_summary.ps1')
+  & $Shell -ExecutionPolicy Bypass -File (Join-Path $Root 'build_summary.ps1')
 }
 
 # Phase 7: resize all images to thumbnails to stay under GitHub Pages limits
 Step 'Phase 7: resize images' {
-  & powershell.exe -ExecutionPolicy Bypass -File (Join-Path $Root 'resize_images.ps1')
+  & $Shell -ExecutionPolicy Bypass -File (Join-Path $Root 'resize_images.ps1')
+}
+
+# Phase 7b: shrink the mirrored expert-report PDFs, for the same reason
+# Phase 7 shrinks images. MoJ serves these reports as scanned pages encoded
+# losslessly (Indexed/DeviceRGB + FlateDecode), which is how reports/ reached
+# 1.36 GB on its own - against GitHub Pages' documented 1 GB ceiling for a
+# published site.
+#
+# The script is conservative by design: it skips small files, which this
+# encoding already handles well, and keeps a rewrite only when the result is
+# genuinely smaller. Compressed files are tagged in their PDF metadata, so
+# repeated runs skip them instead of stacking JPEG generation loss.
+#
+# Both failure modes are non-fatal. Python or PyMuPDF missing just means the
+# PDFs stay large; it must never cost us the publish.
+Step 'Phase 7b: compress report PDFs' {
+  $py = Get-Command python -ErrorAction SilentlyContinue
+  if (-not $py) {
+    Write-Host "python not found - skipping report compression." -ForegroundColor Yellow
+  } else {
+    & $py.Source (Join-Path $Root 'compress_reports.py') `
+        --dir (Join-Path $Root 'reports') --max-minutes 20
+  }
 }
 
 # Phase 8: commit + push. Wrap git calls in try/catch so the harmless
@@ -236,7 +306,7 @@ Step 'Phase 8: commit + push' {
   } catch { Write-Host "lastRunAt stamp note: $($_.Exception.Message)" }
 
   try {
-    & git add auctions.js auctions.json summary.json images reports dashboard.html index.html enrich_images.ps1 enrich_reports.ps1 enrich_aradi.ps1 enrich_links.ps1 build_summary.ps1 resize_images.ps1 overnight_run.ps1 probe_report.ps1 2>&1 | Out-String | Write-Host
+    & git add auctions.js auctions.json summary.json images reports dashboard.html index.html enrich_images.ps1 enrich_reports.ps1 enrich_aradi.ps1 enrich_links.ps1 build_summary.ps1 resize_images.ps1 compress_reports.py overnight_run.ps1 probe_report.ps1 2>&1 | Out-String | Write-Host
   } catch { Write-Host "git add note: $($_.Exception.Message)" }
   $status = (& git status --porcelain 2>$null) -join "`n"
   if (-not $status) { Write-Host "nothing to commit"; return }
