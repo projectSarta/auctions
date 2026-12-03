@@ -1,15 +1,15 @@
 {
-    "generatedAt":  "2026-12-01T05:59:53Z",
-    "dataScrapedAt":  "2026-12-01 05:59:34",
+    "generatedAt":  "2026-12-03T18:54:49Z",
+    "dataScrapedAt":  "2026-12-03 18:54:10",
     "totals":  {
-                   "all":  6346,
+                   "all":  6434,
                    "active":  346
                },
-    "endingIn24h":  71,
-    "endingInWeek":  255,
-    "reAnnounced":  158,
-    "withReport":  76,
-    "withMap":  204,
+    "endingIn24h":  8,
+    "endingInWeek":  257,
+    "reAnnounced":  138,
+    "withReport":  80,
+    "withMap":  179,
     "categories":  [
                        {
                            "name":  "شركة / علامة تجارية",
@@ -18,33 +18,33 @@
                        },
                        {
                            "name":  "أرض/ مجمع",
-                           "active":  125,
-                           "total":  2284
+                           "active":  121,
+                           "total":  2291
                        },
                        {
                            "name":  "شقة/ مكتب",
-                           "active":  121,
-                           "total":  1312
+                           "active":  120,
+                           "total":  1321
                        },
                        {
                            "name":  "أُخرى",
-                           "active":  14,
-                           "total":  388
+                           "active":  28,
+                           "total":  401
                        },
                        {
                            "name":  "مركبة",
-                           "active":  86,
-                           "total":  2333
+                           "active":  77,
+                           "total":  2392
                        }
                    ],
     "closingSoon":  [
                         {
-                            "id":  55510,
+                            "id":  55553,
                             "category":  "مركبة",
-                            "court":  "تنفيذ عمان",
+                            "court":  "تنفيذ اربد",
                             "place":  "",
-                            "endDate":  "2026-12-01 10:10:00",
-                            "estimatedValue":  8500,
+                            "endDate":  "2026-12-03 21:00:47",
+                            "estimatedValue":  3000,
                             "currentAmount":  0,
                             "numBids":  0,
                             "serial":  1,
@@ -52,69 +52,69 @@
                             "hasMap":  false
                         },
                         {
-                            "id":  55511,
-                            "category":  "مركبة",
-                            "court":  "تنفيذ عمان",
-                            "place":  "",
-                            "endDate":  "2026-12-01 10:20:00",
-                            "estimatedValue":  10000,
-                            "currentAmount":  0,
-                            "numBids":  0,
-                            "serial":  1,
-                            "hasReport":  false,
+                            "id":  47367,
+                            "category":  "أرض/ مجمع",
+                            "court":  "تنفيذ معان",
+                            "place":  "سطح معان · اراضي معان",
+                            "endDate":  "2026-12-04 15:00:00",
+                            "estimatedValue":  29150,
+                            "currentAmount":  15000,
+                            "numBids":  1,
+                            "serial":  3,
+                            "hasReport":  true,
                             "hasMap":  false
                         },
                         {
-                            "id":  55512,
-                            "category":  "مركبة",
-                            "court":  "تنفيذ عمان",
-                            "place":  "",
-                            "endDate":  "2026-12-01 10:30:00",
-                            "estimatedValue":  11500,
-                            "currentAmount":  0,
-                            "numBids":  0,
-                            "serial":  1,
-                            "hasReport":  false,
-                            "hasMap":  false
+                            "id":  48835,
+                            "category":  "أرض/ مجمع",
+                            "court":  "تنفيذ مادبا",
+                            "place":  "الخطابية · اراضي مادبا",
+                            "endDate":  "2026-12-04 15:00:00",
+                            "estimatedValue":  102600,
+                            "currentAmount":  90000,
+                            "numBids":  1,
+                            "serial":  6,
+                            "hasReport":  true,
+                            "hasMap":  true
                         },
                         {
-                            "id":  55513,
-                            "category":  "مركبة",
-                            "court":  "تنفيذ عمان",
-                            "place":  "",
-                            "endDate":  "2026-12-01 10:40:00",
-                            "estimatedValue":  8500,
-                            "currentAmount":  0,
-                            "numBids":  0,
-                            "serial":  1,
-                            "hasReport":  false,
-                            "hasMap":  false
+                            "id":  49151,
+                            "category":  "أرض/ مجمع",
+                            "court":  "تنفيذ ذيبان",
+                            "place":  "العاليه · اراضي ذيبان",
+                            "endDate":  "2026-12-04 15:00:00",
+                            "estimatedValue":  1277,
+                            "currentAmount":  700,
+                            "numBids":  1,
+                            "serial":  5,
+                            "hasReport":  true,
+                            "hasMap":  true
                         },
                         {
-                            "id":  55514,
-                            "category":  "مركبة",
-                            "court":  "تنفيذ عمان",
-                            "place":  "",
-                            "endDate":  "2026-12-01 11:00:00",
-                            "estimatedValue":  7500,
-                            "currentAmount":  0,
-                            "numBids":  0,
-                            "serial":  1,
-                            "hasReport":  false,
-                            "hasMap":  false
+                            "id":  49153,
+                            "category":  "أرض/ مجمع",
+                            "court":  "تنفيذ ذيبان",
+                            "place":  "العاليه · اراضي ذيبان",
+                            "endDate":  "2026-12-04 15:00:00",
+                            "estimatedValue":  15360,
+                            "currentAmount":  8000,
+                            "numBids":  1,
+                            "serial":  5,
+                            "hasReport":  true,
+                            "hasMap":  true
                         },
                         {
-                            "id":  55515,
-                            "category":  "مركبة",
-                            "court":  "تنفيذ عمان",
-                            "place":  "",
-                            "endDate":  "2026-12-01 11:10:00",
-                            "estimatedValue":  7500,
-                            "currentAmount":  0,
-                            "numBids":  0,
-                            "serial":  1,
-                            "hasReport":  false,
-                            "hasMap":  false
+                            "id":  49158,
+                            "category":  "أرض/ مجمع",
+                            "court":  "تنفيذ ذيبان",
+                            "place":  "القريات · اراضي ذيبان",
+                            "endDate":  "2026-12-04 15:00:00",
+                            "estimatedValue":  13012,
+                            "currentAmount":  7000,
+                            "numBids":  1,
+                            "serial":  5,
+                            "hasReport":  true,
+                            "hasMap":  true
                         }
                     ],
     "bargains":  [
@@ -158,17 +158,17 @@
                          "hasMap":  false
                      },
                      {
-                         "id":  25201,
-                         "category":  "أرض/ مجمع",
-                         "court":  "تنفيذ اربد",
-                         "place":  "دوقره · اراضي اربد",
-                         "endDate":  "2026-12-02 15:00:00",
-                         "estimatedValue":  11847,
-                         "currentAmount":  0,
-                         "numBids":  0,
+                         "id":  29893,
+                         "category":  "شقة/ مكتب",
+                         "court":  "تنفيذ عمان / قسم شمال عمان",
+                         "place":  "صويلح · اراضي شمال عمان",
+                         "endDate":  "2026-12-16 15:00:00",
+                         "estimatedValue":  76800,
+                         "currentAmount":  38500,
+                         "numBids":  1,
                          "serial":  10,
-                         "hasReport":  true,
-                         "hasMap":  true
+                         "hasReport":  false,
+                         "hasMap":  false
                      },
                      {
                          "id":  26864,
@@ -184,16 +184,16 @@
                          "hasMap":  true
                      },
                      {
-                         "id":  36746,
-                         "category":  "شقة/ مكتب",
+                         "id":  47975,
+                         "category":  "أرض/ مجمع",
                          "court":  "تنفيذ مادبا",
-                         "place":  "خربة حنينا · اراضي مادبا",
-                         "endDate":  "2026-12-04 15:00:00",
-                         "estimatedValue":  90210,
-                         "currentAmount":  45400,
-                         "numBids":  2,
+                         "place":  "ماعين · اراضي مادبا",
+                         "endDate":  "2026-12-09 15:00:00",
+                         "estimatedValue":  136600,
+                         "currentAmount":  0,
+                         "numBids":  0,
                          "serial":  8,
-                         "hasReport":  false,
+                         "hasReport":  true,
                          "hasMap":  true
                      }
                  ]
