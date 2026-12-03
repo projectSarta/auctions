@@ -1,7 +1,10 @@
 name: Daily MoJ Auctions Scrape
 
-# Runs 6 slots/day: 01:17, 04:17, 14:47, 16:17, 19:17, 22:17 UTC.
-# In Amman time (UTC+3):        04:17, 07:17, 17:47, 19:17, 22:17, 01:17.
+# Runs 11 slots/day, all inside the permitted window:
+#   UTC   : 14:47 16:17 17:47 19:17 20:47 22:17 23:47 01:17 02:47 04:17 05:47
+#   Amman : 17:47 19:17 20:47 22:17 23:47 01:17 02:47 04:17 05:47 07:17 08:47
+# That is roughly every 90 minutes across the whole 14:00-08:00 UTC safe
+# stretch. None of them falls inside 08:00-14:00 UTC.
 #
 # The odd minutes are deliberate. Every slot used to sit at :00, and measured
 # across 22 consecutive runs only ONE started within 5 minutes of its slot:
@@ -27,6 +30,22 @@ name: Daily MoJ Auctions Scrape
 # "Enforce the no-run window" step below checks the real clock, and
 # overnight_run.ps1 re-checks before every phase that touches MoJ.
 #
+# Why 11 slots and not 6 (added 2026-12-03). Over 2026-12-01 to 12-03 the
+# published data went 52 hours without refreshing. Cause, read off the run
+# list: of the six slots due on 12-02, four were never created at all, and
+# the two that did fire arrived late at 12:43 and 13:51 UTC - both inside the
+# protected window, so both were correctly refused in about 45 seconds. On
+# 12-03 nothing was created by 10:20 UTC. So the drops and the lateness
+# compound: the evening slots that are safest get dropped, and the survivors
+# arrive hours late, in the window.
+#
+# The answer is redundancy, not a wider window. Extra slots cost almost
+# nothing because the "Skip if fresh" gate below turns a redundant run into a
+# ~45 second no-op, so real MoJ work still happens at most once per 2 hours no
+# matter how many slots fire. Expect more completed scrapes per day, not more
+# requests per scrape. If MoJ pressure ever looks like the problem, widen the
+# freshness gate from 2 hours rather than removing slots.
+#
 # MoJ's anti-bot blocks ~4 of 5 runs from GitHub's runner IPs. The "Skip if
 # fresh" step at the top of the job avoids doing work when a recent run
 # already succeeded — saves runner minutes AND reduces MoJ hit-frequency
@@ -34,7 +53,7 @@ name: Daily MoJ Auctions Scrape
 on:
   schedule:
     - cron: '17 1,4,16,19,22 * * *'
-    - cron: '47 14 * * *'
+    - cron: '47 2,5,14,17,20,23 * * *'
   workflow_dispatch: {}
 
 # Need write access to push the updated auctions.json + images + reports back to the repo.
