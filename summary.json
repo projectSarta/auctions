@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-05T05:32:24Z",
-  "dataScrapedAt": "2026-12-05 05:32:14",
+  "generatedAt": "2026-12-05T15:30:58Z",
+  "dataScrapedAt": "2026-12-05 15:30:51",
   "totals": {
-    "all": 6686,
-    "active": 859
+    "all": 6712,
+    "active": 883
   },
-  "endingIn24h": 4,
-  "endingInWeek": 311,
+  "endingIn24h": 64,
+  "endingInWeek": 342,
   "reAnnounced": 448,
-  "withReport": 427,
-  "withMap": 587,
+  "withReport": 423,
+  "withMap": 583,
   "categories": [
     {
       "name": "شركة / علامة تجارية",
@@ -18,7 +18,7 @@
     },
     {
       "name": "أرض/ مجمع",
-      "active": 526,
+      "active": 522,
       "total": 2490
     },
     {
@@ -33,62 +33,49 @@
     },
     {
       "name": "مركبة",
-      "active": 76,
-      "total": 2395
+      "active": 104,
+      "total": 2421
     }
   ],
   "closingSoon": [
     {
-      "id": 54924,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ بني كنانة",
-      "place": "حاتم · اراضي بني كنانة",
-      "endDate": "2026-12-05 15:00:00",
-      "estimatedValue": 76705.0,
+      "id": 55668,
+      "category": "أُخرى",
+      "court": "تنفيذ عمان / قسم شمال عمان",
+      "place": "",
+      "endDate": "2026-12-06 14:00:00",
+      "estimatedValue": 1605.0,
+      "currentAmount": 1205.0,
+      "numBids": 1,
+      "serial": 1,
+      "hasReport": false,
+      "hasMap": false
+    },
+    {
+      "id": 55692,
+      "category": "أُخرى",
+      "court": "تنفيذ اربد",
+      "place": "",
+      "endDate": "2026-12-06 14:00:00",
+      "estimatedValue": 10378.0,
       "currentAmount": 0.0,
       "numBids": 0,
       "serial": 1,
-      "hasReport": true,
-      "hasMap": true
+      "hasReport": false,
+      "hasMap": false
     },
     {
-      "id": 50171,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ البادية الشمالية",
-      "place": "ام الجمال · اراضي البادية الشمالية",
-      "endDate": "2026-12-05 15:00:00",
-      "estimatedValue": 37952.0,
-      "currentAmount": 18976.0,
-      "numBids": 1,
+      "id": 53714,
+      "category": "مركبة",
+      "court": "تنفيذ عمان / قسم شمال عمان",
+      "place": "",
+      "endDate": "2026-12-06 14:00:00",
+      "estimatedValue": 1300.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
       "serial": 3,
       "hasReport": true,
-      "hasMap": true
-    },
-    {
-      "id": 54939,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ الشونة الجنوبية",
-      "place": "غور الكفرين · اراضي الشونة الجنوبية",
-      "endDate": "2026-12-05 15:00:00",
-      "estimatedValue": 701405.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 1,
-      "hasReport": true,
-      "hasMap": true
-    },
-    {
-      "id": 54938,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ البادية الشمالية",
-      "place": "رحبة راكاد · اراضي البادية الشمالية",
-      "endDate": "2026-12-05 15:00:00",
-      "estimatedValue": 451708.0,
-      "currentAmount": 230000.0,
-      "numBids": 1,
-      "serial": 1,
-      "hasReport": true,
-      "hasMap": true
+      "hasMap": false
     },
     {
       "id": 55701,
@@ -115,6 +102,19 @@
       "serial": 4,
       "hasReport": true,
       "hasMap": false
+    },
+    {
+      "id": 53718,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ عمان / قسم شمال عمان",
+      "place": "ابو نصير · اراضي شمال عمان",
+      "endDate": "2026-12-06 15:00:00",
+      "estimatedValue": 346200.0,
+      "currentAmount": 320000.0,
+      "numBids": 4,
+      "serial": 3,
+      "hasReport": true,
+      "hasMap": true
     }
   ],
   "bargains": [
