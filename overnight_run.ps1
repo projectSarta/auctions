@@ -262,6 +262,38 @@ Step 'Phase 7: resize images' {
   & $Shell -ExecutionPolicy Bypass -File (Join-Path $Root 'resize_images.ps1')
 }
 
+# Phase 7a: delete mirrored reports for auctions that have closed.
+#
+# Pruning closed lots is what finally got the published site under GitHub
+# Pages' 1 GB ceiling (1104 MB -> 542.9 MB on 2026-12-06); compression alone
+# left it over the line. That was a one-off, but lots close every day, so
+# reports/ drifts back up and this is the recurring form.
+#
+# It runs BEFORE 7b deliberately: there is no point spending the compression
+# budget on a file that is about to be deleted.
+#
+# prune_reports.py refuses rather than guesses - it keeps any row whose
+# reportUrl is missing (deleting would leave no copy at all), keeps any
+# endDate it cannot parse, and aborts on an implausibly large batch. See its
+# docstring, and test_prune_reports.py for the cases that pin those down.
+#
+# --include-unreferenced also sweeps files no row points at any more, but only
+# when their row is closed AND still has a reportUrl, so an active row that
+# transiently lost its pdfPath keeps its file.
+#
+# Non-fatal, like 7b: no python just means reports/ stays large.
+Step 'Phase 7a: prune reports for closed auctions' {
+  $py = Get-Command python -ErrorAction SilentlyContinue
+  if (-not $py) {
+    Write-Host "python not found - skipping report prune." -ForegroundColor Yellow
+  } else {
+    & $py.Source (Join-Path $Root 'prune_reports.py') `
+        --dir (Join-Path $Root 'reports') `
+        --data (Join-Path $Root 'auctions.json') `
+        --include-unreferenced
+  }
+}
+
 # Phase 7b: shrink the mirrored expert-report PDFs, for the same reason
 # Phase 7 shrinks images. MoJ serves these reports as scanned pages encoded
 # losslessly (Indexed/DeviceRGB + FlateDecode), which is how reports/ reached
@@ -306,7 +338,7 @@ Step 'Phase 8: commit + push' {
   } catch { Write-Host "lastRunAt stamp note: $($_.Exception.Message)" }
 
   try {
-    & git add auctions.js auctions.json summary.json images reports dashboard.html index.html enrich_images.ps1 enrich_reports.ps1 enrich_aradi.ps1 enrich_links.ps1 build_summary.ps1 resize_images.ps1 compress_reports.py overnight_run.ps1 probe_report.ps1 2>&1 | Out-String | Write-Host
+    & git add auctions.js auctions.json summary.json images reports dashboard.html index.html enrich_images.ps1 enrich_reports.ps1 enrich_aradi.ps1 enrich_links.ps1 build_summary.ps1 resize_images.ps1 compress_reports.py prune_reports.py test_prune_reports.py overnight_run.ps1 probe_report.ps1 2>&1 | Out-String | Write-Host
   } catch { Write-Host "git add note: $($_.Exception.Message)" }
   $status = (& git status --porcelain 2>$null) -join "`n"
   if (-not $status) { Write-Host "nothing to commit"; return }

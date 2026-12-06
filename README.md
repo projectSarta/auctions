@@ -96,7 +96,7 @@ The MoJ site is the official listings portal for court-ordered auctions (vehicle
 
 ## Daily pipeline
 
-`overnight_run.ps1` runs 11× daily on `windows-latest` via GitHub Actions and goes through 9 phases.
+`overnight_run.ps1` runs 11× daily on `windows-latest` via GitHub Actions and goes through 10 phases.
 
 **The scrape runs first.** MoJ blocks us well before a run finishes, so whatever requests we win before the wall must go to the one phase that refreshes `endDate`, bid counts and new listings — not to image or report enrichment. It used to run third, behind two enrichment passes, which is why so little data was arriving.
 
@@ -111,6 +111,8 @@ The MoJ site is the official listings portal for court-ordered auctions (vehicle
 | 5 | `enrich_aradi.ps1` — pre-fetches parcel polygons server-side (aradi.io's `/api/plot` has no CORS headers, so the browser cannot do this) | no (aradi.io) |
 | 6 | `build_summary.ps1` — distils the multi-MB dataset into the few-KB `summary.json` the landing page reads | no |
 | 7 | `resize_images.ps1` — recompresses any image > 80 KB at > 600 px wide down to 600 px JPEG @ q=75 | no |
+| 7a | `prune_reports.py` — deletes mirrored reports for auctions whose `endDate` has passed, clearing `pdfPath` so the dashboard falls back to the `reportUrl` it already holds. Keeps any row with no `reportUrl`, any unparseable date, and refuses implausibly large batches | no |
+| 7b | `compress_reports.py` — re-encodes the scanned report PDFs that survived 7a; skips small files and keeps a rewrite only when it is genuinely smaller | no |
 | 8 | Stamps `lastRunAt`, `git add` everything (incl. `reports/`), commits, pushes to `main` — GitHub Pages auto-deploys | no |
 
 **Fail-fast.** Every MoJ-touching phase probes the site first. On the first refusal the run abandons all remaining fetch phases and goes straight to phases 6-8, so a blocked run still rebuilds the summary and commits what it has. Before this, a blocked run spent ~76 of its 80 minutes retrying a wall it had already found, while every step reported `success`.
@@ -128,9 +130,11 @@ The MoJ site is the official listings portal for court-ordered auctions (vehicle
 | `enrich_images.ps1` | Posts to `/AuctionsList.aspx/GetAuctionItemsImage` (JSON web method discovered in `AuctionsListScripts.js`'s `LoadAuctionsImages()`). Saves base64 payloads to `images/<id>.<ext>` after magic-byte sniffing (server lies about MIME — claims PNG but content is often JPEG). |
 | `enrich_reports.ps1` | Postbacks `lbtnViewAllImages` (not `lbtnDetails`!) to harvest the per-auction `frmDownloadReports.aspx?token=…` URL. Downloads the PDF locally. The token is stable per-auction, so URLs scraped once remain valid. |
 | `resize_images.ps1` | Shrinks anything > 80 KB and > 600 px wide to 600 px JPEG @ q=75. PNG → JPG conversion auto-retags `auction.image` field in JSON. |
+| `prune_reports.py` | Phase 7a. Deletes reports for closed lots to hold the published site under GitHub Pages' 1 GB ceiling. Refuses rather than guesses: no `reportUrl` means the file stays, an unparseable `endDate` means the row is not closed, and an implausibly large batch aborts the phase. |
+| `test_prune_reports.py` | **A real pytest suite, not a diagnostic one-shot** — unlike the `probe_*` / `test_*.ps1` scripts below. Pins down the cases where 7a must refuse to delete. Run `python -m pytest test_prune_reports.py -q`. |
 | `backfill_caseid.ps1` | Targeted walk of every listing page that extracts `(auctionId, caseId)` pairs from inline `SetAuctionData()` JS calls. Used when older rows are missing caseId. |
 | `download_existing_reports.ps1` | Bulk-downloads PDF for every row that has `reportUrl` but no `pdfPath` yet (used after the lbtnDetails → lbtnViewAllImages migration to re-pull). |
-| `overnight_run.ps1` | The orchestrator that wires Phases 1-7b together. Re-execs itself under `pwsh` if started by Windows PowerShell 5.1 — Phase 8 serialises `auctions.json` in its own shell, and 5.1's `ConvertTo-Json` inflates it past GitHub's 100 MiB file limit. |
+| `overnight_run.ps1` | The orchestrator that wires Phases 1-7b together (7a prunes closed reports, 7b compresses what remains). Re-execs itself under `pwsh` if started by Windows PowerShell 5.1 — Phase 8 serialises `auctions.json` in its own shell, and 5.1's `ConvertTo-Json` inflates it past GitHub's 100 MiB file limit. |
 | `overnight_run2.ps1` / `_run3.ps1` / `_slow.ps1` | One-off recovery orchestrators (refresh scrape, deep caseId backfill, captcha-cooldown retry). |
 | `serve.ps1` | Local dev HTTP server (port 8123). Serves the static files PLUS `/api/auction`, `/api/bids`, `/api/report` — same routes as the Cloudflare Worker but using `curl --insecure` (so it can hit MoJ's incomplete SSL chain that Workers reject). |
 | `probe_*.ps1` / `test_*.ps1` | Diagnostic one-shots used during reverse-engineering of the MoJ endpoints. Safe to delete; kept as references. |
