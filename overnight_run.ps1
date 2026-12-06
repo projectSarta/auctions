@@ -62,16 +62,56 @@ if (-not $pwshCmd) {
   Write-Host "         GitHub's 100 MiB file limit, making the push fail." -ForegroundColor Yellow
 }
 
+# What this run actually did. Phase 8 builds the commit message from these, so
+# the git log says what HAPPENED rather than what was intended.
+#
+# This exists because the message used to be a fixed string - "enrich active
+# images + reports + fresh scrape" - stamped on every commit regardless. A run
+# inside the no-run window correctly refused all four MoJ phases and then
+# committed claiming it had scraped. That is the same "every step reported
+# success" failure the fail-fast logic was written to kill, just moved into the
+# commit message, where it is worse: the log is what you read months later when
+# reconstructing what the pipeline did on a given night.
+$script:PhasesRun      = @()   # short tags, in order
+$script:FetchPhasesRun = @()   # the subset that talked to MoJ
+$script:PhasesSkipped  = @()   # "tag (reason)"
+$script:InFetchStep    = $false
+
+# Short tags keyed by phase id, for a readable commit subject. A phase whose id
+# is not listed falls back to its full description: a new phase shows up
+# verbosely rather than vanishing from the message.
+$PhaseShortName = @{
+  '1' = 'scrape'; '2' = 'links'; '3' = 'reports'; '4' = 'images'; '5' = 'maps'
+  '6' = 'summary'; '7' = 'resize'; '7a' = 'prune'; '7b' = 'compress'
+}
+
+function Get-PhaseTag([string]$name) {
+  if ($name -match '^\s*Phase\s+(\S+?)\s*:\s*(.+)$') {
+    $id = $Matches[1]
+    if ($PhaseShortName.ContainsKey($id)) { return $PhaseShortName[$id] }
+    return ($Matches[2] -replace '\s*\(.*$', '').Trim()
+  }
+  return $name.Trim()
+}
+
 function Step([string]$name, [scriptblock]$cmd) {
   $ts = Get-Date -Format 'HH:mm:ss'
   $hdr = "`n[$ts] ===== $name ====="
   Add-Content -Path $Log -Value $hdr -Encoding UTF8
   Write-Host $hdr -ForegroundColor Cyan
-  try { & $cmd 2>&1 | Tee-Object -FilePath $Log -Append }
+  $tag = Get-PhaseTag $name
+  try {
+    & $cmd 2>&1 | Tee-Object -FilePath $Log -Append
+    $script:PhasesRun += $tag
+    if ($script:InFetchStep) { $script:FetchPhasesRun += $tag }
+  }
   catch {
     $err = "[$ts] ERROR in $name : $($_.Exception.Message)"
     Add-Content -Path $Log -Value $err -Encoding UTF8
     Write-Host $err -ForegroundColor Red
+    # Record it as attempted-but-failed rather than as clean work, so the
+    # commit message cannot claim a phase that threw.
+    $script:PhasesSkipped += "$tag (errored)"
   }
 }
 
@@ -146,6 +186,7 @@ function Skip-Phase([string]$name, [string]$why) {
   $msg = "[skip] $name - $why"
   Add-Content -Path $Log -Value $msg -Encoding UTF8
   Write-Host $msg -ForegroundColor Yellow
+  $script:PhasesSkipped += ("{0} ({1})" -f (Get-PhaseTag $name), $why)
 }
 
 # A phase that talks to MoJ. Skipped when the no-run budget is gone, and
@@ -177,7 +218,8 @@ function FetchStep([string]$name, [scriptblock]$cmd) {
   }
 
   $script:PhaseBudgetMin = $budget
-  Step $name $cmd
+  $script:InFetchStep = $true
+  try { Step $name $cmd } finally { $script:InFetchStep = $false }
 }
 
 # Start fresh log header
@@ -347,9 +389,32 @@ Step 'Phase 8: commit + push' {
   # and the house rule is that commit messages carry no attribution lines.
   # Do not re-add one: this runs nightly, so a trailer here reaches every
   # commit the project makes.
-  $msg = "Overnight: enrich active images + reports + fresh scrape ($ts)"
+  # Subject names the MoJ phases that actually ran, because those are the ones
+  # that change the data; a run with none is a local rebuild and says so. The
+  # body records every phase either way, with the reason for each skip, so the
+  # log explains itself without needing the run's console output.
+  if ($script:FetchPhasesRun.Count -gt 0) {
+    $subject = "Overnight: {0} ({1})" -f (($script:FetchPhasesRun | Select-Object -Unique) -join ' + '), $ts
+  } else {
+    $subject = "Overnight: local rebuild, no MoJ phases ran ($ts)"
+  }
+
+  $bodyLines = @()
+  if ($script:PhasesRun.Count -gt 0) {
+    $bodyLines += "ran:     " + (($script:PhasesRun | Select-Object -Unique) -join ', ')
+  } else {
+    $bodyLines += "ran:     nothing"
+  }
+  if ($script:PhasesSkipped.Count -gt 0) {
+    $bodyLines += "skipped: " + ($script:PhasesSkipped -join '; ')
+  }
+
   try {
-    & git commit -m $msg 2>&1 | Out-String | Write-Host
+    # Not $args: that is an automatic variable, and this runs inside a
+    # scriptblock where it already means the block's own arguments.
+    $gitArgs = @('commit', '-m', $subject)
+    foreach ($line in $bodyLines) { $gitArgs += @('-m', $line) }
+    & git @gitArgs 2>&1 | Out-String | Write-Host
     & git push origin main 2>&1 | Out-String | Write-Host
   } catch { Write-Host "git commit/push note: $($_.Exception.Message)" }
 }
