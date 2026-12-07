@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-07T05:27:50Z",
-  "dataScrapedAt": "2026-12-07 05:27:40",
+  "generatedAt": "2026-12-07T18:22:41Z",
+  "dataScrapedAt": "2026-12-07 18:22:31",
   "totals": {
-    "all": 6720,
-    "active": 835
+    "all": 6749,
+    "active": 849
   },
-  "endingIn24h": 26,
-  "endingInWeek": 339,
-  "reAnnounced": 417,
-  "withReport": 374,
-  "withMap": 553,
+  "endingIn24h": 98,
+  "endingInWeek": 365,
+  "reAnnounced": 409,
+  "withReport": 362,
+  "withMap": 544,
   "categories": [
     {
       "name": "شركة / علامة تجارية",
@@ -18,32 +18,58 @@
     },
     {
       "name": "أرض/ مجمع",
-      "active": 479,
+      "active": 475,
       "total": 2491
     },
     {
       "name": "شقة/ مكتب",
-      "active": 232,
+      "active": 225,
       "total": 1371
     },
     {
       "name": "أُخرى",
-      "active": 25,
-      "total": 403
+      "active": 24,
+      "total": 406
     },
     {
       "name": "مركبة",
-      "active": 99,
-      "total": 2426
+      "active": 125,
+      "total": 2452
     }
   ],
   "closingSoon": [
     {
-      "id": 55685,
+      "id": 55680,
       "category": "مركبة",
-      "court": "تنفيذ عمان / قسم جنوب عمان",
+      "court": "تنفيذ اربد",
       "place": "",
-      "endDate": "2026-12-07 12:00:00",
+      "endDate": "2026-12-07 19:00:00",
+      "estimatedValue": 5000.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 1,
+      "hasReport": false,
+      "hasMap": false
+    },
+    {
+      "id": 55682,
+      "category": "مركبة",
+      "court": "تنفيذ اربد",
+      "place": "",
+      "endDate": "2026-12-07 20:00:00",
+      "estimatedValue": 1700.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 1,
+      "hasReport": false,
+      "hasMap": false
+    },
+    {
+      "id": 55626,
+      "category": "مركبة",
+      "court": "تنفيذ اربد",
+      "place": "",
+      "endDate": "2026-12-07 21:00:00",
       "estimatedValue": 500.0,
       "currentAmount": 0.0,
       "numBids": 0,
@@ -52,12 +78,12 @@
       "hasMap": false
     },
     {
-      "id": 55703,
-      "category": "مركبة",
+      "id": 55709,
+      "category": "أُخرى",
       "court": "تنفيذ اربد",
       "place": "",
-      "endDate": "2026-12-07 14:30:00",
-      "estimatedValue": 4000.0,
+      "endDate": "2026-12-07 22:00:00",
+      "estimatedValue": 450.0,
       "currentAmount": 0.0,
       "numBids": 0,
       "serial": 1,
@@ -65,12 +91,12 @@
       "hasMap": false
     },
     {
-      "id": 55645,
+      "id": 55700,
       "category": "مركبة",
-      "court": "تنفيذ الزرقاء",
+      "court": "تنفيذ اربد",
       "place": "",
-      "endDate": "2026-12-07 15:00:00",
-      "estimatedValue": 4000.0,
+      "endDate": "2026-12-07 22:00:00",
+      "estimatedValue": 1200.0,
       "currentAmount": 0.0,
       "numBids": 0,
       "serial": 1,
@@ -78,43 +104,17 @@
       "hasMap": false
     },
     {
-      "id": 54631,
-      "category": "أرض/ مجمع",
+      "id": 55631,
+      "category": "مركبة",
       "court": "تنفيذ اربد",
-      "place": "البارحه · اراضي اربد",
-      "endDate": "2026-12-07 15:00:00",
-      "estimatedValue": 68090.0,
-      "currentAmount": 55833.0,
-      "numBids": 1,
-      "serial": 2,
-      "hasReport": true,
-      "hasMap": true
-    },
-    {
-      "id": 54413,
-      "category": "شقة/ مكتب",
-      "court": "تنفيذ عمان / قسم شمال عمان",
-      "place": "خلدا · اراضي شمال عمان",
-      "endDate": "2026-12-07 15:00:00",
-      "estimatedValue": 98000.0,
-      "currentAmount": 78750.0,
-      "numBids": 1,
-      "serial": 2,
-      "hasReport": true,
-      "hasMap": true
-    },
-    {
-      "id": 54247,
-      "category": "شقة/ مكتب",
-      "court": "تنفيذ بني كنانة",
-      "place": "كفرسوم · اراضي بني كنانة",
-      "endDate": "2026-12-07 15:00:00",
-      "estimatedValue": 27930.0,
-      "currentAmount": 13965.0,
-      "numBids": 1,
-      "serial": 2,
-      "hasReport": true,
-      "hasMap": true
+      "place": "",
+      "endDate": "2026-12-07 23:00:00",
+      "estimatedValue": 1200.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 1,
+      "hasReport": false,
+      "hasMap": false
     }
   ],
   "bargains": [
