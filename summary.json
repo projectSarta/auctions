@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T22:51:51Z",
-  "dataScrapedAt": "2026-12-06 22:51:40",
+  "generatedAt": "2026-12-07T05:27:50Z",
+  "dataScrapedAt": "2026-12-07 05:27:40",
   "totals": {
     "all": 6720,
-    "active": 836
+    "active": 835
   },
-  "endingIn24h": 25,
-  "endingInWeek": 340,
+  "endingIn24h": 26,
+  "endingInWeek": 339,
   "reAnnounced": 417,
   "withReport": 374,
   "withMap": 553,
@@ -33,24 +33,11 @@
     },
     {
       "name": "مركبة",
-      "active": 100,
+      "active": 99,
       "total": 2426
     }
   ],
   "closingSoon": [
-    {
-      "id": 55538,
-      "category": "مركبة",
-      "court": "تنفيذ اربد",
-      "place": "",
-      "endDate": "2026-12-06 23:09:41",
-      "estimatedValue": 1000.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 1,
-      "hasReport": false,
-      "hasMap": false
-    },
     {
       "id": 55685,
       "category": "مركبة",
@@ -78,16 +65,16 @@
       "hasMap": false
     },
     {
-      "id": 51204,
-      "category": "أُخرى",
-      "court": "تنفيذ الموقر",
+      "id": 55645,
+      "category": "مركبة",
+      "court": "تنفيذ الزرقاء",
       "place": "",
       "endDate": "2026-12-07 15:00:00",
-      "estimatedValue": 93615.0,
+      "estimatedValue": 4000.0,
       "currentAmount": 0.0,
       "numBids": 0,
-      "serial": 2,
-      "hasReport": true,
+      "serial": 1,
+      "hasReport": false,
       "hasMap": false
     },
     {
@@ -104,17 +91,30 @@
       "hasMap": true
     },
     {
-      "id": 55645,
-      "category": "مركبة",
-      "court": "تنفيذ الزرقاء",
-      "place": "",
+      "id": 54413,
+      "category": "شقة/ مكتب",
+      "court": "تنفيذ عمان / قسم شمال عمان",
+      "place": "خلدا · اراضي شمال عمان",
       "endDate": "2026-12-07 15:00:00",
-      "estimatedValue": 4000.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 1,
-      "hasReport": false,
-      "hasMap": false
+      "estimatedValue": 98000.0,
+      "currentAmount": 78750.0,
+      "numBids": 1,
+      "serial": 2,
+      "hasReport": true,
+      "hasMap": true
+    },
+    {
+      "id": 54247,
+      "category": "شقة/ مكتب",
+      "court": "تنفيذ بني كنانة",
+      "place": "كفرسوم · اراضي بني كنانة",
+      "endDate": "2026-12-07 15:00:00",
+      "estimatedValue": 27930.0,
+      "currentAmount": 13965.0,
+      "numBids": 1,
+      "serial": 2,
+      "hasReport": true,
+      "hasMap": true
     }
   ],
   "bargains": [
