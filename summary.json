@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-09T16:23:36Z",
-  "dataScrapedAt": "2026-12-09 16:23:23",
+  "generatedAt": "2026-12-09T18:53:50Z",
+  "dataScrapedAt": "2026-12-09 18:53:34",
   "totals": {
-    "all": 6790,
-    "active": 731
+    "all": 6791,
+    "active": 760
   },
-  "endingIn24h": 96,
-  "endingInWeek": 336,
-  "reAnnounced": 355,
+  "endingIn24h": 97,
+  "endingInWeek": 346,
+  "reAnnounced": 384,
   "withReport": 280,
-  "withMap": 486,
+  "withMap": 509,
   "categories": [
     {
       "name": "شركة / علامة تجارية",
@@ -18,8 +18,8 @@
     },
     {
       "name": "أرض/ مجمع",
-      "active": 407,
-      "total": 2493
+      "active": 436,
+      "total": 2494
     },
     {
       "name": "شقة/ مكتب",
