@@ -1,7 +1,7 @@
 window.AUCTION_DATA = {
-  "scrapedAt": "2026-12-13 21:12:38",
+  "scrapedAt": "2026-12-14 07:12:39",
   "source": "https://auctions.moj.gov.jo/index.aspx",
-  "totalScraped": 6829,
+  "totalScraped": 6874,
   "pageLimit": 0,
   "inProgress": false,
   "categories": [
@@ -13,7 +13,7 @@ window.AUCTION_DATA = {
     {
       "token": "4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE",
       "name": "أرض/ مجمع",
-      "totalCount": 1371
+      "totalCount": 1367
     },
     {
       "token": "4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc",
@@ -28,7 +28,7 @@ window.AUCTION_DATA = {
     {
       "token": "4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY",
       "name": "مركبة",
-      "totalCount": 390
+      "totalCount": 425
     }
   ],
   "auctions": [
@@ -493,7 +493,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "30/03/2026"
       },
       "image": "images/14566.jpg",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "caseId": 10711110,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6JaZLbBMJLkBvVErmSOLe12sj-5YYIglYs6KBq-K0nHQ",
       "pdfPath": "reports/14566.pdf",
@@ -924,7 +924,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "29/10/2026"
       },
       "firstSeenAt": "2026-11-03T13:41:41Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:53Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:36Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6g8Vv8QbPGyMXbibg3oMYi-Sl4bAxEks86RQJU6YJeGw",
       "aradiPlot": {
         "status": "ok",
@@ -1523,7 +1523,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "30/03/2026"
       },
       "image": "images/16070.jpg",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "caseId": 10923949,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6jX1Ja9SgbDRmDN8GRxids8C1QGZ4Bga7HlYubFsZaKw",
       "pdfPath": "reports/16070.pdf",
@@ -6577,7 +6577,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/06/2026"
       },
       "firstSeenAt": "2026-07-02T05:03:50Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/20983.jpg",
       "announcementSerial": 4,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5KN_zKsoJdgZkjoGT163WqXuoL-Rj8uRPiDxVMnfxgbg",
@@ -10065,7 +10065,7 @@ window.AUCTION_DATA = {
       },
       "caseId": 12353279,
       "image": "images/25740.jpg",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 117,
@@ -17214,7 +17214,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "21/10/2026"
       },
       "firstSeenAt": "2026-10-28T20:22:37Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5KInUKKXi2tQhsGfh5QGxeCiELpLKhs8fD325jmqREUg",
       "pdfPath": "reports/29893.pdf",
       "image": "images/29893.jpg",
@@ -39745,7 +39745,7 @@ window.AUCTION_DATA = {
       "firstSeenAt": "2026-06-21T20:32:06Z",
       "image": "images/35925.png",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da45wc8Jaxd5jdpykUU7eS1T90Q8mWd_hStsVH9QpQ-rYA",
-      "lastSeenInListingAt": "2026-12-13T20:31:59Z",
+      "lastSeenInListingAt": "2026-12-14T06:31:53Z",
       "announcementSerial": 9
     },
     {
@@ -46864,7 +46864,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/10/2026"
       },
       "firstSeenAt": "2026-10-05T15:03:11Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:53Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 1,
@@ -55074,7 +55074,7 @@ window.AUCTION_DATA = {
       "image": "images/39138.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6yPsSGJX80lx4VDjIkbYrfmx_n5VZiYOIbqGZidE4gZQ",
       "pdfPath": "reports/39138.pdf",
-      "lastSeenInListingAt": "2026-12-13T20:33:01Z",
+      "lastSeenInListingAt": "2026-12-14T06:33:03Z",
       "announcementSerial": 5,
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4OR2XSo6zryeFGnjtvki2GHboW7CoweCo3zpmb-UbqPQ",
       "aradiPlot": {
@@ -72911,7 +72911,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/10/2026"
       },
       "firstSeenAt": "2026-11-03T13:40:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:02Z",
+      "lastSeenInListingAt": "2026-12-14T06:31:56Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da67PnCtIjlsMIikU8RbATu2Sbuur-CVm6I0gnEmWM1G8Q",
       "pdfPath": "reports/40149.pdf",
       "image": "images/40149.jpg",
@@ -72968,7 +72968,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/10/2026"
       },
       "firstSeenAt": "2026-11-03T13:40:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:02Z",
+      "lastSeenInListingAt": "2026-12-14T06:31:56Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4cI66myDpXmmLlq5GvVi_zWnOsZRxfm8nxUVsThO-OhA",
       "pdfPath": "reports/40151.pdf",
       "image": "images/40151.jpg",
@@ -76128,7 +76128,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/04/2026"
       },
       "image": "images/40977.jpg",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "caseId": 11730849,
       "announcementSerial": 10,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DlY9_L4kkCpGvQpzefVy8b7usS-NKCzMVYhMSTF06Kg",
@@ -79177,7 +79177,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/04/2026"
       },
       "image": "images/41944.jpg",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "caseId": 12601448,
       "announcementSerial": 9,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da452UtcAY6YkL9W0RN43HRJvmpwJ_63i2VVEOjkgz3Ppw",
@@ -80143,7 +80143,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/11/2026"
       },
       "firstSeenAt": "2026-11-03T13:41:48Z",
-      "lastSeenInListingAt": "2026-12-13T20:33:01Z",
+      "lastSeenInListingAt": "2026-12-14T06:33:03Z",
       "aradiPlot": {
         "status": "ok",
         "village": 373,
@@ -88896,7 +88896,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/11/2026"
       },
       "firstSeenAt": "2026-11-03T13:42:02Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:40Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "no-codes"
       },
@@ -94423,7 +94423,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/10/2026"
       },
       "firstSeenAt": "2026-11-03T13:40:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:02Z",
+      "lastSeenInListingAt": "2026-12-14T06:31:56Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4D9JFfQ7T4Sn978-zs36kyUqetRfCnwt4lLQXWP9KjlQ",
       "pdfPath": "reports/43680.pdf",
       "image": "images/43680.jpg",
@@ -108746,7 +108746,7 @@ window.AUCTION_DATA = {
       "image": "images/44820.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q",
       "pdfPath": "reports/44820.pdf",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "announcementSerial": 6,
       "aradiPlot": {
         "status": "ok",
@@ -108885,7 +108885,7 @@ window.AUCTION_DATA = {
       "caseId": 15240449,
       "image": "images/44825.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "announcementSerial": 6,
       "aradiPlot": {
         "status": "ok",
@@ -111035,7 +111035,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "13/09/2026"
       },
       "firstSeenAt": "2026-09-22T12:12:58Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/44868.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da44TJt08vhW3HcZpnUdm7EKMceDXvF0FLL-JgaqCxTgoQ"
     },
@@ -124034,7 +124034,7 @@ window.AUCTION_DATA = {
       },
       "image": "images/45751.jpg",
       "caseId": 13232257,
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "announcementSerial": 9,
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJHVl6MakReJpBIUL6nKIUsEBNPGnflLRPKMmPAK7C-44"
     },
@@ -124483,7 +124483,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/08/2026"
       },
       "firstSeenAt": "2026-08-18T02:14:22Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/45787.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5swH--ixQOepOjL81KB5P2tUwEj_C1kab4TlycZLmDLg",
       "announcementSerial": 2
@@ -124725,7 +124725,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "12/07/2026"
       },
       "firstSeenAt": "2026-08-07T00:51:13Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:53Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/45862.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -141862,7 +141862,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "04/06/2026"
       },
       "firstSeenAt": "2026-07-01T21:03:47Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:09Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:02Z",
       "image": "images/46898.jpg",
       "announcementSerial": 4,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da58otwmGTn7wf4ZBI0MvYSAx26hGZtFxJ7pDb0D7Wx_0Q",
@@ -141995,7 +141995,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "04/06/2026"
       },
       "firstSeenAt": "2026-07-01T21:03:47Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:13Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/46899.jpg",
       "announcementSerial": 4,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7PnjfnEWj9y7K0g6AhOs7t09ETHE16CsMqX6OeIhoxMw",
@@ -172859,7 +172859,7 @@ window.AUCTION_DATA = {
       "image": "images/47981.jpg",
       "caseId": 14367438,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 109,
@@ -172917,7 +172917,7 @@ window.AUCTION_DATA = {
       "image": "images/47982.jpg",
       "caseId": 14367438,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6xf2ZAHjovQ22P1TRP6T7H3YF7vZSx9gF_do1pKqQB3Q",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 109,
@@ -175570,7 +175570,7 @@ window.AUCTION_DATA = {
       },
       "image": "images/48128.jpg",
       "caseId": 15533272,
-      "lastSeenInListingAt": "2026-12-13T20:32:02Z",
+      "lastSeenInListingAt": "2026-12-14T06:31:56Z",
       "announcementSerial": 3,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6AvlAfCRYIeK_BHJV2NFa_dK-K7cIDpAbDIMbPzD5kaw",
       "pdfPath": "reports/48128.pdf",
@@ -184520,7 +184520,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "29/03/2026"
       },
       "image": "images/48463.jpg",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "caseId": 14505836,
       "announcementSerial": 3,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6PxK3_Rj0Lby2J7ZZbCVZy1CIoKW-vQgYtPKsxji3RpA",
@@ -197760,7 +197760,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "13/04/2026"
       },
       "image": "images/48689.jpg",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 48690,
@@ -201283,7 +201283,7 @@ window.AUCTION_DATA = {
       "caseId": 15512243,
       "image": "images/48759.png",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DvhfRa_fsWYVPl_SJrn6VO_o8CFkxZ3ROm4d8lon11A",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJ4WwUd5eDnZbyzJbgIvHbvaT0ELlVAprbPVYJQMzkGoE",
       "announcementSerial": 3
     },
@@ -202031,7 +202031,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/03/2026"
       },
       "image": "images/48784.jpg",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "caseId": 15343228,
       "announcementSerial": 4,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7-EoW5qUAMz6lrm6YQgBLNDc_3s5h7CdKY02XQGJv9zw",
@@ -217578,7 +217578,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "11/02/2026"
       },
       "caseId": 15236557,
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/49182.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6p0CP6by8VoWApRiJciXfPJsLuVnQmPyxEnDKFc1xKoA",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJzkEQzlnp4AlBKUPFl4rgJn8kH6h9hK8W3uaRBauRpzQ",
@@ -235846,7 +235846,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/04/2026"
       },
       "caseId": 10249008,
-      "lastSeenInListingAt": "2026-12-13T20:33:01Z",
+      "lastSeenInListingAt": "2026-12-14T06:33:03Z",
       "announcementSerial": 4,
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4vKN97Bu6dAiAffL3Z0nfCLvLGBkEMDp4Tet38Mbmp54",
       "aradiPlot": {
@@ -236030,7 +236030,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/04/2026"
       },
       "caseId": 10249008,
-      "lastSeenInListingAt": "2026-12-13T20:33:01Z",
+      "lastSeenInListingAt": "2026-12-14T06:33:03Z",
       "announcementSerial": 5,
       "aradiPlot": {
         "status": "ok",
@@ -247321,7 +247321,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/04/2026"
       },
       "image": "images/49612.jpg",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 62,
@@ -248400,7 +248400,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/09/2026"
       },
       "firstSeenAt": "2026-10-05T14:48:22Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7H0LaeyXJXgT8gp14GQEWQioE6WNsIpKPElZIMocN78A",
       "pdfPath": "reports/49663.pdf",
       "image": "images/49663.jpg",
@@ -249867,7 +249867,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/03/2026"
       },
       "image": "images/49744.jpg",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 570,
@@ -264792,7 +264792,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "30/03/2026"
       },
       "image": "images/50039.jpg",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 1,
@@ -272622,7 +272622,7 @@ window.AUCTION_DATA = {
       },
       "caseId": 15276906,
       "image": "images/50158.jpg",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 571,
@@ -275930,7 +275930,7 @@ window.AUCTION_DATA = {
       "caseId": 15627037,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7Tawej00M7lEB7_ADis2jJMywtiepfJoV2zhIDHumhzw",
       "pdfPath": "reports/50176.pdf",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "announcementSerial": 5,
       "aradiPlot": {
         "status": "no-plot",
@@ -298379,7 +298379,7 @@ window.AUCTION_DATA = {
       },
       "image": "images/50404.jpg",
       "caseId": 15317044,
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "announcementSerial": 2,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4OfC14oUcUXLoV7qUieUv-11qDrMRsIECdgnxiKB4iCQ"
     },
@@ -306986,7 +306986,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "13/04/2026"
       },
       "image": "images/50497.jpg",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "caseId": 14425069,
       "announcementSerial": 2,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6MauuQbvkufLgLCxkCT05ts_se9pmFS18u1JaljlQ15A",
@@ -325337,7 +325337,7 @@ window.AUCTION_DATA = {
       },
       "image": "images/50597.jpg",
       "caseId": 15385731,
-      "lastSeenInListingAt": "2026-12-13T20:32:53Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 384,
@@ -326806,7 +326806,7 @@ window.AUCTION_DATA = {
       "caseId": 15872931,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5dh_uFy-AhHHJD8s0-tQjJQp7tyr0K68KRpeJUWxoo3A",
       "pdfPath": "reports/50619.pdf",
-      "lastSeenInListingAt": "2026-12-13T20:32:53Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:55Z",
       "announcementSerial": 5,
       "aradiPlot": {
         "status": "ok",
@@ -355290,7 +355290,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/05/2026"
       },
       "image": "images/50847.jpg",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "announcementSerial": 2,
       "aradiPlot": {
         "status": "ok",
@@ -364382,7 +364382,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/05/2026"
       },
       "caseId": 15247218,
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "announcementSerial": 4,
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJb-14PN_pp2Ls-FnMFwiwqc3T4NogqYmSacQ7ALnOcLQ"
     },
@@ -369595,7 +369595,7 @@ window.AUCTION_DATA = {
         "العدد": "20171",
         "تاريخ النشر": "10/05/2026"
       },
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/51000.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6_waOdBDrnrUAt_NsO-wv5I3oJeCVzwHMYd8UkkE4MMA",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJPK4lAkEEURG9dbPXdo-MNIjGAmLRIibp2Eyawo7--PM",
@@ -369648,7 +369648,7 @@ window.AUCTION_DATA = {
       "image": "images/51001.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6yPsSGJX80lx4VDjIkbYrfmx_n5VZiYOIbqGZidE4gZQ",
       "pdfPath": "reports/51001.pdf",
-      "lastSeenInListingAt": "2026-12-13T20:32:34Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:36Z",
       "announcementSerial": 4,
       "aradiPlot": {
         "status": "ok",
@@ -372506,7 +372506,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "12/05/2026"
       },
       "firstSeenAt": "2026-05-25T14:13:56Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6RhgTmSuXtJwdUPK4heGxD0ECMGl8su79VyeoqWtQg5Q",
       "image": "images/51035.jpg"
     },
@@ -394453,7 +394453,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "13/05/2026"
       },
       "firstSeenAt": "2026-06-06T05:06:49Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "announcementSerial": 2,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5WCuN0ggfexXHWhv99Ejnn7z5jpC5wsHo1c-RFnxHuyw",
       "image": "images/51204.jpg"
@@ -398821,7 +398821,7 @@ window.AUCTION_DATA = {
       "image": "images/51207.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7Tawej00M7lEB7_ADis2jJMywtiepfJoV2zhIDHumhzw",
       "pdfPath": "reports/51207.pdf",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 62,
@@ -407157,7 +407157,7 @@ window.AUCTION_DATA = {
       "firstSeenAt": "2026-05-25T14:02:30Z",
       "image": "images/51218.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6yPsSGJX80lx4VDjIkbYrfmx_n5VZiYOIbqGZidE4gZQ",
-      "lastSeenInListingAt": "2026-12-13T20:32:02Z",
+      "lastSeenInListingAt": "2026-12-14T06:31:56Z",
       "aradiPlot": {
         "status": "ok",
         "village": 8,
@@ -418046,7 +418046,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "21/05/2026"
       },
       "firstSeenAt": "2026-07-01T07:50:48Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/51309.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6solwnErug3I54xMcQdl341PQBTSRTVoEYQiuWoV2vPw",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfbI69KPKhxL0S2nq60ZEp94e1Jln6H2eEu_JXLHcAljj2BEtsqoqeGGdd6bzZ9iP8wyM--sNgKfHqaKQ5m8cVFM",
@@ -427987,7 +427987,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/05/2026"
       },
       "firstSeenAt": "2026-06-18T21:37:41Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJxqo8aKPkqWTB2zwHqgP538_AR2BX0wnlo6DLeMthZQc",
       "announcementSerial": 2
     },
@@ -435311,7 +435311,7 @@ window.AUCTION_DATA = {
       "firstSeenAt": "2026-06-13T20:20:02Z",
       "image": "images/51608.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5RO_mrlChyOMROXgyz64ElxUYqBaxkebL2cAoN2HUgqw",
-      "lastSeenInListingAt": "2026-12-13T20:31:59Z",
+      "lastSeenInListingAt": "2026-12-14T06:31:53Z",
       "announcementSerial": 3,
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vgTIHx4qwtzJBsfviXhuz8j6Ht9U78JeLm9XVD2AcY4D1ojcWsBjK8kD_Sndyoqb_W0saW4r3lxWeUpZyQY_iEEk8Djrcox-SihbyEW7Q3gtJ03sWIZy9oR4lnZpNh-PUJyJvCl1Y074M3VvGU4OQyw"
     },
@@ -435914,7 +435914,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "11/06/2026"
       },
       "firstSeenAt": "2026-07-07T15:44:13Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/51664.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -448577,7 +448577,7 @@ window.AUCTION_DATA = {
       },
       "firstSeenAt": "2026-06-19T06:29:30Z",
       "image": "images/51722.jpg",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6yFCACJtSunVfLyfoH46kXPlkNW6qsnQeymWlddLXuUg",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJbztshTx37a3Se1rmXDZAzJBNNpONHvVdIOwdbnuQ5Gc",
       "announcementSerial": 4
@@ -448778,7 +448778,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/06/2026"
       },
       "firstSeenAt": "2026-07-07T15:25:02Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:13Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/51728.jpg",
       "announcementSerial": 4,
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7EX94KKUgXSpTABr5pwabF0IIfX2m4j_X6aRwy5OtHmQ",
@@ -487227,7 +487227,7 @@ window.AUCTION_DATA = {
       },
       "firstSeenAt": "2026-06-29T06:10:02Z",
       "image": "images/51965.jpg",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6F3Al86sOcTbteHKo3KFIz2oDVDnPZ9zGDJtoAaShGcA",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJT-QIDOFMNK5aMGvLjAey8bNFHWHMYttu9_8vYyPUY4k",
       "announcementSerial": 2
@@ -543629,7 +543629,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/07/2026"
       },
       "firstSeenAt": "2026-07-26T22:55:08Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/52211.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da79B7jQOfwXLMFR0tz_7jDQEQZVDmIjOLCu3ioIQxxaUQ",
       "pdfPath": "reports/52211.pdf",
@@ -571234,7 +571234,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "30/06/2026"
       },
       "firstSeenAt": "2026-07-07T08:35:58Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/52256.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4ww5ZIWy2JU5J0rCx5fwmrkBEUfanV7YtVGlJ2zdX4Ow",
       "announcementSerial": 2,
@@ -592548,7 +592548,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/07/2026"
       },
       "firstSeenAt": "2026-07-08T15:08:42Z",
-      "lastSeenInListingAt": "2026-12-13T20:31:59Z",
+      "lastSeenInListingAt": "2026-12-14T06:31:53Z",
       "image": "images/52300.png",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7b-pfQ3bbnllFJEIJYOPUC0PmTDuhSSch0hJh7yZUkVw",
       "announcementSerial": 2,
@@ -592596,7 +592596,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/07/2026"
       },
       "firstSeenAt": "2026-07-08T15:08:42Z",
-      "lastSeenInListingAt": "2026-12-13T20:31:59Z",
+      "lastSeenInListingAt": "2026-12-14T06:31:53Z",
       "image": "images/52301.png",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7eUj-BFUMux5Z9kvzJQcyWs5pZs96M0IZueLQX72aF9g",
       "announcementSerial": 2,
@@ -594633,7 +594633,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/07/2026"
       },
       "firstSeenAt": "2026-07-28T20:12:19Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 1,
@@ -622934,7 +622934,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "14/07/2026"
       },
       "firstSeenAt": "2026-08-10T22:25:39Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:48Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:49Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 189,
@@ -639375,7 +639375,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/07/2026"
       },
       "firstSeenAt": "2026-08-02T16:47:13Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/52505.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -640978,7 +640978,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "13/07/2026"
       },
       "firstSeenAt": "2026-07-18T16:52:02Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/52517.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6FwzrfsCTw4AlC-73CH4hq22A3hGfBqtxBgICTwNHJXw",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJtywoiranIrwvexRLpx6g06fLXrZyY5SJZMPyEi6F9MU",
@@ -657208,7 +657208,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "12/07/2026"
       },
       "firstSeenAt": "2026-07-30T20:45:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/52631.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -671130,7 +671130,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/07/2026"
       },
       "firstSeenAt": "2026-08-09T16:21:35Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/52705.jpg",
       "aradiPlot": {
         "status": "no-plot",
@@ -697922,7 +697922,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "21/07/2026"
       },
       "firstSeenAt": "2026-08-19T22:19:38Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/52777.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -701556,7 +701556,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "28/07/2026"
       },
       "firstSeenAt": "2026-07-31T04:42:18Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/52806.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5Mj60LvXL-9zrtT1HoSOplLf28cgOxw2YZ9yz3uwu-Rw",
       "announcementSerial": 2
@@ -703169,7 +703169,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "27/07/2026"
       },
       "firstSeenAt": "2026-08-11T22:33:19Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 355,
@@ -736938,7 +736938,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/08/2026"
       },
       "firstSeenAt": "2026-09-01T18:59:47Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53010.jpg",
       "aradiPlot": {
         "status": "no-plot",
@@ -737288,7 +737288,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/08/2026"
       },
       "firstSeenAt": "2026-09-01T18:59:47Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53015.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -747308,7 +747308,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/08/2026"
       },
       "firstSeenAt": "2026-09-01T18:59:47Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:13Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53051.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -749790,7 +749790,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "11/08/2026"
       },
       "firstSeenAt": "2026-09-08T07:18:21Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 128,
@@ -751280,7 +751280,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/08/2026"
       },
       "firstSeenAt": "2026-09-08T07:18:21Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 171,
@@ -751854,7 +751854,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "04/08/2026"
       },
       "firstSeenAt": "2026-08-20T16:25:25Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53089.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -754401,7 +754401,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "04/08/2026"
       },
       "firstSeenAt": "2026-08-20T16:25:25Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53096.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -754528,7 +754528,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/08/2026"
       },
       "firstSeenAt": "2026-09-08T07:18:21Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 62,
@@ -759202,7 +759202,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "12/08/2026"
       },
       "firstSeenAt": "2026-09-08T07:18:21Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 1,
@@ -761681,7 +761681,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/08/2026"
       },
       "firstSeenAt": "2026-09-13T14:00:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53159.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7FJpwlE33CC4_A12vH0vkrSj0pnGcJW1vsOck-XxaUPA",
       "aradiPlot": {
@@ -766872,7 +766872,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/08/2026"
       },
       "firstSeenAt": "2026-09-08T07:18:21Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 349,
@@ -773499,7 +773499,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/08/2026"
       },
       "firstSeenAt": "2026-09-06T17:58:47Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:02Z",
+      "lastSeenInListingAt": "2026-12-14T06:31:56Z",
       "image": "images/53230.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -773608,7 +773608,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "19/08/2026"
       },
       "firstSeenAt": "2026-09-13T14:29:25Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:48Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:49Z",
       "image": "images/53231.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6qQAiESmUIY7nYEpRYVE6QWTr8ioFQJ29JqdEsctl7Gw",
       "pdfPath": "reports/53231.pdf",
@@ -774316,7 +774316,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/08/2026"
       },
       "firstSeenAt": "2026-09-13T14:29:25Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:53Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:55Z",
       "image": "images/53233.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da49dpJBIxh537oMeSybBwUALyiuZm8U8y9x3alTuhGlkQ",
       "pdfPath": "reports/53233.pdf",
@@ -774971,7 +774971,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/08/2026"
       },
       "firstSeenAt": "2026-08-23T19:20:38Z",
-      "lastSeenInListingAt": "2026-12-13T20:31:59Z",
+      "lastSeenInListingAt": "2026-12-14T06:31:53Z",
       "image": "images/53240.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4Wc4evVq_7Ifx9rfrwKzc3oCIfsiI3a5CjDTwopay8uQ",
       "announcementSerial": 2,
@@ -786306,7 +786306,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/08/2026"
       },
       "firstSeenAt": "2026-09-13T14:29:25Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53319.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5VnO9gXPQZC-InRZt7iBXovzbatQNyvanhZxtwPcjRkg",
       "pdfPath": "reports/53319.pdf",
@@ -786547,7 +786547,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/08/2026"
       },
       "firstSeenAt": "2026-09-01T18:59:47Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53322.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6ZBF94cW-mFKCG9Ygg3Cpnc25eJK-d9wp7IL-f4U2Jjg",
       "announcementSerial": 2,
@@ -791209,7 +791209,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/08/2026"
       },
       "firstSeenAt": "2026-09-08T07:18:21Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJMkpQT3HJJhg_kCU5HAJnEgPgK05IRGG9cbq0ITgxOII"
     },
     {
@@ -801158,7 +801158,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/08/2026"
       },
       "firstSeenAt": "2026-09-13T14:00:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53399.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6R7z3kU8_0BQaGIIoWQjLj2DT34BltGKaBz0J-PfvB3Q",
       "pdfPath": "reports/53399.pdf",
@@ -801753,7 +801753,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/08/2026"
       },
       "firstSeenAt": "2026-09-01T18:59:47Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53408.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6yH9uXbnYJc_aUR0U8Ey7wA_BNwXYNNmexgr61vRtdCA",
       "announcementSerial": 1
@@ -802825,7 +802825,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/09/2026"
       },
       "firstSeenAt": "2026-09-01T18:59:47Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53421.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6k8H_mCq7sDx0XlQOAY8xd5JcVNhGwViZ9PJyHuWoL-A",
       "announcementSerial": 1
@@ -806330,7 +806330,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/09/2026"
       },
       "firstSeenAt": "2026-09-25T19:47:51Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53442.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4P4tNLolRSg7lpz4vCz1MKdZqKA1d44n82zLfK0wKFcQ",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJjax0YHszd6ac25hPJvhBaaMKGuk3FNMB_72UxSP7jI4"
@@ -806490,7 +806490,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "27/08/2026"
       },
       "firstSeenAt": "2026-09-13T14:29:25Z",
-      "lastSeenInListingAt": "2026-12-13T05:45:01Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53445.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5M_yNTN_j6Zo6H6wjIhf5Jk7XylAaQT1CZ0qCJaBdOEw",
       "aradiPlot": {
@@ -810409,7 +810409,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/08/2026"
       },
       "firstSeenAt": "2026-09-03T12:01:58Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53465.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7vYcGC7RC7Y9fZyipJFYX3tk33FH3-5-8E-Kk-JNLRaQ",
       "announcementSerial": 1
@@ -810912,7 +810912,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/09/2026"
       },
       "firstSeenAt": "2026-10-03T06:01:52Z",
-      "lastSeenInListingAt": "2026-12-13T05:45:01Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 120,
@@ -811627,7 +811627,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "13/08/2026"
       },
       "firstSeenAt": "2026-09-03T12:01:58Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53479.jpg",
       "announcementSerial": 1
     },
@@ -811680,7 +811680,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/09/2026"
       },
       "firstSeenAt": "2026-11-03T13:57:42Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7FE6oMspsq928FLUHGUNL8d1RsaGL9nyrZ5EhLyhhdSg",
       "pdfPath": "reports/53480.pdf",
       "image": "images/53480.jpg",
@@ -812492,7 +812492,7 @@ window.AUCTION_DATA = {
       "newspaper": "جريدة الرأي",
       "newspaperIssue": "0",
       "publishedAt": "10/08/2026",
-      "endDate": "2026-09-08 00:30:00",
+      "endDate": "2026-12-17 10:20:00",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=53494",
       "details": {
@@ -812521,7 +812521,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/08/2026"
       },
       "firstSeenAt": "2026-09-05T20:58:24Z",
-      "lastSeenInListingAt": "2026-12-03T16:41:38Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53494.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5xveD7oMjFZssWXkQrvWh5oPNjE4pZ4f0GhEdphxMzCA",
       "announcementSerial": 1
@@ -818799,7 +818799,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/08/2026"
       },
       "firstSeenAt": "2026-09-08T07:18:21Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 68,
@@ -819889,7 +819889,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5ICUu_KKYAHUlypoMPqcjtRl1hlhPbxc2SQB5tg09kfA",
       "pdfPath": "reports/53526.pdf",
       "aradiPlot": {
@@ -821177,7 +821177,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "31/08/2026"
       },
       "firstSeenAt": "2026-09-13T14:29:25Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53541.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5Rl92emyM8MSqaxVZVhioVLTPg8ktADnEUhvw56zPG2w",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfbI69KPKhxL0S2nq60ZEp94e1Jln6H2eEu_JXLHcAljjcTGBLdx73M1fj7_-Q9RG5uGLjBHGoCGUGw05WUrCYiM"
@@ -825101,7 +825101,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "31/08/2026"
       },
       "firstSeenAt": "2026-09-28T21:28:16Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:19Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:16Z",
       "image": "images/53561.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -828153,7 +828153,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/09/2026"
       },
       "firstSeenAt": "2026-10-01T00:57:22Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:48Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:55Z",
       "image": "images/53571.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -830008,7 +830008,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "07/09/2026"
       },
       "firstSeenAt": "2026-09-13T14:00:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 53584,
@@ -830662,7 +830662,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-12-13T05:45:01Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da47j8_GJ8O0GAmiObNaeg7JE955H9O9nxE5ZwB5aMU6xg",
       "aradiPlot": {
         "status": "ok",
@@ -833837,7 +833837,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/09/2026"
       },
       "firstSeenAt": "2026-09-10T18:52:44Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53608.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4i9BFlivrEqrX6hETkRDW6agRcLE7K8lnTrSm2TxK3pw",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJbZ9eC0LeFxj41ND-D_nbsu8tJA6HQks31gAeqfHxss8"
@@ -833942,7 +833942,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/09/2026"
       },
       "firstSeenAt": "2026-10-01T00:57:22Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:30Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:30Z",
       "image": "images/53610.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -835053,7 +835053,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6AZn4_J1ZqLOIrI3QmoJcYfAVu9vPd0awuDx7KR6vWgQ",
       "pdfPath": "reports/53618.pdf",
       "aradiPlot": {
@@ -835537,7 +835537,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7RfmEmwEeR-Qlm72NRpgzuWucxnRIHrX9n3yRCrpGkmg",
       "pdfPath": "reports/53624.pdf",
       "aradiPlot": {
@@ -835771,7 +835771,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "31/08/2026"
       },
       "firstSeenAt": "2026-10-05T15:04:11Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:19Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5RfzeNdExDkJGER8iLfFFbaT2MYLTHuIv4_2NZ08tCdQ",
       "pdfPath": "reports/53628.pdf",
       "image": "images/53628.jpg",
@@ -839925,7 +839925,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/09/2026"
       },
       "firstSeenAt": "2026-11-03T13:57:42Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 1,
@@ -841611,7 +841611,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-12-03T16:31:10Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4HHX6c_aaegZqzn1VwB0qGC93MnrxEr69Nu80EGeWHBA",
       "pdfPath": "reports/53669.pdf",
       "aradiPlot": {
@@ -841785,7 +841785,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6eyyCgoas3zBx_-0dL2vkQGDREL_4qiMmpAb5mgfIcMg",
       "pdfPath": "reports/53672.pdf",
       "aradiPlot": {
@@ -842136,7 +842136,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6LUgsOPQ9GLdfeWY_x3lXIz1VSxYdH8XHbWEEUMyY-SA",
       "pdfPath": "reports/53678.pdf",
       "aradiPlot": {
@@ -844291,7 +844291,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/09/2026"
       },
       "firstSeenAt": "2026-09-13T14:00:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53681.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4Uom-zEd54QAioRZ_20cxIuSxfenkyfwAWKEL5lPtK5A",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJE71cU2QHKg1gQETxdPDlM9fV41nZ18lk9h7yoFduios"
@@ -844612,7 +844612,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/09/2026"
       },
       "firstSeenAt": "2026-09-13T14:00:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53687.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5hn5gS6CIxx8rZSosQ-SXvXewb53QibNvujcAH3w0dbQ",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJli91iV5RGrmNG8QcgBWtqnv-v_GjIpa0tUck_zROGQ4"
@@ -852878,7 +852878,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/09/2026"
       },
       "firstSeenAt": "2026-10-05T14:48:05Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:48Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:55Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4wR8E9Z79RRFAcC72D4V8XTaoEsud3IKZkDcxJeOg_yg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6dNGyl2YzvWCkST662pUn2RXamlyhbrLNEAgnCIGMuog",
       "pdfPath": "reports/53712.pdf",
@@ -859082,7 +859082,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "07/09/2026"
       },
       "firstSeenAt": "2026-09-14T15:09:26Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53721.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6QqILNkX1HCaaINt4xc_bdv34aiDKquYcEfWt1-dzdyA",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJkNVDgpfEOUHbvrxI3kJ9eBwwjCeL531ggPSDyGQ-TEM"
@@ -859188,7 +859188,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "13/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da60Y-mqTt9I7RPRakpQB4qb87F_AkrNKUnLp6QpglTdDQ",
       "pdfPath": "reports/53723.pdf",
       "image": "images/53723.jpg",
@@ -860200,7 +860200,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/09/2026"
       },
       "firstSeenAt": "2026-09-18T11:58:40Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53735.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7X2UEfGmLWa0rssf-NqmFRMCJd8hWOu2klAfOTB6OPzw",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJ10-ow99uqBsDAZJdlmLCcjit43kMXX4i8GZkn3e0DWI"
@@ -860419,7 +860419,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/09/2026"
       },
       "firstSeenAt": "2026-09-15T23:56:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53737.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5gC9U1olUy79PNpzZFlsLLWnomHx_b8ciJi_balah7EQ"
     },
@@ -860952,7 +860952,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/09/2026"
       },
       "firstSeenAt": "2026-09-18T11:58:40Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53743.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5GooXW7aDWPWoLQRc93ZT8OrEQb5WkZ9nKtn92Zz-2CQ",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJVg42tZv7KiTbl9_lZ56cl3vAckBClau8AntGXpbOAyg"
@@ -864349,7 +864349,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "13/09/2026"
       },
       "firstSeenAt": "2026-09-15T23:56:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53764.png"
     },
     {
@@ -864829,7 +864829,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "13/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da55WkyLV4lVZvtymWGlZYoCKELHLqIANHBd0NOvx-rpsA",
       "aradiPlot": {
         "status": "ok",
@@ -867281,7 +867281,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/09/2026"
       },
       "firstSeenAt": "2026-10-08T02:14:42Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da50AgaqKOlxVo6aPh_55vSVdpcw_ZV7Yp5QFZKP7y8zeA",
       "pdfPath": "reports/53785.pdf",
       "image": "images/53785.jpg",
@@ -869810,7 +869810,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/09/2026"
       },
       "firstSeenAt": "2026-10-09T02:43:44Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrJnHMfXFzJhWSZHyD9lu-OKwxMNmjUfcq7dNj2al9E8g",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7f_1e2V3aii1HCG7a60Kl5b5W__z9oJSHUj439AX6GCQ",
       "pdfPath": "reports/53806.pdf",
@@ -879616,7 +879616,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/09/2026"
       },
       "firstSeenAt": "2026-10-05T14:49:04Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:53Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4h65ueGoBLbWTscD6qEx-GLjhdYkPHPO7VgRoC4vKolw",
       "aradiPlot": {
         "status": "no-plot",
@@ -880097,7 +880097,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/08/2026"
       },
       "firstSeenAt": "2026-11-03T14:05:27Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 53839,
@@ -883576,7 +883576,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/09/2026"
       },
       "firstSeenAt": "2026-10-01T00:57:22Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 557,
@@ -886011,7 +886011,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/09/2026"
       },
       "firstSeenAt": "2026-09-22T12:12:58Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53907.jpg",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJaO4j_ukyMwnxop7Y5CTgGLvIKADwf0msYZfbIyUj2sk",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6kC9TRI42iB1bDQA0A7OK3e4Ghk3zOS1lhV-DQMVkWFg"
@@ -886114,7 +886114,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/09/2026"
       },
       "firstSeenAt": "2026-10-14T06:09:59Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrAeOW_EPGbzK9zcPyIfpdbbrFEkhUWEugtrpEc6_Dv4w",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da529rh-AFqFIX17m7puJWbcuwPWMhrerhm1Ugw-NjE9bg",
       "pdfPath": "reports/53909.pdf",
@@ -886224,7 +886224,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/09/2026"
       },
       "firstSeenAt": "2026-10-13T20:51:42Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrbGQbwo8UObXdai7PjfzIE4X-wMnxuSUb0ydh4x8eB5k",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7-lgGoTmSZqVjsZ-JTLnMR9Aa2ttLaVpXCPet0WmEkbA",
       "pdfPath": "reports/53911.pdf",
@@ -887377,7 +887377,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/09/2026"
       },
       "firstSeenAt": "2026-10-13T20:44:45Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrj4lpNcHaLOOwdO9dGFakP-ijwXbmK2JNZtjjsRyignQ",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7k2OhfnsRvuRQbwJBrCBl5nuQt-R2r_xfq7nl_fCLZLA",
       "pdfPath": "reports/53913.pdf",
@@ -887590,7 +887590,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/09/2026"
       },
       "firstSeenAt": "2026-10-13T20:44:45Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrTdWwKw3ECk_V0FaEfRRKFrgLCiX_WonKlU2FmIh9tMw",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4xepPKUGc6-PcpQ-LTWEd9EbGTjBCwe5YkqZyE3auV-A",
       "pdfPath": "reports/53915.pdf",
@@ -888060,7 +888060,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/09/2026"
       },
       "firstSeenAt": "2026-09-22T12:12:58Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53924.jpg",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJRZgCgkY-At-g4nr5V6gUxrPfeOzWh2-lbjnMWNf60qA",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da53OZLBiOaZqOZ5iK62kp9Q-TNkmmZ77qLwOXaCv8DCvA"
@@ -891051,7 +891051,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/09/2026"
       },
       "firstSeenAt": "2026-10-13T20:44:45Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrzM0-kMnLrL1Ty1LcVcNULvcgmVuFW53xxhDVOJI19y0",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7YJ_hvowUTQ1nxQffcy-gXyqSVq_5ADvgDf0QjCqWiXA",
       "pdfPath": "reports/53940.pdf",
@@ -892222,7 +892222,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/09/2026"
       },
       "firstSeenAt": "2026-09-22T19:21:55Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53951.jpg",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJ0pjEN0XMu0LObf5kv_pH2d1WEoUEoY3QDHkfnUB1R5M",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5aJyK6Sp749enpX2-EVW_6zEQKoNKIxovpDpSCUAXeOg"
@@ -892325,7 +892325,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "21/09/2026"
       },
       "firstSeenAt": "2026-10-05T14:50:12Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:24Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:24Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4-EODYMdPb2lAuId-I59bV39JGt2qY5Lwd5FhOAiobkE",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5rOIYb5M2N8KHwoisUSiNNagd5_u1PtxKeWdPF8hRt4A",
       "pdfPath": "reports/53953.pdf",
@@ -898319,7 +898319,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/09/2026"
       },
       "firstSeenAt": "2026-10-05T15:02:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:48Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:55Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da73fm_Ie7kqMyDM2bYwBYx7cD73b2vqvFnULjneY0U8fQ",
       "pdfPath": "reports/53957.pdf",
       "image": "images/53957.jpg",
@@ -898493,7 +898493,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/09/2026"
       },
       "firstSeenAt": "2026-09-23T12:27:57Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53962.jpg",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJzjUc5dqE7GbTxkMVey4KS0vDf_9oz5rPuhv1HZFA3zA",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5jQOB1nR7CXPWxnRD6g5tBc-5iqPOM0W6o1xwcg03lHQ"
@@ -898718,7 +898718,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/09/2026"
       },
       "firstSeenAt": "2026-09-23T19:26:00Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 53966,
@@ -898760,7 +898760,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/09/2026"
       },
       "firstSeenAt": "2026-09-23T19:26:00Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53966.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6d63yACeXo4G0T2JUzaTncwlHh8kE5woXAE3i3DfAB4Q",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJdSDZWAy_LqE0LVwaArmYAHc2EjlIGyJUX04Zr6rWt3M"
@@ -899427,7 +899427,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/09/2026"
       },
       "firstSeenAt": "2026-09-24T00:13:43Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 53979,
@@ -900093,7 +900093,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/09/2026"
       },
       "firstSeenAt": "2026-10-17T17:34:52Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPr2XxUT9yrZb4tPsYaDMC0zZFLgBIzoR6rIyfTttkyuMQ",
       "aradiPlot": {
         "status": "ok",
@@ -900651,7 +900651,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/09/2026"
       },
       "firstSeenAt": "2026-09-25T19:47:51Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/53997.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5Ci9yBxQHwIFU1AlWC-ug-cFsaeu1crQhDEyDGBZa6WA",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJlFPRAWkj7rpSICjk61ep8YHciQPjgJapWa2f0i0Ky7s"
@@ -901278,7 +901278,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 54017,
@@ -901417,7 +901417,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "27/09/2026"
       },
       "firstSeenAt": "2026-09-29T20:22:04Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/54019.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da45bcoZCYAOAo5PivX1Zq5eJT0k_cmf-0yDqhfy4VRW9g",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJ9cYfFWnsZ6NFSLe_BwYxpTHcbyIK_hal3rh_RXH0YLw"
@@ -901514,7 +901514,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/09/2026"
       },
       "firstSeenAt": "2026-09-27T12:44:30Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/54021.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7fbnlV8c9fMfjvEMOVEsWgXYkS0Hx8c_HftUjAeQU52A",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJRbqxnTjUa0Z8tZnnWxWv9i-r3A2qJ3evNFAFCEAhH98"
@@ -907391,7 +907391,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/09/2026"
       },
       "firstSeenAt": "2026-10-05T15:02:16Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:30Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:30Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4JTiSBi83U7RnFjVrMqVJk8XFKlhIy6enyGKkV3L4FPg",
       "pdfPath": "reports/54071.pdf",
       "image": "images/54071.jpg",
@@ -915307,7 +915307,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "30/09/2026"
       },
       "firstSeenAt": "2026-10-04T19:03:07Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/54132.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7HpQiD8A3lKovlBU5IsZoltTI0AV_oDheM7rF3bNBlew",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJZwkJGhaodrFSQ9O6SBzVuoE-KVq6VmE49-GkEjP0M8U"
@@ -920258,7 +920258,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "29/09/2026"
       },
       "firstSeenAt": "2026-10-05T09:33:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5i0mGaYh53GiG0T0g1ayo6nsmgacOkDhG_KUV7bhII_g",
       "pdfPath": "reports/54174.pdf",
       "image": "images/54174.jpg"
@@ -921681,7 +921681,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/09/2026"
       },
       "firstSeenAt": "2026-10-05T15:02:16Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:24Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:24Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4K-LuBRSMgs7l8sBwJebJKwlH12ds8YBZuT8BUA1IhkM",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da51AdneYdaoUTCAcKgjbd9Z6IzJXYKZn7hXM4C0GVdmww",
       "pdfPath": "reports/54186.pdf",
@@ -923674,7 +923674,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "29/09/2026"
       },
       "firstSeenAt": "2026-10-24T17:39:38Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7T4e9rWU7DK4Njs-OS-tepuHQS_uNoKwGEkaZO7tDgBw",
       "pdfPath": "reports/54208.pdf",
       "image": "images/54208.jpg",
@@ -925708,7 +925708,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "04/10/2026"
       },
       "firstSeenAt": "2026-10-05T15:02:58Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:24Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:24Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7btfix-jRtt7v0whD2TTB3BU1K5C6gCd4o1IgsBpQcLg",
       "pdfPath": "reports/54219.pdf",
       "image": "images/54219.jpg",
@@ -925873,7 +925873,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "29/09/2026"
       },
       "firstSeenAt": "2026-10-24T17:39:38Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrNdKfi3muJ1CWFGXH1SGM202ppSO8yv6sOuauf-BtwEg",
       "aradiPlot": {
         "status": "ok",
@@ -926542,7 +926542,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "04/10/2026"
       },
       "firstSeenAt": "2026-10-24T17:39:38Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 1,
@@ -926803,7 +926803,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "30/09/2026"
       },
       "firstSeenAt": "2026-10-06T19:53:18Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJoQ5Q1wIloyyD83ZjFk5gtxOpflZDWFtVlXxvo2sAywc"
     },
     {
@@ -927009,7 +927009,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/10/2026"
       },
       "firstSeenAt": "2026-10-26T00:39:54Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5NRipJgL8jktJFdBRLcW8CYlZSr1LFtHZhlSvSH8xqug",
       "pdfPath": "reports/54239.pdf",
       "image": "images/54239.jpg",
@@ -927872,7 +927872,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "27/09/2026"
       },
       "firstSeenAt": "2026-10-06T19:53:18Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJHipvnIppKhTAfePdfyXrr8828W_xCy5ibH3cQxnIcEU"
     },
     {
@@ -928988,7 +928988,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/10/2026"
       },
       "firstSeenAt": "2026-10-09T02:09:43Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJZj3pRs8G_TZaMOhm3gR5HprfqHwTTdYWb9VHw4rWXSM"
     },
     {
@@ -929037,7 +929037,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/10/2026"
       },
       "firstSeenAt": "2026-10-21T00:59:48Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:30Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:30Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6SbxjRTrpNR02YQwHgrBMqP05aL_AsHJKDwmV97IyoxA",
       "pdfPath": "reports/54265.pdf",
       "image": "images/54265.jpg",
@@ -929374,7 +929374,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/10/2026"
       },
       "firstSeenAt": "2026-10-21T01:00:24Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:30Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:30Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7F53BQvoM-trLH1X_WsJ0tkCUzONrP0-Rx1yhdD4424g",
       "pdfPath": "reports/54270.pdf",
       "image": "images/54270.jpg",
@@ -931217,7 +931217,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/10/2026"
       },
       "firstSeenAt": "2026-10-09T02:09:43Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJ7YS1ZdiYZCFox7_HnRYUPAjFB_N6whKAQkSEwOQ1taU"
     },
     {
@@ -932249,7 +932249,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/10/2026"
       },
       "firstSeenAt": "2026-10-23T18:57:07Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:48Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:49Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4Wdg18RGxEsUuUpW13rclxsDSgd5mPRbwwyNP3TLp6jo",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7bm9Z3b48GK3EhZl8RrVaPpMUxkDpw-RXwiku4AmNjNA",
       "pdfPath": "reports/54307.pdf",
@@ -932860,7 +932860,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/10/2026"
       },
       "firstSeenAt": "2026-10-23T18:57:16Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:24Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:24Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4xqy-kfIaCZvqny6XRqNr_h5t4yiakChniK9Ct640uD0",
       "aradiPlot": {
         "status": "no-plot",
@@ -932919,7 +932919,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/10/2026"
       },
       "firstSeenAt": "2026-10-23T18:57:29Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 261,
@@ -933080,7 +933080,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/10/2026"
       },
       "firstSeenAt": "2026-10-23T18:57:42Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 261,
@@ -933233,7 +933233,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/10/2026"
       },
       "firstSeenAt": "2026-10-23T18:57:42Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 261,
@@ -934631,7 +934631,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/10/2026"
       },
       "firstSeenAt": "2026-10-11T19:13:40Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJjQ4wYaNsDXxEZF2JMclSGnsNiMdJZBmegrqz-ki0r6A"
     },
     {
@@ -934675,7 +934675,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "04/10/2026"
       },
       "firstSeenAt": "2026-10-11T19:13:40Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJpUP80cHsEGwRxNxS2HdIDZbofmFQO2DpgsTPkP5VKOo"
     },
     {
@@ -935940,7 +935940,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "04/10/2026"
       },
       "firstSeenAt": "2026-10-13T20:24:39Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJcV_Ph1m3D3sI8uPsQ1MhuAXBmcNXCRz6JlAFAkYle34"
     },
     {
@@ -937139,7 +937139,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/10/2026"
       },
       "firstSeenAt": "2026-10-23T18:57:16Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:24Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:24Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4vauM3ICQa6ZcCQQvfbUXWVuk8lwMVKVakDSkPtv-90s",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4QVDQcny3hQJlN_MNgsuh8YudAvfUgVS-P-qPDjM2h-g",
       "pdfPath": "reports/54381.pdf",
@@ -942124,7 +942124,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "11/10/2026"
       },
       "firstSeenAt": "2026-10-23T18:57:57Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:24Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:24Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da57StJXAm7j71HQJMgJx07lHNHkDt6Gp-7pgfh9-2etjQ",
       "pdfPath": "reports/54417.pdf",
       "image": "images/54417.jpg",
@@ -942834,7 +942834,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/10/2026"
       },
       "firstSeenAt": "2026-10-13T20:24:39Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 54424,
@@ -944537,7 +944537,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "11/10/2026"
       },
       "firstSeenAt": "2026-10-26T00:40:27Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5eWb3_bKVBL-9ZUHE5lOQBMeZom4fjnAyr5cnjety-Ig",
       "pdfPath": "reports/54439.pdf",
       "image": "images/54439.jpg",
@@ -946323,7 +946323,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/10/2026"
       },
       "firstSeenAt": "2026-10-26T00:40:13Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4DUCuPLQegNlMZWv_6s5A_q4P2TUqt-qE9N17L4x7BRA",
       "pdfPath": "reports/54460.pdf",
       "image": "images/54460.jpg",
@@ -946778,7 +946778,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/10/2026"
       },
       "firstSeenAt": "2026-10-16T00:25:10Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJyhVV47iPo2gHzKDcz5AqaximIhmSMWwjLCCQgL113hk"
     },
     {
@@ -956310,7 +956310,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/10/2026"
       },
       "firstSeenAt": "2026-10-18T17:35:26Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJmPF963vYZuLzJn-rhqFxGM1hz2DWN20wkjF-LJYN3Ok"
     },
     {
@@ -956554,7 +956554,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/10/2026"
       },
       "firstSeenAt": "2026-10-18T17:35:26Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJ5l15QfY7-U1T1hwBp3J6JmK6m7ceqSHAej3dZijzawg"
     },
     {
@@ -957088,7 +957088,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/10/2026"
       },
       "firstSeenAt": "2026-10-18T17:35:26Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJlafohHaTMYxDdZLN2P5YOwqBKTNoLLCRZOIcbW1FN74"
     },
     {
@@ -957449,7 +957449,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/10/2026"
       },
       "firstSeenAt": "2026-10-26T00:40:57Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrpKGXUdp_JYrs-7PFnoZBJuvyxxeo8BiT9tkIodb_26o",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6GVA6QCMje60E1553wiJLpNBo3Rqg881zirQXyJmZLiw",
       "pdfPath": "reports/54519.pdf",
@@ -957510,7 +957510,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/10/2026"
       },
       "firstSeenAt": "2026-10-26T00:40:46Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrLNLQ5y4SyC4Zsy9PJ-g9uznGoeaAWZ7ShqDG_N4t7Pc",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7WCYKUj1rDbJxpnvobWnFA499ZW_oNMy-gRPZcjMyGBA",
       "pdfPath": "reports/54520.pdf",
@@ -957672,7 +957672,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/10/2026"
       },
       "firstSeenAt": "2026-11-03T13:39:49Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:09Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:02Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6O4VscSnvAeA0Duyb8C4i87Tdby6dY_GhkTzfMYecUJA",
       "pdfPath": "reports/54521.pdf",
       "image": "images/54521.jpg",
@@ -957836,7 +957836,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/10/2026"
       },
       "firstSeenAt": "2026-10-26T00:40:50Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5rEDTCzm9n-qcKpm4QeVt5QlNvHuUcup51JyurdWdObg",
       "pdfPath": "reports/54524.pdf",
       "image": "images/54524.jpg",
@@ -958322,7 +958322,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/10/2026"
       },
       "firstSeenAt": "2026-10-26T00:40:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7IPVE66iuU3lkanQidguqLt2sTmnCQ2sfcPsrsHbt-7Q",
       "pdfPath": "reports/54532.pdf",
       "image": "images/54532.jpg",
@@ -967073,7 +967073,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/10/2026"
       },
       "firstSeenAt": "2026-10-26T00:40:50Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrCNvV6FhYrmv23nrCu579ydS3l-0pYi1F8IWsUeYp47U",
       "aradiPlot": {
         "status": "ok",
@@ -971251,7 +971251,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/10/2026"
       },
       "firstSeenAt": "2026-10-26T00:41:30Z",
-      "lastSeenInListingAt": "2026-12-13T05:45:01Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 173,
@@ -971379,7 +971379,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "19/10/2026"
       },
       "firstSeenAt": "2026-10-21T19:00:12Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJQbz5adn_WFz1HlAuNa52zqMf_S02lHnQ2jKFj9n9LOQ"
     },
     {
@@ -971584,7 +971584,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "14/10/2026"
       },
       "firstSeenAt": "2026-10-21T19:00:12Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJhD60697JaIoXutUD5-SyV55eMYa6ReQlEJQpFTH_HNc"
     },
     {
@@ -971636,7 +971636,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/10/2026"
       },
       "firstSeenAt": "2026-10-26T00:41:30Z",
-      "lastSeenInListingAt": "2026-12-13T05:45:01Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 1,
@@ -971927,7 +971927,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/10/2026"
       },
       "firstSeenAt": "2026-10-26T00:41:17Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7E8t_2Zr6idFUAyKg3QhzinvCHaXcvfkbEmhl2_s9hwA",
       "pdfPath": "reports/54600.pdf",
       "image": "images/54600.png",
@@ -974918,7 +974918,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/10/2026"
       },
       "firstSeenAt": "2026-11-03T13:40:22Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:02Z",
+      "lastSeenInListingAt": "2026-12-14T06:31:56Z",
       "aradiPlot": {
         "status": "ok",
         "village": 598,
@@ -975063,7 +975063,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/10/2026"
       },
       "firstSeenAt": "2026-11-03T13:40:22Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:02Z",
+      "lastSeenInListingAt": "2026-12-14T06:31:56Z",
       "aradiPlot": {
         "status": "ok",
         "village": 598,
@@ -975200,7 +975200,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/10/2026"
       },
       "firstSeenAt": "2026-11-03T13:40:22Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:02Z",
+      "lastSeenInListingAt": "2026-12-14T06:31:56Z",
       "aradiPlot": {
         "status": "ok",
         "village": 594,
@@ -975431,7 +975431,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "19/10/2026"
       },
       "firstSeenAt": "2026-10-26T00:41:17Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 349,
@@ -977161,7 +977161,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/10/2026"
       },
       "firstSeenAt": "2026-11-03T13:40:22Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:30Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:30Z",
       "aradiPlot": {
         "status": "ok",
         "village": 511,
@@ -977514,7 +977514,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/10/2026"
       },
       "firstSeenAt": "2026-11-03T13:40:28Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:34Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:36Z",
       "aradiPlot": {
         "status": "ok",
         "village": 501,
@@ -977739,7 +977739,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "21/10/2026"
       },
       "firstSeenAt": "2026-10-26T00:41:30Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 128,
@@ -980004,7 +980004,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/10/2026"
       },
       "firstSeenAt": "2026-11-03T13:41:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:02Z",
+      "lastSeenInListingAt": "2026-12-14T06:31:56Z",
       "aradiPlot": {
         "status": "ok",
         "village": 62,
@@ -983218,7 +983218,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "21/10/2026"
       },
       "firstSeenAt": "2026-10-27T01:29:50Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJV711vGJGYLXFK0P4_ewW13Yo3LIvT9NZMYPQVZKyo5s"
     },
     {
@@ -990249,7 +990249,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/10/2026"
       },
       "firstSeenAt": "2026-10-27T01:29:50Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJaWYTmq8KQqGtQZ8wBgBJoHyid7h1L902vrjuvhWyyds"
     },
     {
@@ -990917,7 +990917,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "25/10/2026"
       },
       "firstSeenAt": "2026-11-03T13:55:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 130,
@@ -991268,7 +991268,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/10/2026"
       },
       "firstSeenAt": "2026-10-27T01:29:50Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 54727,
@@ -991454,7 +991454,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "25/10/2026"
       },
       "firstSeenAt": "2026-11-03T13:55:03Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 62,
@@ -994808,7 +994808,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "27/10/2026"
       },
       "firstSeenAt": "2026-11-03T13:55:16Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 62,
@@ -996411,7 +996411,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/10/2026"
       },
       "firstSeenAt": "2026-10-28T20:09:34Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4kNHpg2b6KRqgaUBdt9lrS73_D0prRFtWuggai3EqWJQ",
       "pdfPath": "reports/54768.pdf",
       "image": "images/54768.jpg",
@@ -1000447,7 +1000447,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/10/2026"
       },
       "firstSeenAt": "2026-11-03T13:55:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 62,
@@ -1001104,7 +1001104,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/10/2026"
       },
       "firstSeenAt": "2026-10-29T19:55:27Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJE_evTKH_J52o9STb1s_bXkxzX_fiaoIXvv2WFHp0nqU"
     },
     {
@@ -1001192,7 +1001192,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "27/10/2026"
       },
       "firstSeenAt": "2026-10-29T19:55:27Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJKaDKp6BgMfq5UGYUvpUM1-6thsV_c16OAVrlBe6cpU8"
     },
     {
@@ -1002067,7 +1002067,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/10/2026"
       },
       "firstSeenAt": "2026-10-29T19:55:27Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJxucz2ebcOOdyjM6qz-yN2ULMv3g5rKndA7MxZrszV4I",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6o6tRmE9m6JDI7GbAlQEeNBixzI4_4o5OiN0iZwTLI1A",
       "image": "images/54794.jpg"
@@ -1005077,7 +1005077,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "29/10/2026"
       },
       "firstSeenAt": "2026-11-01T19:44:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJrm9q6OAUZIsxKNlXKj_QGvwbXMjA4Sr9NX8Fneli7ak"
     },
     {
@@ -1006739,7 +1006739,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "27/10/2026"
       },
       "firstSeenAt": "2026-11-03T13:55:20Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 127,
@@ -1006963,7 +1006963,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "27/10/2026"
       },
       "firstSeenAt": "2026-11-03T13:41:41Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:13Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:10Z",
       "aradiPlot": {
         "status": "ok",
         "village": 127,
@@ -1007250,7 +1007250,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "27/10/2026"
       },
       "firstSeenAt": "2026-11-03T13:41:41Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:13Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:10Z",
       "aradiPlot": {
         "status": "ok",
         "village": 386,
@@ -1007415,7 +1007415,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "27/10/2026"
       },
       "firstSeenAt": "2026-11-03T13:41:41Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:13Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:10Z",
       "aradiPlot": {
         "status": "ok",
         "village": 132,
@@ -1009473,7 +1009473,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/11/2026"
       },
       "firstSeenAt": "2026-11-01T19:44:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJVyYJYXlWGG-X5ijM-v_edC72NvAtme6_K_zDGAks0sk"
     },
     {
@@ -1010077,7 +1010077,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/10/2026"
       },
       "firstSeenAt": "2026-11-03T13:40:22Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:34Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:36Z",
       "aradiPlot": {
         "status": "ok",
         "village": 500,
@@ -1010576,7 +1010576,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "29/10/2026"
       },
       "firstSeenAt": "2026-11-03T13:55:20Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 1,
@@ -1011630,7 +1011630,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "27/10/2026"
       },
       "firstSeenAt": "2026-11-02T22:56:19Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJxYZ0b6_sYBdiRbadJXyStcZCUSR-nYdbB97hYo2uqSU"
     },
     {
@@ -1015006,7 +1015006,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/11/2026"
       },
       "firstSeenAt": "2026-11-03T13:55:31Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 120,
@@ -1016721,7 +1016721,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "25/10/2026"
       },
       "firstSeenAt": "2026-11-15T14:30:46Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 349,
@@ -1029309,7 +1029309,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/11/2026"
       },
       "firstSeenAt": "2026-11-08T19:12:13Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJBEcmBlaMqUw0LYu_vZroJ8tqMXCdn2Q2J-lu5HqJIh8"
     },
     {
@@ -1029597,7 +1029597,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:54:58Z",
-      "lastSeenInListingAt": "2026-12-13T05:45:01Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 355,
@@ -1035616,7 +1035616,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/11/2026"
       },
       "firstSeenAt": "2026-11-11T02:38:06Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJy2Zj_egVimP2zcGPd4w7n194SNmECpcDVclRPCWNyYE"
     },
     {
@@ -1038913,7 +1038913,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "29/10/2026"
       },
       "firstSeenAt": "2026-11-15T14:39:26Z",
-      "lastSeenInListingAt": "2026-12-13T20:33:07Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 62,
@@ -1044412,7 +1044412,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/11/2026"
       },
       "firstSeenAt": "2026-11-11T02:38:06Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJ1XU7BMj5AXSVjLiGZ192m12D3kI4lKVrjD7u6oDWamU"
     },
     {
@@ -1044792,7 +1044792,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/08/2026"
       },
       "firstSeenAt": "2026-11-15T14:48:55Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55062.jpg",
       "aradiPlot": {
         "status": "no-plot",
@@ -1045219,7 +1045219,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/11/2026"
       },
       "firstSeenAt": "2026-11-11T21:36:29Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJx2YTwZaZfyh72ykZMcxgDBGR8CILbxOqt0CqsfUKdyg"
     },
     {
@@ -1046803,7 +1046803,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/11/2026"
       },
       "firstSeenAt": "2026-11-14T02:27:00Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJH8NZ1GD3YZsMvov0DH-3g87VLbKEXRgWsB6zrhT2cN8"
     },
     {
@@ -1051660,7 +1051660,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "11/11/2026"
       },
       "firstSeenAt": "2026-11-14T02:27:00Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJZ41ITTN5qublKTAb0S6JQgCUK8TdZfiyS2WL2ntQXzQ"
     },
     {
@@ -1051704,7 +1051704,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/11/2026"
       },
       "firstSeenAt": "2026-11-13T02:38:59Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJq1FOhST6o2Hpu_jby1PpdTY2H8NBbPS-QDRO8uCL9F0"
     },
     {
@@ -1055507,7 +1055507,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "05/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:30:46Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55139.jpg"
     },
     {
@@ -1055857,7 +1055857,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "12/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:30:46Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJVCOddScgrqZlgfdFltvVhW6sz9I09m5DkFcKeYrVceA"
     },
     {
@@ -1056220,7 +1056220,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:41:17Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:19Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 207,
@@ -1056903,7 +1056903,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:41:25Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:19Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 209,
@@ -1058005,7 +1058005,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-11-15T14:30:46Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJI5ypV5MhyVZdcQ5VxQC11_s3ToRKGegVLZd4LLQn7rk"
     },
     {
@@ -1058367,7 +1058367,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-11-17T23:30:54Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJ2uYMMI7uFNeeFn9p-3CfivpOkjbKBt3Io3qvMyqmYLM"
     },
     {
@@ -1058517,7 +1058517,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-11-18T22:23:58Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJSRVmBIYVksNCS41RyL8yVPNd5VIHE3OHyQlB2RPEQZ4"
     },
     {
@@ -1059173,7 +1059173,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "19/11/2026"
       },
       "firstSeenAt": "2026-11-21T20:41:26Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJdMxIRtHIs0WFwzbjqr60P2b7FevQyN7CmVglVF5XVj4"
     },
     {
@@ -1059217,7 +1059217,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "19/11/2026"
       },
       "firstSeenAt": "2026-11-21T20:41:26Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55200,
@@ -1059303,7 +1059303,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "12/11/2026"
       },
       "firstSeenAt": "2026-11-22T20:51:29Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu08VSyEeXffypmWsAijCVHT9RH_CvSmtzgfiGQXeC9GqJ65S_DI7Ji6ZTbyHz2GfR3TiB7Knf6u3V8j5SBcxrJfY"
     },
     {
@@ -1060336,7 +1060336,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "19/11/2026"
       },
       "firstSeenAt": "2026-11-24T14:51:49Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55298,
@@ -1064533,7 +1064533,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55470.jpg"
     },
     {
@@ -1064576,7 +1064576,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55447.jpg"
     },
     {
@@ -1064619,7 +1064619,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55432.jpg"
     },
     {
@@ -1064662,7 +1064662,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55476.jpg"
     },
     {
@@ -1064792,7 +1064792,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55370,
@@ -1067652,7 +1067652,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/11/2026"
       },
       "firstSeenAt": "2026-11-25T23:23:16Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55411,
@@ -1071175,7 +1071175,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "11/11/2026"
       },
       "firstSeenAt": "2026-11-26T23:22:13Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55482,
@@ -1081740,7 +1081740,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-11-29T21:57:13Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55537.jpg"
     },
     {
@@ -1081783,7 +1081783,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "25/11/2026"
       },
       "firstSeenAt": "2026-11-29T21:57:13Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55540.jpg"
     },
     {
@@ -1082355,7 +1082355,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-11-29T21:57:13Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55559.jpg"
     },
     {
@@ -1083454,7 +1083454,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "30/11/2026"
       },
       "firstSeenAt": "2026-12-01T05:13:14Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55605.jpg"
     },
     {
@@ -1088897,7 +1088897,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:26:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55375.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1089021,7 +1089021,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/12/2026"
       },
       "firstSeenAt": "2026-12-03T14:26:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/38741.jpg",
       "aradiPlot": {
         "status": "no-plot",
@@ -1089483,7 +1089483,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:26:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55271.jpg",
       "aradiPlot": {
         "status": "no-plot",
@@ -1089541,7 +1089541,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:26:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55241.png",
       "aradiPlot": {
         "status": "ok",
@@ -1089771,7 +1089771,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:26:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55273.jpg",
       "aradiPlot": {
         "status": "no-plot",
@@ -1089829,7 +1089829,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:26:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55226.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1090085,7 +1090085,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:26:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55281.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1090546,7 +1090546,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:26:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55668.jpg"
     },
     {
@@ -1090632,7 +1090632,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:26:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55670.jpg"
     },
     {
@@ -1090718,7 +1090718,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "19/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:26:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55638.jpg"
     },
     {
@@ -1090761,7 +1090761,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:26:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55719.jpg"
     },
     {
@@ -1090804,7 +1090804,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/12/2026"
       },
       "firstSeenAt": "2026-12-03T14:26:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55675.jpg"
     },
     {
@@ -1090847,7 +1090847,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:26:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55669.jpg"
     },
     {
@@ -1090890,7 +1090890,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/12/2026"
       },
       "firstSeenAt": "2026-12-03T14:26:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55712.jpg"
     },
     {
@@ -1090933,7 +1090933,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "30/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:26:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55711.jpg"
     },
     {
@@ -1090976,7 +1090976,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/12/2026"
       },
       "firstSeenAt": "2026-12-03T14:26:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55674.jpg"
     },
     {
@@ -1091019,7 +1091019,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/12/2026"
       },
       "firstSeenAt": "2026-12-03T14:26:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55639.jpg"
     },
     {
@@ -1092622,7 +1092622,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/12/2026"
       },
       "firstSeenAt": "2026-12-03T14:26:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55693.jpg"
     },
     {
@@ -1092674,7 +1092674,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/12/2026"
       },
       "firstSeenAt": "2026-12-03T14:26:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55640.jpg"
     },
     {
@@ -1092778,7 +1092778,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/12/2026"
       },
       "firstSeenAt": "2026-12-03T14:26:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55687.jpg"
     },
     {
@@ -1092830,7 +1092830,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/12/2026"
       },
       "firstSeenAt": "2026-12-03T14:26:09Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55673.jpg"
     },
     {
@@ -1114511,7 +1114511,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:34:31Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:09Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:02Z",
       "image": "images/55198.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1114706,7 +1114706,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:34:31Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:24Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:24Z",
       "image": "images/55202.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1114947,7 +1114947,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:34:31Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:19Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:16Z",
       "image": "images/55357.jpg",
       "aradiPlot": {
         "status": "no-plot",
@@ -1115002,7 +1115002,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:34:38Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:19Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:16Z",
       "image": "images/55208.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1115135,7 +1115135,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:34:38Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:19Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:16Z",
       "image": "images/55182.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1115354,7 +1115354,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:34:50Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55267.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1115557,7 +1115557,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:34:50Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55272.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1115692,7 +1115692,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:34:50Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55274.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1115879,7 +1115879,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:34:50Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:30Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:30Z",
       "image": "images/55275.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1116030,7 +1116030,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:34:50Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:30Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:30Z",
       "image": "images/55291.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1116187,7 +1116187,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:34:50Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:30Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:30Z",
       "image": "images/55278.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1116334,7 +1116334,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:34:50Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:30Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:30Z",
       "image": "images/55279.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1116473,7 +1116473,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:34:50Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:30Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:30Z",
       "image": "images/55277.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1116652,7 +1116652,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:34:57Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:53Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:36Z",
       "image": "images/42803.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1116997,7 +1116997,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:34:57Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:34Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:42Z",
       "image": "images/55228.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1117118,7 +1117118,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:04Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:34Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:42Z",
       "image": "images/55229.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1117355,7 +1117355,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:04Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:40Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:42Z",
       "image": "images/55230.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1117484,7 +1117484,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:04Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:40Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:42Z",
       "image": "images/55231.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1119513,7 +1119513,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:04Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:48Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:49Z",
       "image": "images/55232.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1119630,7 +1119630,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:04Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:34Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:36Z",
       "image": "images/55313.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1119763,7 +1119763,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:04Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:40Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55380.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1120278,7 +1120278,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:04Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:40Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:42Z",
       "image": "images/55196.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1120513,7 +1120513,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:04Z",
-      "lastSeenInListingAt": "2026-12-13T20:33:01Z",
+      "lastSeenInListingAt": "2026-12-14T06:33:03Z",
       "image": "images/42205.jpg",
       "aradiPlot": {
         "status": "no-plot",
@@ -1120568,7 +1120568,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:04Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:48Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:49Z",
       "image": "images/55233.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1120883,7 +1120883,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:11Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55179.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1121042,7 +1121042,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:11Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55189.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1121199,7 +1121199,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:11Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:42Z",
       "image": "images/55191.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1123168,7 +1123168,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:11Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:42Z",
       "image": "images/55192.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1125145,7 +1125145,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:11Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:42Z",
       "image": "images/55193.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1127114,7 +1127114,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:24Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55731.png",
       "aradiPlot": {
         "status": "ok",
@@ -1127259,7 +1127259,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:24Z",
-      "lastSeenInListingAt": "2026-12-13T20:33:01Z",
+      "lastSeenInListingAt": "2026-12-14T06:33:03Z",
       "image": "images/55255.jpg",
       "aradiPlot": {
         "status": "no-plot",
@@ -1127314,7 +1127314,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:24Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55406.jpg",
       "aradiPlot": {
         "status": "no-plot",
@@ -1127369,7 +1127369,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:24Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55253.png",
       "aradiPlot": {
         "status": "ok",
@@ -1129336,7 +1129336,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:24Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:33:09Z",
       "image": "images/55242.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1129511,7 +1129511,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:29Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:33:09Z",
       "image": "images/55243.jpg",
       "aradiPlot": {
         "status": "no-plot",
@@ -1129566,7 +1129566,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:29Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:33:09Z",
       "image": "images/55248.jpg",
       "aradiPlot": {
         "status": "no-plot",
@@ -1129621,7 +1129621,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:29Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:33:09Z",
       "image": "images/55251.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1129916,7 +1129916,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:29Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:33:09Z",
       "image": "images/55252.jpg",
       "aradiPlot": {
         "status": "no-plot",
@@ -1129971,7 +1129971,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:29Z",
-      "lastSeenInListingAt": "2026-12-13T20:33:07Z",
+      "lastSeenInListingAt": "2026-12-14T06:33:09Z",
       "image": "images/55258.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1130234,7 +1130234,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:29Z",
-      "lastSeenInListingAt": "2026-12-13T20:33:07Z",
+      "lastSeenInListingAt": "2026-12-14T06:33:09Z",
       "image": "images/55259.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1133833,7 +1133833,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:29Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:33:09Z",
       "image": "images/55254.jpg",
       "aradiPlot": {
         "status": "no-plot",
@@ -1134196,7 +1134196,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:36Z",
-      "lastSeenInListingAt": "2026-12-13T20:33:07Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55579.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1134621,7 +1134621,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:35:44Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "image": "images/55304.jpg",
       "aradiPlot": {
         "status": "ok",
@@ -1169349,7 +1169349,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:59:21Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:13Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:10Z",
       "aradiPlot": {
         "status": "ok",
         "village": 1,
@@ -1169484,7 +1169484,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:59:27Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:10Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 637,
@@ -1169539,7 +1169539,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:59:27Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:10Z",
       "aradiPlot": {
         "status": "ok",
         "village": 234,
@@ -1169762,7 +1169762,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:59:27Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:19Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:16Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 193,
@@ -1169817,7 +1169817,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-12-03T14:59:33Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 637,
@@ -1170239,7 +1170239,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-12-03T15:09:23Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:42Z",
       "aradiPlot": {
         "status": "ok",
         "village": 409,
@@ -1172182,7 +1172182,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-12-03T15:09:46Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:40Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:42Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 1,
@@ -1172237,7 +1172237,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-12-03T15:09:46Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:48Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:55Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 383,
@@ -1172292,7 +1172292,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "16/11/2026"
       },
       "firstSeenAt": "2026-12-03T15:09:46Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:48Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:55Z",
       "aradiPlot": {
         "status": "ok",
         "village": 136,
@@ -1172737,7 +1172737,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-12-03T15:10:05Z",
-      "lastSeenInListingAt": "2026-12-13T20:33:01Z",
+      "lastSeenInListingAt": "2026-12-14T06:33:09Z",
       "aradiPlot": {
         "status": "ok",
         "village": 62,
@@ -1173096,7 +1173096,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-12-03T15:10:05Z",
-      "lastSeenInListingAt": "2026-12-13T20:33:07Z",
+      "lastSeenInListingAt": "2026-12-14T06:33:09Z",
       "aradiPlot": {
         "status": "ok",
         "village": 333,
@@ -1173288,7 +1173288,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-12-03T15:15:41Z",
-      "lastSeenInListingAt": "2026-12-13T20:33:01Z",
+      "lastSeenInListingAt": "2026-12-14T06:33:03Z",
       "aradiPlot": {
         "status": "ok",
         "village": 9,
@@ -1183237,7 +1183237,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-12-03T16:30:45Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 120,
@@ -1183375,7 +1183375,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/12/2026"
       },
       "firstSeenAt": "2026-12-03T16:30:45Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 229,
@@ -1183433,7 +1183433,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "18/11/2026"
       },
       "firstSeenAt": "2026-12-03T16:30:50Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 111,
@@ -1183785,7 +1183785,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "19/11/2026"
       },
       "firstSeenAt": "2026-12-03T16:30:50Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 129,
@@ -1184031,7 +1184031,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "19/11/2026"
       },
       "firstSeenAt": "2026-12-03T16:30:50Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 173,
@@ -1184163,7 +1184163,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/11/2026"
       },
       "firstSeenAt": "2026-12-03T16:30:50Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 62,
@@ -1185951,7 +1185951,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/11/2026"
       },
       "firstSeenAt": "2026-12-03T16:30:50Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 173,
@@ -1186083,7 +1186083,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/11/2026"
       },
       "firstSeenAt": "2026-12-03T16:30:57Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 171,
@@ -1186245,7 +1186245,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/11/2026"
       },
       "firstSeenAt": "2026-12-03T16:30:57Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 171,
@@ -1186395,7 +1186395,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/11/2026"
       },
       "firstSeenAt": "2026-12-03T16:30:57Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 111,
@@ -1186555,7 +1186555,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/11/2026"
       },
       "firstSeenAt": "2026-12-03T16:30:57Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 261,
@@ -1188559,7 +1188559,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-12-03T16:30:57Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 595,
@@ -1188725,7 +1188725,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-12-03T16:31:03Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 595,
@@ -1190711,7 +1190711,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-12-03T16:31:03Z",
-      "lastSeenInListingAt": "2026-12-03T16:31:03Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 174,
@@ -1190865,7 +1190865,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-12-03T16:31:03Z",
-      "lastSeenInListingAt": "2026-12-03T16:31:03Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 392,
@@ -1192937,7 +1192937,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-12-03T16:31:03Z",
-      "lastSeenInListingAt": "2026-12-03T16:31:03Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 62,
@@ -1193277,7 +1193277,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-12-03T16:31:10Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 129,
@@ -1193501,7 +1193501,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-12-03T16:31:10Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 119,
@@ -1193663,7 +1193663,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-12-03T16:31:10Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 112,
@@ -1194423,7 +1194423,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-12-03T16:31:10Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 118,
@@ -1194583,7 +1194583,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-12-03T16:31:14Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 124,
@@ -1204441,7 +1204441,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/12/2026"
       },
       "firstSeenAt": "2026-12-05T14:45:16Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 47563,
@@ -1204627,7 +1204627,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/11/2026"
       },
       "firstSeenAt": "2026-12-06T14:44:21Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55775,
@@ -1204670,7 +1204670,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "30/11/2026"
       },
       "firstSeenAt": "2026-12-06T14:44:21Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55766,
@@ -1204878,7 +1204878,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/12/2026"
       },
       "firstSeenAt": "2026-12-06T14:44:21Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55771,
@@ -1204930,7 +1204930,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/12/2026"
       },
       "firstSeenAt": "2026-12-06T14:44:21Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55790,
@@ -1204973,7 +1204973,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/12/2026"
       },
       "firstSeenAt": "2026-12-07T17:37:08Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 41988,
@@ -1205016,7 +1205016,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/12/2026"
       },
       "firstSeenAt": "2026-12-07T17:37:08Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55829,
@@ -1205059,7 +1205059,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/12/2026"
       },
       "firstSeenAt": "2026-12-07T17:37:08Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55785,
@@ -1205631,7 +1205631,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-12-07T17:37:08Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55788,
@@ -1205683,7 +1205683,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-12-07T17:37:08Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55789,
@@ -1205839,7 +1205839,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "25/11/2026"
       },
       "firstSeenAt": "2026-12-07T17:37:08Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55802,
@@ -1205891,7 +1205891,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-12-07T17:37:08Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55804,
@@ -1205943,7 +1205943,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-12-07T17:37:08Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55820,
@@ -1206359,7 +1206359,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/12/2026"
       },
       "firstSeenAt": "2026-12-07T17:37:08Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55834,
@@ -1206411,7 +1206411,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/12/2026"
       },
       "firstSeenAt": "2026-12-07T17:37:08Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55836,
@@ -1206454,7 +1206454,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/12/2026"
       },
       "firstSeenAt": "2026-12-08T05:00:22Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55837,
@@ -1206497,7 +1206497,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/12/2026"
       },
       "firstSeenAt": "2026-12-08T05:00:22Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55835,
@@ -1206725,7 +1206725,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/12/2026"
       },
       "firstSeenAt": "2026-12-09T01:00:46Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55846,
@@ -1206777,7 +1206777,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/12/2026"
       },
       "firstSeenAt": "2026-12-09T01:00:46Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55843,
@@ -1206829,7 +1206829,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/12/2026"
       },
       "firstSeenAt": "2026-12-09T01:00:46Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55849,
@@ -1207086,7 +1207086,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-12-09T15:35:28Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:09Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:02Z",
       "aradiPlot": {
         "status": "ok",
         "village": 127,
@@ -1207326,7 +1207326,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "22/11/2026"
       },
       "firstSeenAt": "2026-12-09T15:35:28Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 1,
@@ -1207492,7 +1207492,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-12-09T15:35:28Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55883,
@@ -1207544,7 +1207544,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/11/2026"
       },
       "firstSeenAt": "2026-12-09T15:35:28Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55874,
@@ -1207596,7 +1207596,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-12-09T15:35:28Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55875,
@@ -1207648,7 +1207648,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-12-09T15:35:28Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55864,
@@ -1207700,7 +1207700,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/12/2026"
       },
       "firstSeenAt": "2026-12-09T15:35:28Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55865,
@@ -1207752,7 +1207752,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/12/2026"
       },
       "firstSeenAt": "2026-12-09T15:35:28Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 32191,
@@ -1207804,7 +1207804,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/12/2026"
       },
       "firstSeenAt": "2026-12-09T15:35:28Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55868,
@@ -1208376,7 +1208376,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/12/2026"
       },
       "firstSeenAt": "2026-12-09T15:35:28Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55870,
@@ -1208428,7 +1208428,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/12/2026"
       },
       "firstSeenAt": "2026-12-09T15:35:28Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55866,
@@ -1208480,7 +1208480,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/12/2026"
       },
       "firstSeenAt": "2026-12-09T15:35:28Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55863,
@@ -1208532,7 +1208532,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "09/12/2026"
       },
       "firstSeenAt": "2026-12-09T15:35:28Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55880,
@@ -1208584,7 +1208584,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "07/12/2026"
       },
       "firstSeenAt": "2026-12-09T15:35:28Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55878,
@@ -1208636,7 +1208636,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/12/2026"
       },
       "firstSeenAt": "2026-12-09T15:35:28Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55891,
@@ -1208688,7 +1208688,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/12/2026"
       },
       "firstSeenAt": "2026-12-09T15:35:28Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55905,
@@ -1208740,7 +1208740,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/12/2026"
       },
       "firstSeenAt": "2026-12-09T15:35:28Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55888,
@@ -1208792,7 +1208792,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/12/2026"
       },
       "firstSeenAt": "2026-12-09T15:35:28Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55890,
@@ -1208844,7 +1208844,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "29/11/2026"
       },
       "firstSeenAt": "2026-12-09T15:35:28Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 40972,
@@ -1208945,7 +1208945,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "06/12/2026"
       },
       "firstSeenAt": "2026-12-09T18:09:17Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:53Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:55Z",
       "aradiPlot": {
         "status": "no-plot",
         "village": 637,
@@ -1209000,7 +1209000,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "15/11/2026"
       },
       "firstSeenAt": "2026-12-13T05:45:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:13Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z",
       "aradiPlot": {
         "status": "ok",
         "village": 270,
@@ -1209300,7 +1209300,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/12/2026"
       },
       "firstSeenAt": "2026-12-13T05:45:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55925,
@@ -1209352,7 +1209352,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "12/11/2026"
       },
       "firstSeenAt": "2026-12-13T05:45:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55926,
@@ -1209404,7 +1209404,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-12-13T05:45:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55927,
@@ -1209456,7 +1209456,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "12/11/2026"
       },
       "firstSeenAt": "2026-12-13T05:45:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55928,
@@ -1209508,7 +1209508,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "01/12/2026"
       },
       "firstSeenAt": "2026-12-13T05:45:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55929,
@@ -1209560,7 +1209560,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-12-13T05:45:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55930,
@@ -1209612,7 +1209612,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/12/2026"
       },
       "firstSeenAt": "2026-12-13T05:45:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55932,
@@ -1209664,7 +1209664,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "23/11/2026"
       },
       "firstSeenAt": "2026-12-13T05:45:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55933,
@@ -1209716,7 +1209716,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "25/11/2026"
       },
       "firstSeenAt": "2026-12-13T05:45:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55934,
@@ -1209768,7 +1209768,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "25/11/2026"
       },
       "firstSeenAt": "2026-12-13T05:45:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55936,
@@ -1209820,7 +1209820,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-12-13T05:45:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55937,
@@ -1209872,7 +1209872,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-12-13T05:45:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55938,
@@ -1209924,7 +1209924,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/11/2026"
       },
       "firstSeenAt": "2026-12-13T05:45:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55939,
@@ -1209976,7 +1209976,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "20/11/2026"
       },
       "firstSeenAt": "2026-12-13T05:45:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55940,
@@ -1210028,7 +1210028,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "30/11/2026"
       },
       "firstSeenAt": "2026-12-13T05:45:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55941,
@@ -1210080,7 +1210080,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-12-13T05:45:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55942,
@@ -1210132,7 +1210132,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-12-13T05:45:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55943,
@@ -1210184,7 +1210184,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/12/2026"
       },
       "firstSeenAt": "2026-12-13T05:45:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55944,
@@ -1210236,7 +1210236,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "24/11/2026"
       },
       "firstSeenAt": "2026-12-13T05:45:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55935,
@@ -1210288,7 +1210288,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "30/11/2026"
       },
       "firstSeenAt": "2026-12-13T05:45:01Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55916,
@@ -1210389,7 +1210389,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "07/12/2026"
       },
       "firstSeenAt": "2026-12-13T20:27:23Z",
-      "lastSeenInListingAt": "2026-12-13T20:32:53Z",
+      "lastSeenInListingAt": "2026-12-14T06:32:55Z",
       "aradiPlot": {
         "status": "ok",
         "village": 136,
@@ -1210582,7 +1210582,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "11/11/2026"
       },
       "firstSeenAt": "2026-12-13T20:27:23Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55959,
@@ -1210625,7 +1210625,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "26/11/2026"
       },
       "firstSeenAt": "2026-12-13T20:27:23Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55961,
@@ -1210668,7 +1210668,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "08/12/2026"
       },
       "firstSeenAt": "2026-12-13T20:27:23Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 37739,
@@ -1210720,7 +1210720,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "03/12/2026"
       },
       "firstSeenAt": "2026-12-13T20:27:23Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55956,
@@ -1210772,7 +1210772,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "17/11/2026"
       },
       "firstSeenAt": "2026-12-13T20:27:23Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55952,
@@ -1210824,7 +1210824,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/12/2026"
       },
       "firstSeenAt": "2026-12-13T20:27:23Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55963,
@@ -1210876,7 +1210876,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "13/12/2026"
       },
       "firstSeenAt": "2026-12-13T20:27:23Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 37740,
@@ -1210928,7 +1210928,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "13/12/2026"
       },
       "firstSeenAt": "2026-12-13T20:27:23Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55948,
@@ -1210980,7 +1210980,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "02/12/2026"
       },
       "firstSeenAt": "2026-12-13T20:27:23Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55955,
@@ -1211032,7 +1211032,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "07/12/2026"
       },
       "firstSeenAt": "2026-12-13T20:27:23Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55951,
@@ -1211084,7 +1211084,7 @@ window.AUCTION_DATA = {
         "تاريخ النشر": "10/12/2026"
       },
       "firstSeenAt": "2026-12-13T20:27:23Z",
-      "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     },
     {
       "id": 55953,
@@ -1211189,7 +1211189,2347 @@ window.AUCTION_DATA = {
       },
       "firstSeenAt": "2026-12-13T20:27:23Z",
       "lastSeenInListingAt": "2026-12-13T20:27:23Z"
+    },
+    {
+      "id": 55969,
+      "caseId": 13576500,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55969)/ 3-11-689-2023-سجل عام مركبة - 2026/12/02 تنفيذ عمان / قسم شرق عمان",
+      "court": "تنفيذ عمان / قسم شرق عمان",
+      "caseNumber": "ا 3-11-689-2023-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "02/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 14:00:00",
+      "startingAmount": "650",
+      "estimatedValue": "1300",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الغد",
+      "newspaperIssue": "7983",
+      "publishedAt": "01/12/2026",
+      "endDate": "2026-12-16 14:00:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55969",
+      "details": {
+        "نوع المركبة": "بيجو",
+        "سنة الصنع": "2009",
+        "اللون": "فضي",
+        "رقم الشاصي": "VSA5FWF9S002800",
+        "رقم اللوحة": "10 - 28684",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "PSA5FW10FH800264399",
+        "نوع الوقود": "بنزين",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "ساحة حجز ام العمد (البلقاء - ام العمد)",
+        "سعة المحرك": "1600",
+        "المحكمة / الدائرة": "تنفيذ عمان / قسم شرق عمان",
+        "رقم الدعوى": "ا 3-11-689-2023-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "02/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 14:00:00",
+        "القيمة الابتدائية للمزاد": "650 دينار اردني",
+        "القيمة التقديرية": "1300 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الغد",
+        "العدد": "7983",
+        "تاريخ النشر": "01/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55978,
+      "caseId": 13726943,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55978)/ 3-11-4848-2023-سجل عام مركبة - 2026/11/30 تنفيذ عمان / قسم شرق عمان",
+      "court": "تنفيذ عمان / قسم شرق عمان",
+      "caseNumber": "ا 3-11-4848-2023-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "30/11/2026 00:00:00",
+      "announcementEnd": "16/12/2026 14:05:00",
+      "startingAmount": "150",
+      "estimatedValue": "300",
+      "currentAmount": "0",
+      "minIncrement": "10 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "20337",
+      "publishedAt": "29/11/2026",
+      "endDate": "2026-12-16 14:05:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55978",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2010",
+        "اللون": "ابيض",
+        "رقم الشاصي": "JMYSRCS1AAU708433",
+        "رقم اللوحة": "19 - 11468",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "0",
+        "نوع الوقود": "بنزين",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "ساحة حجز البويضة ( اربد - البويضة)",
+        "سعة المحرك": "1500",
+        "المحكمة / الدائرة": "تنفيذ عمان / قسم شرق عمان",
+        "رقم الدعوى": "ا 3-11-4848-2023-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "30/11/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 14:05:00",
+        "القيمة الابتدائية للمزاد": "150 دينار اردني",
+        "القيمة التقديرية": "300 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "10 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "20337",
+        "تاريخ النشر": "29/11/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55964,
+      "caseId": 16039051,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55964)/ 11-11-1601-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1601-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 14:05:00",
+      "startingAmount": "4375",
+      "estimatedValue": "8750",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 14:05:00",
+      "image": "",
+      "notes": "هونداي HD65 موديل 2020 تم تقديرها بمبلغ 8750 دينار كما وريد في تقرير الخبرة",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55964",
+      "details": {
+        "نوع المركبة": "هونداي",
+        "سنة الصنع": "2020",
+        "اللون": "ابيض",
+        "رقم الشاصي": "KMFGA17CPLC340706",
+        "رقم اللوحة": "45 - 61875",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "D4DCKJ77771",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "3900",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1601-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 14:05:00",
+        "القيمة الابتدائية للمزاد": "4375 دينار اردني",
+        "القيمة التقديرية": "8750 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55965,
+      "caseId": 16060934,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55965)/ 11-11-1752-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1752-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 14:10:00",
+      "startingAmount": "3000",
+      "estimatedValue": "6000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "212303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 14:10:00",
+      "image": "",
+      "notes": "هونداي H100 موديل 2018 تم تقديرها بمبلغ 6000 دينار كما وريد في تقرير الخبرة",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55965",
+      "details": {
+        "نوع المركبة": "هونداي",
+        "سنة الصنع": "2018",
+        "اللون": "ابيض",
+        "رقم الشاصي": "KMFZCZ7BAJU48344",
+        "رقم اللوحة": "36 - 62332",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "D4BBH013508",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "3600",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1752-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 14:10:00",
+        "القيمة الابتدائية للمزاد": "3000 دينار اردني",
+        "القيمة التقديرية": "6000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "212303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55987,
+      "caseId": 12616458,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55987)/ 3-11-4622-2022-سجل عام مركبة - 2026/11/30 تنفيذ عمان / قسم شرق عمان",
+      "court": "تنفيذ عمان / قسم شرق عمان",
+      "caseNumber": "ا 3-11-4622-2022-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "30/11/2026 00:00:00",
+      "announcementEnd": "16/12/2026 14:15:00",
+      "startingAmount": "2750",
+      "estimatedValue": "5500",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "20337",
+      "publishedAt": "29/11/2026",
+      "endDate": "2026-12-16 14:15:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55987",
+      "details": {
+        "نوع المركبة": "فورد",
+        "سنة الصنع": "2012",
+        "اللون": "غير معروف",
+        "رقم الشاصي": "3FADP0L35CR307189",
+        "رقم اللوحة": "22 - 37974",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "1330416210",
+        "نوع الوقود": "هجينية (هايبرد)",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "ساحة حجز قفقفا (جرش - قفقفا)",
+        "سعة المحرك": "0",
+        "المحكمة / الدائرة": "تنفيذ عمان / قسم شرق عمان",
+        "رقم الدعوى": "ا 3-11-4622-2022-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "30/11/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 14:15:00",
+        "القيمة الابتدائية للمزاد": "2750 دينار اردني",
+        "القيمة التقديرية": "5500 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "20337",
+        "تاريخ النشر": "29/11/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55966,
+      "caseId": 16060874,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55966)/ 11-11-1753-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1753-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 14:15:00",
+      "startingAmount": "4000",
+      "estimatedValue": "8000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "212303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 14:15:00",
+      "image": "",
+      "notes": "هونداي HD65 موديل 2020 تم تقديرها بمبلغ 8000 دينار كما وريد في تقرير الخبرة .",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55966",
+      "details": {
+        "نوع المركبة": "هونداي",
+        "سنة الصنع": "2020",
+        "اللون": "ابيض",
+        "رقم الشاصي": "KMFGA17CPLC340704",
+        "رقم اللوحة": "45 - 61884",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "D4DCKJ676998",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "3900",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1753-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 14:15:00",
+        "القيمة الابتدائية للمزاد": "4000 دينار اردني",
+        "القيمة التقديرية": "8000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "212303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55968,
+      "caseId": 16060945,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55968)/ 11-11-1754-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1754-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 14:20:00",
+      "startingAmount": "13500",
+      "estimatedValue": "27000",
+      "currentAmount": "0",
+      "minIncrement": "100 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 14:20:00",
+      "image": "",
+      "notes": "مرسيدس 18844LS رأس قاطرة غير معدة للشحن موديل 2010 تم تقديرها بمبلغ 27000 دينار كما ورد في تقرير الخبرة .",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55968",
+      "details": {
+        "نوع المركبة": "مرسيدس-رأس قاطره",
+        "سنة الصنع": "2010",
+        "اللون": "أزرق",
+        "رقم الشاصي": "WDB9340621L442364",
+        "رقم اللوحة": "60 - 61568",
+        "صفة المركبة": "مقطورات",
+        "رقم المحرك": "54197400795109",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "11946",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1754-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 14:20:00",
+        "القيمة الابتدائية للمزاد": "13500 دينار اردني",
+        "القيمة التقديرية": "27000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "100 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55970,
+      "caseId": 16060949,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55970)/ 11-11-1755-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1755-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 14:25:00",
+      "startingAmount": "4500",
+      "estimatedValue": "9000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 14:25:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2019 تم تقديرها بمبلغ 9000 دينار كما ورد في تقرير الخبرة",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55970",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2019",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA60903",
+        "رقم اللوحة": "37 - 35968",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R28179",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1755-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 14:25:00",
+        "القيمة الابتدائية للمزاد": "4500 دينار اردني",
+        "القيمة التقديرية": "9000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55971,
+      "caseId": 16060952,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55971)/ 11-11-1756-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1756-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 14:30:00",
+      "startingAmount": "4000",
+      "estimatedValue": "8000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 14:30:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2019 تم تقديرها بمبلغ 8000 دينار كما ورد في تقرير الخبرة",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55971",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2019",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA60811",
+        "رقم اللوحة": "37 - 36088",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R25691",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1756-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 14:30:00",
+        "القيمة الابتدائية للمزاد": "4000 دينار اردني",
+        "القيمة التقديرية": "8000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55972,
+      "caseId": 16060957,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55972)/ 11-11-1757-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1757-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 14:35:00",
+      "startingAmount": "3000",
+      "estimatedValue": "6000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "ميتسوبيشي كانتر موديل 20",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 14:35:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2019 تم تقديرها بمبلغ 6000 دينار كما ورد في تقرير الخبرة",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55972",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2019",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA60683",
+        "رقم اللوحة": "37 - 17521",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R20192",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1757-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 14:35:00",
+        "القيمة الابتدائية للمزاد": "3000 دينار اردني",
+        "القيمة التقديرية": "6000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "ميتسوبيشي كانتر موديل 20",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55973,
+      "caseId": 16060962,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55973)/ 11-11-1758-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1758-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 14:40:00",
+      "startingAmount": "2500",
+      "estimatedValue": "5000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "ميتسوبيشي كانتر موديل 20",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 14:40:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2019 تم تقديرها بمبلغ 5000 دينار كما ورد في تقرير الخبرة",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55973",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2019",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA60858",
+        "رقم اللوحة": "37 - 15520",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R26932",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1758-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 14:40:00",
+        "القيمة الابتدائية للمزاد": "2500 دينار اردني",
+        "القيمة التقديرية": "5000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "ميتسوبيشي كانتر موديل 20",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55974,
+      "caseId": 16060885,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55974)/ 11-11-1759-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1759-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 14:45:00",
+      "startingAmount": "4000",
+      "estimatedValue": "8000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 14:45:00",
+      "image": "",
+      "notes": "اسوزو REWARD-NP موديل 2019 تم تقديرها بمبلغ 8000 دينار كما ورد في تقرير الخبرة .",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55974",
+      "details": {
+        "نوع المركبة": "اسوزو",
+        "سنة الصنع": "2019",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA60682",
+        "رقم اللوحة": "37 - 17569",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R20161",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1759-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 14:45:00",
+        "القيمة الابتدائية للمزاد": "4000 دينار اردني",
+        "القيمة التقديرية": "8000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55975,
+      "caseId": 16060969,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55975)/ 11-11-1760-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1760-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 14:50:00",
+      "startingAmount": "4250",
+      "estimatedValue": "8500",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 14:50:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2019 تم تقديرها بمبلغ 8500 دينار كما ورد في تقرير الخبرة",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55975",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2019",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA60582",
+        "رقم اللوحة": "36 - 96472",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R17255",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1760-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 14:50:00",
+        "القيمة الابتدائية للمزاد": "4250 دينار اردني",
+        "القيمة التقديرية": "8500 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55976,
+      "caseId": 16060976,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55976)/ 11-11-1761-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1761-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 14:55:00",
+      "startingAmount": "3250",
+      "estimatedValue": "6500",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 14:55:00",
+      "image": "",
+      "notes": "اسوزو REwARD موديل 2016 تم تقديرها بمبلغ 6500 دينار كما ورد في تقرير الخبرة .",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55976",
+      "details": {
+        "نوع المركبة": "اسوزو",
+        "سنة الصنع": "2016",
+        "اللون": "ابيض",
+        "رقم الشاصي": "JAMKP34H2G7P41350",
+        "رقم اللوحة": "42 - 43633",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4HG1566589",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "ساحة حجز البتراوي (الزرقاء - بجانب ترخيص الزرقاء)",
+        "سعة المحرك": "4570",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1761-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 14:55:00",
+        "القيمة الابتدائية للمزاد": "3250 دينار اردني",
+        "القيمة التقديرية": "6500 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55977,
+      "caseId": 16060982,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55977)/ 11-11-1762-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1762-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 15:00:00",
+      "startingAmount": "4000",
+      "estimatedValue": "8000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 15:00:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2019 تم تقديرها بمبلغ 8000 دينار كما ورد في تقرير الخبرة .",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55977",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2019",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA60686",
+        "رقم اللوحة": "37 - 15514",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R20255",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1762-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 15:00:00",
+        "القيمة الابتدائية للمزاد": "4000 دينار اردني",
+        "القيمة التقديرية": "8000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55979,
+      "caseId": 16061077,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55979)/ 11-11-1763-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1763-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 15:05:00",
+      "startingAmount": "4250",
+      "estimatedValue": "8500",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 15:05:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2019 تم تقديرها بمبلغ 8500 دينار كما ورد في تقرير الخبرة",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55979",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2019",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA60850",
+        "رقم اللوحة": "37 - 17533",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R26747",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1763-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 15:05:00",
+        "القيمة الابتدائية للمزاد": "4250 دينار اردني",
+        "القيمة التقديرية": "8500 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55980,
+      "caseId": 16061371,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55980)/ 11-11-1764-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1764-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 15:10:00",
+      "startingAmount": "4125",
+      "estimatedValue": "8250",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 15:10:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2019 تم تقديرها بمبلغ 8250 دينار كما ورد في تقرير الخبرة",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55980",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2019",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA60601",
+        "رقم اللوحة": "37 - 15523",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R17344",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1764-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 15:10:00",
+        "القيمة الابتدائية للمزاد": "4125 دينار اردني",
+        "القيمة التقديرية": "8250 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55981,
+      "caseId": 16061377,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55981)/ 11-11-1765-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1765-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 15:15:00",
+      "startingAmount": "4400",
+      "estimatedValue": "8800",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 15:15:00",
+      "image": "",
+      "notes": "اسوزو REW ARD - NP موديل 2016 تم تقديرها بمبلغ 8800 دينار كما ورد في تقرير الخبرة .",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55981",
+      "details": {
+        "نوع المركبة": "ايسوزو",
+        "سنة الصنع": "2016",
+        "اللون": "ابيض",
+        "رقم الشاصي": "JAMKP34H5GP35672",
+        "رقم اللوحة": "42 - 47805",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4HG1543004",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4570",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1765-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 15:15:00",
+        "القيمة الابتدائية للمزاد": "4400 دينار اردني",
+        "القيمة التقديرية": "8800 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55982,
+      "caseId": 16061381,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55982)/ 11-11-1766-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1766-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 15:20:00",
+      "startingAmount": "4500",
+      "estimatedValue": "9000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 15:20:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2019 تم تقديرها بمبلغ 9000 دينار كما ورد في تقرير الخبرة",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55982",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2019",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA60688",
+        "رقم اللوحة": "37 - 17515",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R20303",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1766-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 15:20:00",
+        "القيمة الابتدائية للمزاد": "4500 دينار اردني",
+        "القيمة التقديرية": "9000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55983,
+      "caseId": 16061387,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55983)/ 11-11-1767-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1767-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 15:25:00",
+      "startingAmount": "4250",
+      "estimatedValue": "8500",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 15:25:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2020 تم تقديرها بمبلغ 8500 دينار كما ورد في تقرير الخبرة",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55983",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2020",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CFA65250",
+        "رقم اللوحة": "44 - 28315",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R38776",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1767-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 15:25:00",
+        "القيمة الابتدائية للمزاد": "4250 دينار اردني",
+        "القيمة التقديرية": "8500 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55985,
+      "caseId": 16061393,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55985)/ 11-11-1769-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1769-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 15:30:00",
+      "startingAmount": "4300",
+      "estimatedValue": "8600",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 15:30:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2020 تم تقديرها بمبلغ 8600 دينار كما ورد في تقرير الخبرة",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55985",
+      "details": {
+        "نوع المركبة": "متسوبيشي بكب",
+        "سنة الصنع": "2020",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CFA65227",
+        "رقم اللوحة": "37 - 78631",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R38722",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1769-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 15:30:00",
+        "القيمة الابتدائية للمزاد": "4300 دينار اردني",
+        "القيمة التقديرية": "8600 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55984,
+      "caseId": 16061081,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55984)/ 11-11-1768-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1768-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 15:35:00",
+      "startingAmount": "4250",
+      "estimatedValue": "8500",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 15:35:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2020 تم تقديرها بمبلغ 8500 دينار كما ورد في تقرير الخبرة",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55984",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2020",
+        "اللون": "ابيض",
+        "رقم الشاصي": "FE83CFA65230",
+        "رقم اللوحة": "37 - 78625",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R38728",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1768-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 15:35:00",
+        "القيمة الابتدائية للمزاد": "4250 دينار اردني",
+        "القيمة التقديرية": "8500 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55986,
+      "caseId": 16061399,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55986)/ 11-11-1770-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1770-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 15:40:00",
+      "startingAmount": "4000",
+      "estimatedValue": "8000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 15:40:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2019 تم تقديرها بمبلغ 8000 دينار كما ورد في تقرير الخبرة .",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55986",
+      "details": {
+        "نوع المركبة": "ميتسوبيشي",
+        "سنة الصنع": "2019",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CA60603",
+        "رقم اللوحة": "37 - 23815",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R17370",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1770-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 15:40:00",
+        "القيمة الابتدائية للمزاد": "4000 دينار اردني",
+        "القيمة التقديرية": "8000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55988,
+      "caseId": 16062711,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55988)/ 11-11-1774-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1774-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 15:45:00",
+      "startingAmount": "4000",
+      "estimatedValue": "8000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 15:45:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2019 تم تقديرها بمبلغ 8000 دينار كما ورد في تقرير الخبرة .",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55988",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2019",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA60579",
+        "رقم اللوحة": "36 - 34675",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R17237",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1774-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 15:45:00",
+        "القيمة الابتدائية للمزاد": "4000 دينار اردني",
+        "القيمة التقديرية": "8000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55989,
+      "caseId": 16062719,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55989)/ 11-11-1775-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1775-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 15:50:00",
+      "startingAmount": "4000",
+      "estimatedValue": "8000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 15:50:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2019 تم تقديرها بمبلغ 8000 دينار كما ورد في تقرير الخبرة .",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55989",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2019",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA60684",
+        "رقم اللوحة": "36 - 34360",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R20195",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1775-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 15:50:00",
+        "القيمة الابتدائية للمزاد": "4000 دينار اردني",
+        "القيمة التقديرية": "8000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55991,
+      "caseId": 16062646,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55991)/ 11-11-1776-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1776-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 15:55:00",
+      "startingAmount": "4000",
+      "estimatedValue": "8000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 15:55:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2020 تم تقديرها بمبلغ 8000 دينار كما ورد في تقرير الخبرة",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55991",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2020",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA65248",
+        "رقم اللوحة": "40 - 71749",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R38773",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1776-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 15:55:00",
+        "القيمة الابتدائية للمزاد": "4000 دينار اردني",
+        "القيمة التقديرية": "8000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55992,
+      "caseId": 16062730,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55992)/ 11-11-1777-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1777-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 16:00:00",
+      "startingAmount": "4000",
+      "estimatedValue": "8000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 16:00:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2019 تم تقديرها بمبلغ 8000 دينار كما ورد في تقرير الخبرة",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55992",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2019",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA60900",
+        "رقم اللوحة": "37 - 34087",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R28004",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "ساحة حجز الموقر (عمان- الموقر- بجانب مستودعات الأمن العام)",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1777-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 16:00:00",
+        "القيمة الابتدائية للمزاد": "4000 دينار اردني",
+        "القيمة التقديرية": "8000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55993,
+      "caseId": 16062741,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55993)/ 11-11-1778-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1778-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 16:05:00",
+      "startingAmount": "4000",
+      "estimatedValue": "8000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 16:05:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2019 تم تقديرها بمبلغ 8000 دينار كما ورد في تقرير الخبرة",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55993",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2019",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA60815",
+        "رقم اللوحة": "37 - 35962",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R25722",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "2143",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1778-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 16:05:00",
+        "القيمة الابتدائية للمزاد": "4000 دينار اردني",
+        "القيمة التقديرية": "8000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55995,
+      "caseId": 16062750,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55995)/ 11-11-1779-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1779-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 16:10:00",
+      "startingAmount": "4250",
+      "estimatedValue": "8500",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 16:10:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2019 تم تقديرها بمبلغ 8500 دينار كما ورد في تقرير الخبرة",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55995",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2019",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA60905",
+        "رقم اللوحة": "37 - 34117",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33H96296",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "2143",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1779-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 16:10:00",
+        "القيمة الابتدائية للمزاد": "4250 دينار اردني",
+        "القيمة التقديرية": "8500 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55997,
+      "caseId": 16062679,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55997)/ 11-11-1780-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1780-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 16:15:00",
+      "startingAmount": "3750",
+      "estimatedValue": "7500",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 16:15:00",
+      "image": "",
+      "notes": "اسوزو REWARD - NP موديل 2016 تم تقديرها بمبلغ 7500 دينار كما ورد في تقرير الخبرة .",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55997",
+      "details": {
+        "نوع المركبة": "اسوزو",
+        "سنة الصنع": "2016",
+        "اللون": "ابيض",
+        "رقم الشاصي": "JAMKP34H4G7P35906",
+        "رقم اللوحة": "42 - 47832",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4HG1544021",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4570",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1780-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 16:15:00",
+        "القيمة الابتدائية للمزاد": "3750 دينار اردني",
+        "القيمة التقديرية": "7500 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55998,
+      "caseId": 16062757,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55998)/ 11-11-1781-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1781-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 16:20:00",
+      "startingAmount": "4500",
+      "estimatedValue": "9000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 16:20:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2020 تم تقديرها بمبلغ 9000 دينار كما ورد في تقرير الخبرة",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55998",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2020",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA65232",
+        "رقم اللوحة": "37 - 78652",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R38731",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1781-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 16:20:00",
+        "القيمة الابتدائية للمزاد": "4500 دينار اردني",
+        "القيمة التقديرية": "9000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55999,
+      "caseId": 16062769,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55999)/ 11-11-1782-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1782-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 16:25:00",
+      "startingAmount": "4000",
+      "estimatedValue": "8000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 16:25:00",
+      "image": "",
+      "notes": "اسوزو REW ARD - NP موديل 2016 تم تقديرها بمبلغ 8000 دينار كما ورد في تقرير الخبرة .",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55999",
+      "details": {
+        "نوع المركبة": "اسوزو",
+        "سنة الصنع": "2016",
+        "اللون": "ابيض",
+        "رقم الشاصي": "JAMKP34H7G7P35902",
+        "رقم اللوحة": "42 - 47772",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4HG1543966",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4570",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1782-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 16:25:00",
+        "القيمة الابتدائية للمزاد": "4000 دينار اردني",
+        "القيمة التقديرية": "8000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 56000,
+      "caseId": 16062698,
+      "category": "مركبة",
+      "header": "رقم المزاد :(56000)/ 11-11-1783-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1783-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "16/12/2026 16:30:00",
+      "startingAmount": "4500",
+      "estimatedValue": "9000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-16 16:30:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2020 تم تقديرها بمبلغ 9000 دينار كما ورد في تقرير الخبرة .",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=56000",
+      "details": {
+        "نوع المركبة": "مستوبيشي",
+        "سنة الصنع": "2020",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA65241",
+        "رقم اللوحة": "44 - 28312",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R38761",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1783-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "16/12/2026 16:30:00",
+        "القيمة الابتدائية للمزاد": "4500 دينار اردني",
+        "القيمة التقديرية": "9000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55967,
+      "caseId": 16176968,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55967)/ 5-11-38654-2026-سجل عام مركبة - 2026/11/26 تنفيذ عمان",
+      "court": "تنفيذ عمان",
+      "caseNumber": "ا 5-11-38654-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "26/11/2026 00:00:00",
+      "announcementEnd": "17/12/2026 10:00:00",
+      "startingAmount": "2000",
+      "estimatedValue": "4000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "0",
+      "publishedAt": "25/11/2026",
+      "endDate": "2026-12-17 10:00:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55967",
+      "details": {
+        "نوع المركبة": "هونداي",
+        "سنة الصنع": "2009",
+        "اللون": "خمري",
+        "رقم الشاصي": "KMHDB51DP9U162108",
+        "رقم اللوحة": "16 - 76010",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "0",
+        "نوع الوقود": "بنزين",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "ساحة حجز الموقر (عمان- الموقر- بجانب مستودعات الأمن العام)",
+        "سعة المحرك": "1600",
+        "المحكمة / الدائرة": "تنفيذ عمان",
+        "رقم الدعوى": "ا 5-11-38654-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "26/11/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "17/12/2026 10:00:00",
+        "القيمة الابتدائية للمزاد": "2000 دينار اردني",
+        "القيمة التقديرية": "4000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "0",
+        "تاريخ النشر": "25/11/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55990,
+      "caseId": 16050756,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55990)/ 5-11-28898-2026-سجل عام مركبة - 2026/12/07 تنفيذ عمان",
+      "court": "تنفيذ عمان",
+      "caseNumber": "ا 5-11-28898-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "07/12/2026 00:00:00",
+      "announcementEnd": "17/12/2026 11:20:00",
+      "startingAmount": "1000",
+      "estimatedValue": "2000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "0",
+      "publishedAt": "06/12/2026",
+      "endDate": "2026-12-17 11:20:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55990",
+      "details": {
+        "نوع المركبة": "كيا كارنز",
+        "سنة الصنع": "2005",
+        "اللون": "فبراني",
+        "رقم الشاصي": "KNAFC526055390282",
+        "رقم اللوحة": "12 - 89936",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "--",
+        "نوع الوقود": "بنزين",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "ساحة حجز الموقر (عمان- الموقر- بجانب مستودعات الأمن العام)",
+        "سعة المحرك": "2000",
+        "المحكمة / الدائرة": "تنفيذ عمان",
+        "رقم الدعوى": "ا 5-11-28898-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "07/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "17/12/2026 11:20:00",
+        "القيمة الابتدائية للمزاد": "1000 دينار اردني",
+        "القيمة التقديرية": "2000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "0",
+        "تاريخ النشر": "06/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55994,
+      "caseId": 15537112,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55994)/ 5-11-48758-2025-سجل عام مركبة - 2026/11/30 تنفيذ عمان",
+      "court": "تنفيذ عمان",
+      "caseNumber": "ا 5-11-48758-2025-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "30/11/2026 00:00:00",
+      "announcementEnd": "17/12/2026 11:30:00",
+      "startingAmount": "550",
+      "estimatedValue": "1100",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "0",
+      "publishedAt": "29/11/2026",
+      "endDate": "2026-12-17 11:30:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55994",
+      "details": {
+        "نوع المركبة": "بيجو",
+        "سنة الصنع": "2005",
+        "اللون": "سيلفر ميتالك",
+        "رقم الشاصي": "VF32AKFWR5W012884",
+        "رقم اللوحة": "11 - 67225",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "KFV10FST3PSA5416066",
+        "نوع الوقود": "بنزين",
+        "ناقل الحركة": "اوتوماتيك",
+        "مكان الحجز": "ساحة حجز الموقر (عمان- الموقر- بجانب مستودعات الأمن العام)",
+        "سعة المحرك": "1400",
+        "المحكمة / الدائرة": "تنفيذ عمان",
+        "رقم الدعوى": "ا 5-11-48758-2025-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "30/11/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "17/12/2026 11:30:00",
+        "القيمة الابتدائية للمزاد": "550 دينار اردني",
+        "القيمة التقديرية": "1100 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "0",
+        "تاريخ النشر": "29/11/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 55996,
+      "caseId": 16194199,
+      "category": "مركبة",
+      "header": "رقم المزاد :(55996)/ 5-11-39992-2026-سجل عام مركبة - 2026/11/26 تنفيذ عمان",
+      "court": "تنفيذ عمان",
+      "caseNumber": "ا 5-11-39992-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "26/11/2026 00:00:00",
+      "announcementEnd": "17/12/2026 11:40:00",
+      "startingAmount": "2000",
+      "estimatedValue": "4000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الرأي",
+      "newspaperIssue": "0",
+      "publishedAt": "25/11/2026",
+      "endDate": "2026-12-17 11:40:00",
+      "image": "",
+      "notes": "",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=55996",
+      "details": {
+        "نوع المركبة": "سوزكي",
+        "سنة الصنع": "2023",
+        "اللون": "ابيض",
+        "رقم الشاصي": "MA3JFB32S00K30581",
+        "رقم اللوحة": "49 - 48712",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "F8DN6672956",
+        "نوع الوقود": "بنزين",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "ساحة حجز ماركا الثانية (عمان- ماركا - شمال درك المهام)",
+        "سعة المحرك": "800",
+        "المحكمة / الدائرة": "تنفيذ عمان",
+        "رقم الدعوى": "ا 5-11-39992-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "26/11/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "17/12/2026 11:40:00",
+        "القيمة الابتدائية للمزاد": "2000 دينار اردني",
+        "القيمة التقديرية": "4000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الرأي",
+        "العدد": "0",
+        "تاريخ النشر": "25/11/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 56001,
+      "caseId": 16062705,
+      "category": "مركبة",
+      "header": "رقم المزاد :(56001)/ 11-11-1784-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1784-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "17/12/2026 14:00:00",
+      "startingAmount": "3900",
+      "estimatedValue": "7800",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-17 14:00:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2019 تم تقديرها بمبلغ 7800 دينار كما ورد في تقرير الخبرة .",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=56001",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2019",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA60813",
+        "رقم اللوحة": "37 - 23821",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R25703",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1784-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "17/12/2026 14:00:00",
+        "القيمة الابتدائية للمزاد": "3900 دينار اردني",
+        "القيمة التقديرية": "7800 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 56002,
+      "caseId": 16062789,
+      "category": "مركبة",
+      "header": "رقم المزاد :(56002)/ 11-11-1785-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1785-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "17/12/2026 14:05:00",
+      "startingAmount": "4250",
+      "estimatedValue": "8500",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-17 14:05:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2019 تم تقديرها بمبلغ 8500 دينار كما ورد في تقرير الخبرة .",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=56002",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2019",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA60584",
+        "رقم اللوحة": "36 - 96487",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R17275",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1785-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "17/12/2026 14:05:00",
+        "القيمة الابتدائية للمزاد": "4250 دينار اردني",
+        "القيمة التقديرية": "8500 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 56003,
+      "caseId": 16062795,
+      "category": "مركبة",
+      "header": "رقم المزاد :(56003)/ 11-11-1786-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1786-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "17/12/2026 14:10:00",
+      "startingAmount": "4150",
+      "estimatedValue": "8300",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-17 14:10:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2019 تم تقديرها بمبلغ 8300 دينار كما ورد في تقرير الخبرة .",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=56003",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2019",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA60580",
+        "رقم اللوحة": "36 - 34693",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R17241",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1786-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "17/12/2026 14:10:00",
+        "القيمة الابتدائية للمزاد": "4150 دينار اردني",
+        "القيمة التقديرية": "8300 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 56004,
+      "caseId": 16062982,
+      "category": "مركبة",
+      "header": "رقم المزاد :(56004)/ 11-11-1787-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1787-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "17/12/2026 14:15:00",
+      "startingAmount": "4000",
+      "estimatedValue": "8000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-17 14:15:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2019 تم تقديرها بمبلغ 8000 دينار كما ورد في تقرير الخبرة .",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=56004",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2019",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA60583",
+        "رقم اللوحة": "36 - 96463",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "TFC&347375",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1787-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "17/12/2026 14:15:00",
+        "القيمة الابتدائية للمزاد": "4000 دينار اردني",
+        "القيمة التقديرية": "8000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 56005,
+      "caseId": 16062994,
+      "category": "مركبة",
+      "header": "رقم المزاد :(56005)/ 11-11-1788-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1788-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "17/12/2026 14:20:00",
+      "startingAmount": "4000",
+      "estimatedValue": "8000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-17 14:20:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2020 تم تقديرها بمبلغ 8000 دينار كما ورد في تقرير الخبرة .",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=56005",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2020",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA65245",
+        "رقم اللوحة": "40 - 56047",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R38767",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1788-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "17/12/2026 14:20:00",
+        "القيمة الابتدائية للمزاد": "4000 دينار اردني",
+        "القيمة التقديرية": "8000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 56006,
+      "caseId": 16062902,
+      "category": "مركبة",
+      "header": "رقم المزاد :(56006)/ 11-11-1789-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1789-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "17/12/2026 14:25:00",
+      "startingAmount": "4500",
+      "estimatedValue": "9000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-17 14:25:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2020 تم تقديرها بمبلغ 9000 دينار كما ورد في تقرير الخبرة .",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=56006",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2020",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA65409",
+        "رقم اللوحة": "40 - 71734",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R43803",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1789-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "17/12/2026 14:25:00",
+        "القيمة الابتدائية للمزاد": "4500 دينار اردني",
+        "القيمة التقديرية": "9000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 56007,
+      "caseId": 16063005,
+      "category": "مركبة",
+      "header": "رقم المزاد :(56007)/ 11-11-1790-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1790-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "17/12/2026 14:30:00",
+      "startingAmount": "4500",
+      "estimatedValue": "9000",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-17 14:30:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2019 تم تقديرها بمبلغ 9000 دينار كما ورد في تقرير الخبرة .",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=56007",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2019",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA60796",
+        "رقم اللوحة": "37 - 34084",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R25550",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1790-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "17/12/2026 14:30:00",
+        "القيمة الابتدائية للمزاد": "4500 دينار اردني",
+        "القيمة التقديرية": "9000 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
+    },
+    {
+      "id": 56008,
+      "caseId": 16063310,
+      "category": "مركبة",
+      "header": "رقم المزاد :(56008)/ 11-11-1791-2026-سجل عام مركبة - 2026/12/14 تنفيذ السلط",
+      "court": "تنفيذ السلط",
+      "caseNumber": "ا 11-11-1791-2026-سجل عام",
+      "status": "قيد التنفيذ",
+      "announcement": "اعلان بيع",
+      "announcementSerial": 1,
+      "announcementStart": "14/12/2026 00:00:00",
+      "announcementEnd": "17/12/2026 14:35:00",
+      "startingAmount": "4250",
+      "estimatedValue": "8500",
+      "currentAmount": "0",
+      "minIncrement": "20 دينار اردني",
+      "numBids": "0",
+      "newspaper": "جريدة الدستور",
+      "newspaperIssue": "21303",
+      "publishedAt": "13/12/2026",
+      "endDate": "2026-12-17 14:35:00",
+      "image": "",
+      "notes": "ميتسوبيشي كانتر موديل 2019 تم تقديرها بمبلغ 8500 دينار كما ورد في تقرير الخبرة .",
+      "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=56008",
+      "details": {
+        "نوع المركبة": "متسوبيشي",
+        "سنة الصنع": "2019",
+        "اللون": "اخضر",
+        "رقم الشاصي": "FE83CEA60906",
+        "رقم اللوحة": "37 - 35941",
+        "صفة المركبة": "خصوصي",
+        "رقم المحرك": "4D33R26332",
+        "نوع الوقود": "ديزل",
+        "ناقل الحركة": "عادي",
+        "مكان الحجز": "لدى شخص مؤتمن مكلف من قبل القاضي",
+        "سعة المحرك": "4214",
+        "المحكمة / الدائرة": "تنفيذ السلط",
+        "رقم الدعوى": "ا 11-11-1791-2026-سجل عام",
+        "الإعلان": "اعلان بيع",
+        "تاريخ بداية الاعلان": "14/12/2026 00:00:00",
+        "تاريخ انتهاء الاعلان": "17/12/2026 14:35:00",
+        "القيمة الابتدائية للمزاد": "4250 دينار اردني",
+        "القيمة التقديرية": "8500 دينار اردني",
+        "الحد الأدنى لقيمة الزيادة": "20 دينار اردني",
+        "حالة المزاد": "قيد التنفيذ",
+        "الصحيفة": "جريدة الدستور",
+        "العدد": "21303",
+        "تاريخ النشر": "13/12/2026"
+      },
+      "firstSeenAt": "2026-12-14T06:26:16Z",
+      "lastSeenInListingAt": "2026-12-14T06:26:16Z"
     }
   ],
-  "lastRunAt": "2026-12-13 21:13:35"
+  "lastRunAt": "2026-12-14 07:13:32"
 };

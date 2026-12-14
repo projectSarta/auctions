@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-13T21:12:50Z",
-  "dataScrapedAt": "2026-12-13 21:12:38",
+  "generatedAt": "2026-12-14T07:12:50Z",
+  "dataScrapedAt": "2026-12-14 07:12:39",
   "totals": {
-    "all": 6829,
-    "active": 464
+    "all": 6874,
+    "active": 513
   },
-  "endingIn24h": 36,
-  "endingInWeek": 350,
-  "reAnnounced": 219,
-  "withReport": 139,
-  "withMap": 280,
+  "endingIn24h": 37,
+  "endingInWeek": 395,
+  "reAnnounced": 220,
+  "withReport": 140,
+  "withMap": 283,
   "categories": [
     {
       "name": "شركة / علامة تجارية",
@@ -23,7 +23,7 @@
     },
     {
       "name": "شقة/ مكتب",
-      "active": 118,
+      "active": 122,
       "total": 1372
     },
     {
@@ -33,24 +33,11 @@
     },
     {
       "name": "مركبة",
-      "active": 95,
-      "total": 2520
+      "active": 140,
+      "total": 2565
     }
   ],
   "closingSoon": [
-    {
-      "id": 55922,
-      "category": "مركبة",
-      "court": "تنفيذ اربد",
-      "place": "",
-      "endDate": "2026-12-13 23:00:00",
-      "estimatedValue": 850.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 1,
-      "hasReport": false,
-      "hasMap": false
-    },
     {
       "id": 55787,
       "category": "مركبة",
@@ -110,6 +97,19 @@
       "place": "",
       "endDate": "2026-12-14 11:00:00",
       "estimatedValue": 3500.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 1,
+      "hasReport": false,
+      "hasMap": false
+    },
+    {
+      "id": 55802,
+      "category": "مركبة",
+      "court": "تنفيذ عمان",
+      "place": "",
+      "endDate": "2026-12-14 11:10:00",
+      "estimatedValue": 9000.0,
       "currentAmount": 0.0,
       "numBids": 0,
       "serial": 1,
