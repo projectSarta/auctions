@@ -50,6 +50,14 @@ name: Daily MoJ Auctions Scrape
 # fresh" step at the top of the job avoids doing work when a recent run
 # already succeeded — saves runner minutes AND reduces MoJ hit-frequency
 # (fewer requests → less anti-bot pressure).
+#
+# SPLIT OUT 2026-12-15. This workflow now owns phase 1 ONLY; phases 2/3/4 moved
+# to enrich.yml. They used to run behind phase 1 here and were starved every
+# time: phase 1's probe passes, phase 1 works ~47 minutes, then phase 2's probe
+# - same URL, same method, same IP - fails. Nine days of runs, not one
+# enrichment phase, active report coverage 423 -> 140, every run green. Phase 1
+# is also capped at 15 minutes now (overnight_run.ps1), because spending the
+# whole budget here is what trips the anti-bot for everything behind it.
 on:
   schedule:
     - cron: '17 1,4,16,19,22 * * *'
@@ -64,8 +72,12 @@ jobs:
   scrape:
     runs-on: windows-latest        # Reuse the existing PowerShell + curl.exe stack as-is.
     timeout-minutes: 90            # overnight_run typically finishes in ~30-60 min.
-    concurrency:                   # If a previous run is still going, skip the new one.
-      group: daily-scrape
+    # SHARED with enrich.yml, deliberately. Both jobs commit and push to main,
+    # and Phase 8's push has no rebase: if the two ever overlapped, the loser's
+    # push would fail non-fast-forward and its work would be lost with only a
+    # note in the log. One group means GitHub serialises them instead.
+    concurrency:
+      group: moj-pipeline
       cancel-in-progress: false
     steps:
       - name: Checkout repo
@@ -166,7 +178,7 @@ jobs:
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Continue'
-          .\overnight_run.ps1
+          .\overnight_run.ps1 -Mode scrape
         # Don't fail the whole workflow if one phase hits a captcha — the
         # script itself decides when to bail, and partial progress is still
         # committed by Phase 8.

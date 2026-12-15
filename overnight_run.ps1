@@ -9,7 +9,28 @@
   rest — we just keep going so a single transient hiccup doesn't kill the
   whole run.
 #>
-[CmdletBinding()] param()
+[CmdletBinding()]
+param(
+  # Which MoJ phases this run owns.
+  #   all     - every phase (default; unchanged behaviour for a local run)
+  #   scrape  - phase 1 only, then the local phases
+  #   enrich  - phases 2/3/4 only, then the local phases
+  #
+  # The split exists because phase 1 consumes MoJ's tolerance. Measured across
+  # every run from 2026-12-06 to 12-14: phase 1's probe passes, phase 1 works
+  # for ~47 minutes, and phase 2's probe - same URL, same method, same IP -
+  # then fails. Enrichment never got a turn on any of them, and active report
+  # coverage fell 423 -> 140 while every run reported success. Separate runs
+  # each start against a fresh tolerance budget.
+  [ValidateSet('all','scrape','enrich')]
+  [string]$Mode = 'all'
+)
+
+# Which phases this mode owns. Local phases (5 onward) always run: they touch
+# no external service and a run that fetched nothing still needs to rebuild the
+# summary and commit whatever the other mode last left.
+$RunScrapePhase  = ($Mode -eq 'all' -or $Mode -eq 'scrape')
+$RunEnrichPhases = ($Mode -eq 'all' -or $Mode -eq 'enrich')
 
 # Re-exec under PowerShell 7 if we were started by Windows PowerShell 5.1.
 #
@@ -31,7 +52,10 @@ if ($PSVersionTable.PSVersion.Major -lt 6 -and -not $env:MOJ_REEXEC) {
     Write-Host "Started under PowerShell $($PSVersionTable.PSVersion); re-exec under pwsh." -ForegroundColor Cyan
     $env:MOJ_REEXEC = '1'
     try {
-      & $pwsh7.Source -NoLogo -NoProfile -ExecutionPolicy Bypass -File $PSCommandPath
+      # -Mode must be forwarded: the re-exec replaces this process, and a
+      # bound parameter is NOT inherited across -File. Dropping it here would
+      # silently turn every scheduled scrape run back into a full run.
+      & $pwsh7.Source -NoLogo -NoProfile -ExecutionPolicy Bypass -File $PSCommandPath -Mode $Mode
       exit $LASTEXITCODE
     } finally {
       Remove-Item Env:\MOJ_REEXEC -ErrorAction SilentlyContinue
@@ -237,8 +261,19 @@ Set-Content -Path $Log -Value "===== Overnight run started $start =====" -Encodi
 # sees the fresh caseIds and there is nothing left for a second pass to catch.
 
 # Phase 1: fresh full scrape - new listings, refreshed endDate/bids, caseId backfill.
-FetchStep 'Phase 1: full scrape (new listings + backfill caseId)' {
-  & $Shell -ExecutionPolicy Bypass -File (Join-Path $Root 'scrape.ps1') -Full -MaxMinutes $script:PhaseBudgetMin
+# The 15-minute cap is the second half of the fix. Even in 'scrape' mode the
+# scrape must not spend the whole budget: a run that hammers MoJ for 47 minutes
+# is what trips the anti-bot in the first place, and phases 5-8 still have to
+# follow. Fifteen minutes is enough for the listing delta; a full backfill is a
+# deliberate local run, not a nightly one.
+#
+# Min() is safe here: PhaseBudgetMin is only assigned after FetchStep has
+# already rejected a budget below 1, so scrape.ps1's "<= 0 means no limit"
+# sentinel cannot reach it. Phase 2 below relies on the same guarantee.
+if ($RunScrapePhase) {
+  FetchStep 'Phase 1: full scrape (new listings + backfill caseId)' {
+    & $Shell -ExecutionPolicy Bypass -File (Join-Path $Root 'scrape.ps1') -Full -MaxMinutes ([Math]::Min(15, $script:PhaseBudgetMin))
+  }
 }
 
 # Phase 2: per-lot permalinks. MoJ's AuctionInfo.aspx?token=<perLotToken> is a
@@ -256,6 +291,7 @@ FetchStep 'Phase 1: full scrape (new listings + backfill caseId)' {
 # pre-block budget, and reports are not comfortable either - only 37% of active
 # lots have one. A small guaranteed slice each run accumulates across runs
 # without starving the phase below it; a big slice would just move the problem.
+if ($RunEnrichPhases) {
 FetchStep 'Phase 2: harvest per-lot MoJ permalinks (active)' {
   & $Shell -ExecutionPolicy Bypass -File (Join-Path $Root 'enrich_links.ps1') -MaxLots 150 -DelayMs 900 -MaxMinutes ([Math]::Min(8, $script:PhaseBudgetMin))
 }
@@ -271,6 +307,7 @@ FetchStep 'Phase 3: enrich reports (active)' {
 FetchStep 'Phase 4: enrich images (active)' {
   & $Shell -ExecutionPolicy Bypass -File (Join-Path $Root 'enrich_images.ps1') -ActiveOnly -MaxItems 2000 -DelayMs 400 -MaxMinutes $script:PhaseBudgetMin
 }
+}  # end $RunEnrichPhases
 
 # Phase 5: aradi.io parcel polygons (fetched server-side, embedded so the
 # browser doesn't have to hit aradi's no-CORS /api/plot endpoint at all).
@@ -407,6 +444,12 @@ Step 'Phase 8: commit + push' {
   }
   if ($script:PhasesSkipped.Count -gt 0) {
     $bodyLines += "skipped: " + ($script:PhasesSkipped -join '; ')
+  }
+  # A phase this mode does not own was not skipped - it belongs to the other
+  # job. Recording that keeps the body honest without inventing a skip reason.
+  if ($Mode -ne 'all') {
+    $owns = if ($Mode -eq 'scrape') { 'phase 1' } else { 'phases 2-4' }
+    $bodyLines += "mode:    $Mode (this job owns $owns; the rest is the other workflow's)"
   }
 
   try {

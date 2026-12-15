@@ -1,0 +1,141 @@
+name: Enrich MoJ Auctions
+
+# Phases 2/3/4 (permalinks, reports, images) in a run of their own.
+#
+# WHY THIS IS SEPARATE FROM daily-scrape.yml
+# ------------------------------------------
+# These phases used to run behind phase 1 in the same job, and were starved
+# every single time. Measured across every run from 2026-12-06 to 12-14:
+# phase 1's availability probe passes, phase 1 works for ~47 minutes, and then
+# phase 2's probe - the same GET of the same URL from the same IP - fails and
+# abandons all remaining fetch phases. Not one enrichment phase ran in nine
+# days, while every run reported success. Active report coverage fell 423 -> 140
+# and maps 583 -> 283 over those nine days.
+#
+# The cause is not an IP ban: a banned runner would fail phase 1's probe too and
+# end in ~25 seconds, not 48 minutes. Phase 1 simply consumes MoJ's tolerance,
+# so anything behind it arrives after the door has shut. Giving enrichment its
+# own run means it starts against a fresh tolerance budget and passes its own
+# probe. This is the same work, spread out - not extra load on MoJ.
+#
+# SLOTS
+#   UTC   : 00:32 03:32 06:32 15:32 18:32 21:32
+#   Amman : 03:32 06:32 09:32 18:32 21:32 00:32
+# Staggered against daily-scrape.yml's eleven slots so the two do not collide,
+# and none falls inside the protected 08:00-14:00 UTC window. The 06:32 UTC slot
+# plus timeout-minutes: 60 finishes by 07:32 UTC (10:32 Amman) at the latest,
+# still clear of it.
+#
+# There is deliberately no "skip if fresh" gate here, unlike the scrape. The
+# enrichment scripts already filter locally to rows that are MISSING the asset
+# before they contact MoJ, so a run with nothing to do costs one probe and
+# exits. A second gate on top of that would only add a way to be wrong.
+on:
+  schedule:
+    - cron: '32 0,3,6,15,18,21 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  enrich:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    # SHARED with daily-scrape.yml, deliberately. Both jobs commit and push to
+    # main, and Phase 8's push has no rebase: if the two ever overlapped, the
+    # loser's push would fail non-fast-forward and its work would be lost with
+    # only a note in the log. One group means GitHub serialises them instead.
+    concurrency:
+      group: moj-pipeline
+      cancel-in-progress: false
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 1
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Configure git identity
+        shell: pwsh
+        run: |
+          git config user.name  'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
+      # Identical guard to daily-scrape.yml. Checks BOTH ends of the run,
+      # because a scheduled job can fire late and then work for timeout-minutes
+      # after it starts. Refuses rather than guessing if the zone will not
+      # resolve - an offset assumed wrong here means hitting MoJ inside the
+      # protected window.
+      - name: Enforce the 11:00-17:00 Amman no-run window
+        id: window
+        shell: pwsh
+        run: |
+          $tz = $null
+          foreach ($id in @('Jordan Standard Time','Asia/Amman')) {
+            try { $tz = [System.TimeZoneInfo]::FindSystemTimeZoneById($id); break } catch { }
+          }
+          if ($null -eq $tz) {
+            Write-Host '::warning::Cannot resolve the Amman timezone - refusing to run rather than guessing an offset.'
+            'blocked=true' >> $env:GITHUB_OUTPUT
+            exit 0
+          }
+          $now = [System.TimeZoneInfo]::ConvertTimeFromUtc([DateTime]::UtcNow, $tz)
+          $end = $now.AddMinutes(60)
+          $inWindow = { param($d) ($d.Hour -ge 11 -and $d.Hour -lt 17) }
+          Write-Host ("Amman now {0}; latest possible finish {1}" -f $now.ToString('ddd HH:mm'), $end.ToString('ddd HH:mm'))
+          if ((& $inWindow $now) -or (& $inWindow $end)) {
+            Write-Host 'Inside (or would run into) the 11:00-17:00 Amman no-run window - skipping this slot.'
+            'blocked=true' >> $env:GITHUB_OUTPUT
+          } else {
+            'blocked=false' >> $env:GITHUB_OUTPUT
+          }
+
+      - name: Show starting coverage
+        if: steps.window.outputs.blocked != 'true'
+        shell: pwsh
+        run: |
+          Write-Host "Runner: $env:RUNNER_NAME"
+          if (Test-Path .\summary.json) {
+            $s = Get-Content .\summary.json -Raw -Encoding UTF8 | ConvertFrom-Json
+            Write-Host ("before: withReport={0} withMap={1}" -f $s.withReport, $s.withMap)
+          }
+
+      - name: Install PyMuPDF for report compression
+        if: steps.window.outputs.blocked != 'true'
+        shell: pwsh
+        continue-on-error: true
+        run: |
+          python -m pip install --quiet --disable-pip-version-check pymupdf==1.28.0
+          python -c "import fitz; print(fitz.__doc__.splitlines()[0])"
+
+      - name: Run enrichment phases
+        if: steps.window.outputs.blocked != 'true'
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Continue'
+          .\overnight_run.ps1 -Mode enrich
+        continue-on-error: true
+
+      - name: Show ending coverage + last 3 commits
+        if: steps.window.outputs.blocked != 'true'
+        shell: pwsh
+        run: |
+          git log --oneline -3
+          if (Test-Path .\summary.json) {
+            $s = Get-Content .\summary.json -Raw -Encoding UTF8 | ConvertFrom-Json
+            Write-Host ("after:  withReport={0} withMap={1}" -f $s.withReport, $s.withMap)
+          }
+          Write-Host "--- overnight.log tail ---"
+          if (Test-Path .\overnight.log) { Get-Content .\overnight.log -Tail 20 }
+
+      - name: Upload run log as artifact
+        if: always() && steps.window.outputs.blocked != 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: enrich-log-${{ github.run_id }}
+          path: |
+            overnight.log
+            overnight_slow.log
+          if-no-files-found: ignore
+          retention-days: 7
