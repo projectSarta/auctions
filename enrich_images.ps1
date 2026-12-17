@@ -57,6 +57,7 @@ $CurlExe   = 'C:\Windows\System32\curl.exe'
 $Base      = 'https://auctions.moj.gov.jo'
 $UserAgent = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36'
 $Root      = $PSScriptRoot
+. (Join-Path $PSScriptRoot 'lib_io.ps1')   # Write-FileAtomic / Save-AuctionData
 $CookieJar = Join-Path $Root 'cookies_enrich.txt'
 $ImagesDir = Join-Path $Root 'images'
 $JsonPath  = Join-Path $Root 'auctions.json'
@@ -114,8 +115,7 @@ function Get-AuctionImageDataUri([int]$auctionId, [string]$refererToken) {
 
 function Save-Data($data) {
   $json = $data | ConvertTo-Json -Depth 12
-  [System.IO.File]::WriteAllText($JsonPath, $json, [System.Text.UTF8Encoding]::new($false))
-  [System.IO.File]::WriteAllText($JsPath,   "window.AUCTION_DATA = $json;", [System.Text.UTF8Encoding]::new($false))
+  Save-AuctionData $JsonPath $JsPath $json
 }
 
 Write-Host "Loading auctions.json..." -ForegroundColor Cyan

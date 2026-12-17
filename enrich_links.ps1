@@ -41,6 +41,7 @@ $Start   = Get-Date
 
 $UserAgent = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36'
 $CookieJar = Join-Path $PSScriptRoot 'cookies_links.txt'
+. (Join-Path $PSScriptRoot 'lib_io.ps1')   # Write-FileAtomic / Save-AuctionData
 if (Test-Path $CookieJar) { Remove-Item $CookieJar -Force }
 
 function Curl-Get([string]$url) {
@@ -170,8 +171,7 @@ $script:failed    = 0
 
 function Save-All {
   $json = $data | ConvertTo-Json -Depth 12
-  [System.IO.File]::WriteAllText($jsonPath, $json, [System.Text.UTF8Encoding]::new($false))
-  [System.IO.File]::WriteAllText($jsPath, "window.AUCTION_DATA = $json;", [System.Text.UTF8Encoding]::new($false))
+  Save-AuctionData $jsonPath $jsPath $json
 }
 
 foreach ($cat in $data.categories) {

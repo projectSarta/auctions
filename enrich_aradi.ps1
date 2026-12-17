@@ -55,6 +55,7 @@ $ErrorActionPreference = 'Stop'
 $CurlExe   = 'C:\Windows\System32\curl.exe'
 $JsonPath  = Join-Path $PSScriptRoot 'auctions.json'
 $JsPath    = Join-Path $PSScriptRoot 'auctions.js'
+. (Join-Path $PSScriptRoot 'lib_io.ps1')   # Write-FileAtomic / Save-AuctionData
 $ARADI_BASE_CDN = 'https://cdn.aradi.io/json/2019-12-25/indices'
 $ARADI_PLOT_API = 'https://aradi.io/api/plot'
 
@@ -177,8 +178,7 @@ foreach ($a in $candidates) {
 
 # Save
 $out = $data | ConvertTo-Json -Depth 12
-[System.IO.File]::WriteAllText($JsonPath, $out, [System.Text.UTF8Encoding]::new($false))
-[System.IO.File]::WriteAllText($JsPath,   "window.AUCTION_DATA = $out;", [System.Text.UTF8Encoding]::new($false))
+Save-AuctionData $JsonPath $JsPath $out
 
 Write-Host ""
 Write-Host "--- Summary ---" -ForegroundColor Cyan
