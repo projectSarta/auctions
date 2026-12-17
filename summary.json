@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-17T04:19:42Z",
-  "dataScrapedAt": "2026-12-17 04:19:32",
+  "generatedAt": "2026-12-17T13:26:41Z",
+  "dataScrapedAt": "2026-12-17 04:20:14",
   "totals": {
     "all": 6943,
-    "active": 387
+    "active": 269
   },
-  "endingIn24h": 119,
-  "endingInWeek": 322,
-  "reAnnounced": 158,
-  "withReport": 84,
-  "withMap": 199,
+  "endingIn24h": 6,
+  "endingInWeek": 227,
+  "reAnnounced": 141,
+  "withReport": 108,
+  "withMap": 166,
   "categories": [
     {
       "name": "شركة / علامة تجارية",
@@ -18,33 +18,33 @@
     },
     {
       "name": "أرض/ مجمع",
-      "active": 131,
+      "active": 98,
       "total": 2497
     },
     {
       "name": "شقة/ مكتب",
-      "active": 121,
+      "active": 106,
       "total": 1373
     },
     {
       "name": "أُخرى",
-      "active": 16,
+      "active": 15,
       "total": 416
     },
     {
       "name": "مركبة",
-      "active": 115,
+      "active": 46,
       "total": 2627
     }
   ],
   "closingSoon": [
     {
-      "id": 55967,
+      "id": 56035,
       "category": "مركبة",
-      "court": "تنفيذ عمان",
+      "court": "تنفيذ السلط",
       "place": "",
-      "endDate": "2026-12-17 10:00:00",
-      "estimatedValue": 4000.0,
+      "endDate": "2026-12-17 16:30:00",
+      "estimatedValue": 9500.0,
       "currentAmount": 0.0,
       "numBids": 0,
       "serial": 1,
@@ -52,68 +52,68 @@
       "hasMap": false
     },
     {
-      "id": 56117,
-      "category": "مركبة",
-      "court": "تنفيذ عمان",
-      "place": "",
-      "endDate": "2026-12-17 10:10:00",
-      "estimatedValue": 12000.0,
-      "currentAmount": 8550.0,
-      "numBids": 4,
-      "serial": 1,
-      "hasReport": false,
-      "hasMap": false
-    },
-    {
-      "id": 53494,
-      "category": "مركبة",
-      "court": "تنفيذ عمان",
-      "place": "",
-      "endDate": "2026-12-17 10:20:00",
-      "estimatedValue": 1850.0,
+      "id": 51697,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ الشونة الجنوبية",
+      "place": "غور الرامة · اراضي الشونة الجنوبية",
+      "endDate": "2026-12-18 15:00:00",
+      "estimatedValue": 306380.0,
       "currentAmount": 0.0,
       "numBids": 0,
-      "serial": 1,
-      "hasReport": false,
-      "hasMap": false
+      "serial": 5,
+      "hasReport": true,
+      "hasMap": true
     },
     {
-      "id": 56103,
-      "category": "مركبة",
-      "court": "تنفيذ عمان",
-      "place": "",
-      "endDate": "2026-12-17 10:30:00",
-      "estimatedValue": 800.0,
+      "id": 52159,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ الموقر",
+      "place": "سالم · اراضي الموقر",
+      "endDate": "2026-12-18 15:00:00",
+      "estimatedValue": 21520.0,
+      "currentAmount": 17270.0,
+      "numBids": 3,
+      "serial": 3,
+      "hasReport": false,
+      "hasMap": true
+    },
+    {
+      "id": 54410,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ الموقر",
+      "place": "النقيرة · اراضي الموقر",
+      "endDate": "2026-12-18 15:00:00",
+      "estimatedValue": 309757.0,
       "currentAmount": 0.0,
       "numBids": 0,
-      "serial": 1,
-      "hasReport": false,
-      "hasMap": false
+      "serial": 2,
+      "hasReport": true,
+      "hasMap": true
     },
     {
-      "id": 56123,
-      "category": "مركبة",
-      "court": "تنفيذ عمان",
-      "place": "",
-      "endDate": "2026-12-17 10:40:00",
-      "estimatedValue": 500.0,
-      "currentAmount": 250.0,
-      "numBids": 1,
-      "serial": 1,
-      "hasReport": false,
-      "hasMap": false
-    },
-    {
-      "id": 52699,
-      "category": "مركبة",
-      "court": "تنفيذ عمان",
-      "place": "",
-      "endDate": "2026-12-17 10:50:00",
-      "estimatedValue": 800.0,
+      "id": 46512,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ الرمثا",
+      "place": "الرمثا · اراضي الرمثا",
+      "endDate": "2026-12-18 15:00:00",
+      "estimatedValue": 7599.0,
       "currentAmount": 0.0,
       "numBids": 0,
-      "serial": 1,
-      "hasReport": false,
+      "serial": 5,
+      "hasReport": true,
+      "hasMap": false
+    },
+    {
+      "id": 49897,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ ذيبان",
+      "place": "الشقيق · اراضي ذيبان",
+      "endDate": "2026-12-18 15:00:00",
+      "estimatedValue": 24185.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 3,
+      "hasReport": true,
       "hasMap": false
     }
   ],
