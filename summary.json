@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-17T13:28:51Z",
+  "generatedAt": "2026-12-17T14:51:30Z",
   "dataScrapedAt": "2026-12-17 04:20:14",
   "totals": {
     "all": 6943,
-    "active": 269
+    "active": 268
   },
-  "endingIn24h": 6,
-  "endingInWeek": 227,
+  "endingIn24h": 5,
+  "endingInWeek": 226,
   "reAnnounced": 141,
-  "withReport": 108,
+  "withReport": 156,
   "withMap": 166,
   "categories": [
     {
@@ -33,37 +33,11 @@
     },
     {
       "name": "مركبة",
-      "active": 46,
+      "active": 45,
       "total": 2627
     }
   ],
   "closingSoon": [
-    {
-      "id": 56035,
-      "category": "مركبة",
-      "court": "تنفيذ السلط",
-      "place": "",
-      "endDate": "2026-12-17 16:30:00",
-      "estimatedValue": 9500.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 1,
-      "hasReport": false,
-      "hasMap": false
-    },
-    {
-      "id": 51697,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ الشونة الجنوبية",
-      "place": "غور الرامة · اراضي الشونة الجنوبية",
-      "endDate": "2026-12-18 15:00:00",
-      "estimatedValue": 306380.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 5,
-      "hasReport": true,
-      "hasMap": true
-    },
     {
       "id": 52159,
       "category": "أرض/ مجمع",
@@ -78,17 +52,17 @@
       "hasMap": true
     },
     {
-      "id": 54410,
+      "id": 49897,
       "category": "أرض/ مجمع",
-      "court": "تنفيذ الموقر",
-      "place": "النقيرة · اراضي الموقر",
+      "court": "تنفيذ ذيبان",
+      "place": "الشقيق · اراضي ذيبان",
       "endDate": "2026-12-18 15:00:00",
-      "estimatedValue": 309757.0,
+      "estimatedValue": 24185.0,
       "currentAmount": 0.0,
       "numBids": 0,
-      "serial": 2,
+      "serial": 3,
       "hasReport": true,
-      "hasMap": true
+      "hasMap": false
     },
     {
       "id": 46512,
@@ -104,17 +78,43 @@
       "hasMap": false
     },
     {
-      "id": 49897,
+      "id": 54410,
       "category": "أرض/ مجمع",
-      "court": "تنفيذ ذيبان",
-      "place": "الشقيق · اراضي ذيبان",
+      "court": "تنفيذ الموقر",
+      "place": "النقيرة · اراضي الموقر",
       "endDate": "2026-12-18 15:00:00",
-      "estimatedValue": 24185.0,
+      "estimatedValue": 309757.0,
       "currentAmount": 0.0,
       "numBids": 0,
-      "serial": 3,
+      "serial": 2,
       "hasReport": true,
-      "hasMap": false
+      "hasMap": true
+    },
+    {
+      "id": 51697,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ الشونة الجنوبية",
+      "place": "غور الرامة · اراضي الشونة الجنوبية",
+      "endDate": "2026-12-18 15:00:00",
+      "estimatedValue": 306380.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 5,
+      "hasReport": true,
+      "hasMap": true
+    },
+    {
+      "id": 55441,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ البادية الشمالية",
+      "place": "حليوة · اراضي البادية الشمالية",
+      "endDate": "2026-12-19 15:00:00",
+      "estimatedValue": 3510.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 1,
+      "hasReport": true,
+      "hasMap": true
     }
   ],
   "bargains": [
