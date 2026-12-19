@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-18T19:37:56Z",
-  "dataScrapedAt": "2026-12-18 19:37:47",
+  "generatedAt": "2026-12-19T00:14:27Z",
+  "dataScrapedAt": "2026-12-19 00:14:18",
   "totals": {
     "all": 6952,
-    "active": 330
+    "active": 333
   },
   "endingIn24h": 4,
   "endingInWeek": 262,
-  "reAnnounced": 170,
+  "reAnnounced": 172,
   "withReport": 181,
-  "withMap": 202,
+  "withMap": 203,
   "categories": [
     {
       "name": "شركة / علامة تجارية",
@@ -23,7 +23,7 @@
     },
     {
       "name": "شقة/ مكتب",
-      "active": 125,
+      "active": 128,
       "total": 1375
     },
     {
@@ -65,19 +65,6 @@
       "hasMap": true
     },
     {
-      "id": 55444,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ البادية الشمالية",
-      "place": "حليوة · اراضي البادية الشمالية",
-      "endDate": "2026-12-19 15:00:00",
-      "estimatedValue": 3085.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 1,
-      "hasReport": true,
-      "hasMap": true
-    },
-    {
       "id": 55440,
       "category": "أرض/ مجمع",
       "court": "تنفيذ البادية الشمالية",
@@ -91,25 +78,38 @@
       "hasMap": true
     },
     {
-      "id": 55953,
-      "category": "مركبة",
-      "court": "تنفيذ عمان / قسم شمال عمان",
-      "place": "",
-      "endDate": "2026-12-20 14:00:00",
-      "estimatedValue": 5200.0,
+      "id": 55444,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ البادية الشمالية",
+      "place": "حليوة · اراضي البادية الشمالية",
+      "endDate": "2026-12-19 15:00:00",
+      "estimatedValue": 3085.0,
       "currentAmount": 0.0,
       "numBids": 0,
       "serial": 1,
-      "hasReport": false,
-      "hasMap": false
+      "hasReport": true,
+      "hasMap": true
     },
     {
-      "id": 55951,
+      "id": 55673,
       "category": "مركبة",
       "court": "تنفيذ عمان / قسم شمال عمان",
       "place": "",
       "endDate": "2026-12-20 14:00:00",
-      "estimatedValue": 6000.0,
+      "estimatedValue": 850.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 1,
+      "hasReport": true,
+      "hasMap": false
+    },
+    {
+      "id": 55890,
+      "category": "مركبة",
+      "court": "تنفيذ عمان / قسم شمال عمان",
+      "place": "",
+      "endDate": "2026-12-20 14:00:00",
+      "estimatedValue": 1700.0,
       "currentAmount": 0.0,
       "numBids": 0,
       "serial": 1,
