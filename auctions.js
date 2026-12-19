@@ -1167798,7 +1167798,8 @@ window.AUCTION_DATA = {
         "village": 1,
         "block": 33,
         "plot": 225
-      }
+      },
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4eJtZXxre5cXXlgmQjh8-zQAEihaDyQAdNri1pkpQuT8"
     },
     {
       "id": 55637,
@@ -1169256,7 +1169257,8 @@ window.AUCTION_DATA = {
           "village_id": 351,
           "village_name": "مزرعة الرحيل"
         }
-      }
+      },
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4_qFDahNXzF-k6YeDFAlpl5zauH8FU2Pog8LQQ0nFqtc"
     },
     {
       "id": 55677,
@@ -1169385,7 +1169387,8 @@ window.AUCTION_DATA = {
           "village_id": 45,
           "village_name": "زويزا"
         }
-      }
+      },
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4LdvBmLT1EMoNwGWf5SfzmChADZmK1SOy4fFDY1Mt37Q"
     },
     {
       "id": 55690,
@@ -1221491,5 +1221494,5 @@ window.AUCTION_DATA = {
       }
     }
   ],
-  "lastRunAt": "2026-12-19 00:15:12"
+  "lastRunAt": "2026-12-19 00:53:21"
 };
