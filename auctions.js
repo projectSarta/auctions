@@ -755013,7 +755013,8 @@ window.AUCTION_DATA = {
       },
       "image": "images/53097.jpg",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5y0KY8d6ZvUiFJ00-4rpnxgaAtDUAo2NFnHH4TIWCcpg",
-      "pdfPath": "reports/53097.pdf"
+      "pdfPath": "reports/53097.pdf",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrtFR64vlEyawP5GV1E3Sz0SQ7D92EM0eetX4llQFwcgg"
     },
     {
       "id": 53098,
@@ -1184339,7 +1184340,8 @@ window.AUCTION_DATA = {
           "village_id": 111,
           "village_name": "ابو نصير"
         }
-      }
+      },
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrgWzwRRwKzWDFa0CZR1w_WUAZ7XVybsqd0yyHesHVZxM"
     },
     {
       "id": 55356,
@@ -1221628,5 +1221630,5 @@ window.AUCTION_DATA = {
       "lastSeenInListingAt": "2026-12-19T18:54:01Z"
     }
   ],
-  "lastRunAt": "2026-12-19 19:12:29"
+  "lastRunAt": "2026-12-19 19:19:02"
 };
