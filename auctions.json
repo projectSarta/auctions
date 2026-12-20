@@ -830957,7 +830957,8 @@
           "village_id": 119,
           "village_name": "تلاع العلي"
         }
-      }
+      },
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPr9lEHkX8Cg9S60BxXjqwOurHDlnuTutgEIB9OgUCTNkI"
     },
     {
       "id": 53586,
@@ -865125,7 +865126,8 @@
           "village_id": 119,
           "village_name": "تلاع العلي"
         }
-      }
+      },
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrBYKJjrk5ajBbi3ZscGHLsfzZpm7SQQ24LALqIpeV6so"
     },
     {
       "id": 53775,
@@ -1221630,5 +1221632,5 @@
       "lastSeenInListingAt": "2026-12-19T23:36:43Z"
     }
   ],
-  "lastRunAt": "2026-12-19 23:55:35"
+  "lastRunAt": "2026-12-20 00:02:09"
 }
