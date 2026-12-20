@@ -468,6 +468,9 @@ Step 'Phase 7b: compress report PDFs' {
 # Phase 8: commit + push. Wrap git calls in try/catch so the harmless
 # LF/CRLF warnings (which PowerShell promotes to fatal errors under
 # ErrorActionPreference=Stop) don't kill the publish.
+#
+# A failed publish is treated as a failure, not a note: it throws, so Step
+# records the phase as errored instead of counting it as clean work.
 Step 'Phase 8: commit + push' {
   Set-Location $Root
   $ErrorActionPreference = 'Continue'
@@ -486,7 +489,7 @@ Step 'Phase 8: commit + push' {
   } catch { Write-Host "lastRunAt stamp note: $($_.Exception.Message)" }
 
   try {
-    & git add auctions.js auctions.json summary.json images reports dashboard.html index.html enrich_images.ps1 enrich_reports.ps1 enrich_aradi.ps1 enrich_links.ps1 lib_io.ps1 test_lib_io.ps1 manual_locations.js manual_locations.json test_manual_locations.mjs test_enrich_rotation.ps1 build_summary.ps1 resize_images.ps1 compress_reports.py prune_reports.py test_prune_reports.py overnight_run.ps1 probe_report.ps1 2>&1 | Out-String | Write-Host
+    & git add auctions.js auctions.json summary.json images reports dashboard.html index.html enrich_images.ps1 enrich_reports.ps1 enrich_aradi.ps1 enrich_links.ps1 lib_io.ps1 test_lib_io.ps1 manual_locations.js manual_locations.json test_manual_locations.mjs test_enrich_rotation.ps1 test_phase8_push.ps1 build_summary.ps1 resize_images.ps1 compress_reports.py prune_reports.py test_prune_reports.py overnight_run.ps1 probe_report.ps1 2>&1 | Out-String | Write-Host
   } catch { Write-Host "git add note: $($_.Exception.Message)" }
   $status = (& git status --porcelain 2>$null) -join "`n"
   if (-not $status) { Write-Host "nothing to commit"; return }
@@ -521,14 +524,68 @@ Step 'Phase 8: commit + push' {
     $bodyLines += "mode:    $Mode (this job owns $owns; the rest is the other workflow's)"
   }
 
+  $committed = $false
   try {
     # Not $args: that is an automatic variable, and this runs inside a
     # scriptblock where it already means the block's own arguments.
     $gitArgs = @('commit', '-m', $subject)
     foreach ($line in $bodyLines) { $gitArgs += @('-m', $line) }
     & git @gitArgs 2>&1 | Out-String | Write-Host
+    $committed = ($LASTEXITCODE -eq 0)
+  } catch { Write-Host "git commit note: $($_.Exception.Message)" }
+
+  if (-not $committed) {
+    Write-Host '::error::Phase 8: git commit failed - this run has nothing to publish.'
+    throw 'Phase 8: git commit failed'
+  }
+
+  # Publish, replaying onto origin/main if something landed there first.
+  #
+  # This matters more than it looks. The runner checks out fresh for every job
+  # (actions/checkout, fetch-depth 1), so a commit that does not reach origin is
+  # destroyed at job teardown - the work is not "still sitting locally", it is
+  # gone. The old code pushed once and swallowed the result into a log note, so
+  # that loss was silent AND the run still reported the phase as clean work.
+  #
+  # daily-scrape.yml and enrich.yml share the 'moj-pipeline' concurrency group,
+  # so those two cannot overlap. live-bids.yml is in a group of its own and
+  # pushes live_bids.json every five minutes, so it can land between this job's
+  # checkout and this push. A rejected push is therefore an expected event, not
+  # a fault: it just needs replaying on top of whatever arrived.
+  #
+  # FETCH_HEAD rather than origin/main, because the checkout is shallow and this
+  # avoids depending on a remote-tracking ref a depth-1 clone need not maintain
+  # the way a full clone does. autoStash covers tracked-but-unstaged files -
+  # live_bids.json is tracked and is deliberately never staged here, so a
+  # concurrent tracker leaves exactly that shape behind.
+  $pushed = $false
+  for ($attempt = 1; $attempt -le 3; $attempt++) {
     & git push origin main 2>&1 | Out-String | Write-Host
-  } catch { Write-Host "git commit/push note: $($_.Exception.Message)" }
+    if ($LASTEXITCODE -eq 0) { $pushed = $true; break }
+    if ($attempt -eq 3) { break }
+
+    Write-Host "push rejected (attempt $attempt of 3) - replaying onto origin/main"
+    & git fetch origin main 2>&1 | Out-String | Write-Host
+    if ($LASTEXITCODE -ne 0) { Start-Sleep -Seconds 5; continue }
+
+    & git -c rebase.autoStash=true rebase FETCH_HEAD 2>&1 | Out-String | Write-Host
+    if ($LASTEXITCODE -ne 0) {
+      # Leave the tree clean. A half-finished rebase poisons every git command
+      # after it, and nothing here can resolve a conflict in generated data
+      # safely - auctions.json is a single 100k-line blob, so "take theirs" and
+      # "take ours" both silently discard a whole run's work.
+      & git rebase --abort 2>&1 | Out-String | Write-Host
+      Write-Host '::error::Phase 8: rebase onto origin/main conflicted - this run was NOT published.'
+      break
+    }
+    Start-Sleep -Seconds 5
+  }
+
+  if (-not $pushed) {
+    Write-Host '::error::Phase 8: push to origin/main FAILED - this run is NOT published and its work is lost when the job ends.'
+    throw 'Phase 8: push to origin/main failed'
+  }
+  Write-Host "published: $subject"
 }
 
 $end = Get-Date -Format 'yyyy-MM-dd HH:mm:ss'
