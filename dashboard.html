@@ -487,7 +487,20 @@
      The map is the figure; everything around it is caption. Height is viewport
      relative so the country fits on a laptop without scrolling, floored so a
      short window still shows more than a strip of tiles. */
-  .map-pane { background: var(--color-paper-2); border: 1px solid var(--color-border); border-radius: var(--radius-card); overflow: hidden; }
+  /* isolation is load-bearing, not decoration. Leaflet numbers its own layers
+     in the 400-1100 range (panes 400, popups 700, controls 800-1000, and this
+     page's touch guard 1100). Without a stacking context here those numbers
+     compete in the ROOT context, where .filters-card sits at z-index 5 — so a
+     filter dropdown opening downward was painted UNDER the tiles and the map
+     swallowed its clicks. Measured before the fix: 67px of the الفئة menu
+     covered, with elementFromPoint inside the menu returning a Leaflet tile
+     pane. isolate traps all of Leaflet's numbering inside this element, which
+     then ranks as a plain z-index:auto box that .filters-card clears. */
+  .map-pane {
+    background: var(--color-paper-2); border: 1px solid var(--color-border);
+    border-radius: var(--radius-card); overflow: hidden;
+    isolation: isolate;
+  }
   .map-canvas { height: clamp(380px, 64vh, 760px); width: 100%; background: var(--color-paper-3); }
   .map-foot {
     display: flex; flex-wrap: wrap; align-items: baseline;
