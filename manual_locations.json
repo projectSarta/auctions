@@ -1,6 +1,47 @@
 {
   "schema": 1,
   "note": "Parcel locations read by hand from maps.dls.gov.jo, for lots aradi.io cannot resolve (its 2019-12-25 dataset returns HTTP 500 for them). WGS84 decimal degrees. Entered via the dashboard's paste-back field, exported, and committed here.",
-  "updatedAt": "2026-12-20T00:00:00.000Z",
-  "locations": {}
+  "updatedAt": "2026-12-20T10:27:33.025Z",
+  "locations": {
+    "53194": {
+      "lat": 32.034271,
+      "lng": 36.088881,
+      "srs": "wgs84",
+      "raw": "dls key 034901300000182",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T10:27:33.025Z"
+    },
+    "53624": {
+      "lat": 29.591198,
+      "lng": 35.067086,
+      "srs": "wgs84",
+      "raw": "dls key 063703100002832",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T10:27:33.025Z"
+    },
+    "53909": {
+      "lat": 32.005111,
+      "lng": 35.948505,
+      "srs": "wgs84",
+      "raw": "dls key 012900800004534",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T10:27:33.025Z"
+    },
+    "54755": {
+      "lat": 32.534447,
+      "lng": 35.942407,
+      "srs": "wgs84",
+      "raw": "dls key 017700200000072",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T10:27:33.025Z"
+    },
+    "54895": {
+      "lat": 31.918504,
+      "lng": 35.946776,
+      "srs": "wgs84",
+      "raw": "dls key 013000400000113",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T10:27:33.025Z"
+    }
+  }
 }
