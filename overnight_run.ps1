@@ -213,6 +213,46 @@ function Skip-Phase([string]$name, [string]$why) {
   $script:PhasesSkipped += ("{0} ({1})" -f (Get-PhaseTag $name), $why)
 }
 
+# ---------------------------------------------------------------------------
+# Enrichment phase rotation.
+#
+# Measured over the 50 overnight commits from 2026-11-20 to 2026-12-20: phase 3
+# (reports) and phase 4 (images) ran ZERO times between them. Phase 2 (links)
+# ran 6 times and was itself skipped 13. The order is fixed, so whichever phase
+# goes first spends MoJ's tolerance and every phase behind it is skipped with
+# "MoJ is blocking (detected earlier this run)".
+#
+# Splitting scrape out of enrich (the $Mode parameter above) fixed exactly this
+# one level up, and moved the starvation down one slot rather than removing it.
+# Rotating means each enrichment phase takes the front slot in turn, so each one
+# meets a fresh tolerance budget about every third enrich run instead of never.
+#
+# The counter sits beside the checkout and is deliberately NOT committed: it is
+# per-runner state, and committing it would conflict on every push. When the
+# file is missing - first run, or a workspace wiped between runs - it is seeded
+# from the day of the year, so even a runner that keeps no state still rotates
+# daily instead of pinning phase 2 to the front for ever.
+$EnrichRotationFile = Join-Path $Root '.enrich_rotation'
+
+function Get-EnrichRotation {
+  try {
+    if (Test-Path $EnrichRotationFile) {
+      $raw = (Get-Content $EnrichRotationFile -Raw -ErrorAction Stop).Trim()
+      $n = 0
+      if ([int]::TryParse($raw, [ref]$n) -and $n -ge 0) { return $n }
+    }
+  } catch { }
+  return [int](Get-Date).DayOfYear
+}
+
+function Save-EnrichRotation([int]$n) {
+  try {
+    Set-Content -Path $EnrichRotationFile -Value ([string]$n) -Encoding ASCII -ErrorAction Stop
+  } catch {
+    Add-Content -Path $Log -Value "[note] could not persist enrich rotation: $($_.Exception.Message)" -Encoding UTF8
+  }
+}
+
 # A phase that talks to MoJ. Skipped when the no-run budget is gone, and
 # skipped for the rest of the run once MoJ is found to be blocking, so a
 # blocked run degrades to "commit what we already have" in seconds instead of
@@ -235,10 +275,17 @@ function FetchStep([string]$name, [scriptblock]$cmd) {
     return
   }
 
+  # One failed probe is not proof of a block. MoJ's front end returns timeouts
+  # and short bodies on its own, and this single call decides whether EVERY
+  # remaining fetch phase is abandoned - a decision the run cannot walk back.
+  # Confirm it once before paying that price.
   if (-not (Test-MojServing)) {
-    $script:MojBlocked = $true
-    Skip-Phase $name 'MoJ is serving captchas - abandoning all remaining fetch phases'
-    return
+    Start-Sleep -Seconds 20
+    if (-not (Test-MojServing)) {
+      $script:MojBlocked = $true
+      Skip-Phase $name 'MoJ is serving captchas - abandoning all remaining fetch phases'
+      return
+    }
   }
 
   $script:PhaseBudgetMin = $budget
@@ -281,32 +328,54 @@ if ($RunScrapePhase) {
 # LinkButton2 postback. The token is deterministic, so one harvest per lot is
 # enough and repeat runs only pay for lots added since.
 #
-# Moved ahead of the other enrichment on 2026-10-06. It used to run last and was
-# therefore the first thing starved when MoJ blocked us mid-run: permalink
-# coverage on active lots had fallen to 5% (30 of 649) while the 280 tokens we
-# do hold mostly belong to lots that have since ended.
+# Moved ahead of the other enrichment on 2026-10-06, because running last made
+# it the first thing starved when MoJ blocked us mid-run: permalink coverage on
+# active lots had fallen to 5% (30 of 649). That cured this phase and killed the
+# two behind it, which is why the order is now rotated rather than ranked - a
+# fixed order only ever decides WHICH phase starves.
 #
-# The cap is deliberately TIGHT (150 lots, ~5 min) rather than the 500 it had
-# when it ran last. Going second means it now competes with reports for the
-# pre-block budget, and reports are not comfortable either - only 37% of active
-# lots have one. A small guaranteed slice each run accumulates across runs
-# without starving the phase below it; a big slice would just move the problem.
+# The cap stays TIGHT (150 lots, ~5 min) rather than the 500 it had when it ran
+# last. Under rotation the front slot is shared, so a phase holding the front
+# should take a useful slice and then leave budget for the two behind it; a big
+# slice would just reproduce the starvation it is in the rotation to avoid.
+#
+# Phase 3 is expert reports, now with caseIds the scrape backfilled this run.
+# Phase 4 is images for active listings, including everything the scrape just
+# found.
+#
+# The phase NUMBERS below are identifiers, not an execution order: they drive
+# the short tags in the commit message and stay stable so the run history keeps
+# meaning the same thing. The execution order is rotated per run, so no phase
+# is permanently last and therefore permanently starved.
 if ($RunEnrichPhases) {
-FetchStep 'Phase 2: harvest per-lot MoJ permalinks (active)' {
-  & $Shell -ExecutionPolicy Bypass -File (Join-Path $Root 'enrich_links.ps1') -MaxLots 150 -DelayMs 900 -MaxMinutes ([Math]::Min(8, $script:PhaseBudgetMin))
-}
+  $EnrichPhases = @(
+    @{ Name = 'Phase 2: harvest per-lot MoJ permalinks (active)'
+       Cmd  = { & $Shell -ExecutionPolicy Bypass -File (Join-Path $Root 'enrich_links.ps1')   -MaxLots 150 -DelayMs 900 -MaxMinutes ([Math]::Min(8, $script:PhaseBudgetMin)) } },
+    @{ Name = 'Phase 3: enrich reports (active)'
+       Cmd  = { & $Shell -ExecutionPolicy Bypass -File (Join-Path $Root 'enrich_reports.ps1') -ActiveOnly -MaxItems 2000 -DelayMs 1200 -MaxMinutes $script:PhaseBudgetMin } },
+    @{ Name = 'Phase 4: enrich images (active)'
+       Cmd  = { & $Shell -ExecutionPolicy Bypass -File (Join-Path $Root 'enrich_images.ps1')  -ActiveOnly -MaxItems 2000 -DelayMs 400  -MaxMinutes $script:PhaseBudgetMin } }
+  )
 
-# Phase 3: expert reports, now with caseIds the scrape backfilled this run.
-# Highest-value enrichment for the "spot undervalued lots" job, so it sits ahead
-# of images and maps.
-FetchStep 'Phase 3: enrich reports (active)' {
-  & $Shell -ExecutionPolicy Bypass -File (Join-Path $Root 'enrich_reports.ps1') -ActiveOnly -MaxItems 2000 -DelayMs 1200 -MaxMinutes $script:PhaseBudgetMin
-}
+  # Rotate by a whole number of places. Built with an explicit loop because
+  # PowerShell's range operator counts DOWN when the end is below the start, so
+  # the obvious $a[0..($offset-1)] silently reverses the list at offset 0.
+  $rot     = Get-EnrichRotation
+  $offset  = $rot % $EnrichPhases.Count
+  $ordered = @()
+  for ($i = 0; $i -lt $EnrichPhases.Count; $i++) {
+    $ordered += $EnrichPhases[($offset + $i) % $EnrichPhases.Count]
+  }
 
-# Phase 4: images for active listings, including everything the scrape just found.
-FetchStep 'Phase 4: enrich images (active)' {
-  & $Shell -ExecutionPolicy Bypass -File (Join-Path $Root 'enrich_images.ps1') -ActiveOnly -MaxItems 2000 -DelayMs 400 -MaxMinutes $script:PhaseBudgetMin
-}
+  $orderMsg = "[info] enrichment order this run: " + (($ordered | ForEach-Object { Get-PhaseTag $_.Name }) -join ' -> ')
+  Add-Content -Path $Log -Value $orderMsg -Encoding UTF8
+  Write-Host $orderMsg -ForegroundColor Cyan
+
+  foreach ($p in $ordered) { FetchStep $p.Name $p.Cmd }
+
+  # Advance even when every phase was skipped, so a blocked run still hands the
+  # front slot to a different phase next time instead of retrying the same one.
+  Save-EnrichRotation ($rot + 1)
 }  # end $RunEnrichPhases
 
 # Phase 5: aradi.io parcel polygons (fetched server-side, embedded so the
@@ -417,7 +486,7 @@ Step 'Phase 8: commit + push' {
   } catch { Write-Host "lastRunAt stamp note: $($_.Exception.Message)" }
 
   try {
-    & git add auctions.js auctions.json summary.json images reports dashboard.html index.html enrich_images.ps1 enrich_reports.ps1 enrich_aradi.ps1 enrich_links.ps1 lib_io.ps1 test_lib_io.ps1 manual_locations.js manual_locations.json test_manual_locations.mjs build_summary.ps1 resize_images.ps1 compress_reports.py prune_reports.py test_prune_reports.py overnight_run.ps1 probe_report.ps1 2>&1 | Out-String | Write-Host
+    & git add auctions.js auctions.json summary.json images reports dashboard.html index.html enrich_images.ps1 enrich_reports.ps1 enrich_aradi.ps1 enrich_links.ps1 lib_io.ps1 test_lib_io.ps1 manual_locations.js manual_locations.json test_manual_locations.mjs test_enrich_rotation.ps1 build_summary.ps1 resize_images.ps1 compress_reports.py prune_reports.py test_prune_reports.py overnight_run.ps1 probe_report.ps1 2>&1 | Out-String | Write-Host
   } catch { Write-Host "git add note: $($_.Exception.Message)" }
   $status = (& git status --porcelain 2>$null) -join "`n"
   if (-not $status) { Write-Host "nothing to commit"; return }

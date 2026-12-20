@@ -11,3 +11,4 @@ info1.html
 *.tmp
 .hallmark/
 .claude/
+.enrich_rotation
