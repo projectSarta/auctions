@@ -46,6 +46,46 @@ foreach ($a in $data.auctions) {
   $active += $a
 }
 
+# ---- map coverage ----
+# A lot counts as mapped if aradi.io resolved its parcel, OR an operator read
+# the coordinates by hand off DLS into manual_locations.json -- the dashboard
+# renders both, so counting only the first under-reports real coverage.
+#
+# Union, never a sum: a lot can carry both at once. auctions.json stores id as
+# a number while the manual file keys it as a string, so every comparison goes
+# through [string].
+$ManualPath   = Join-Path $Root 'manual_locations.json'
+$manualLocIds = [System.Collections.Generic.HashSet[string]]::new()
+if (Test-Path $ManualPath) {
+  try {
+    $manualDoc = Get-Content $ManualPath -Raw -Encoding UTF8 | ConvertFrom-Json
+    if ($manualDoc.PSObject.Properties.Match('locations').Count) {
+      foreach ($prop in $manualDoc.locations.PSObject.Properties) {
+        $loc = $prop.Value
+        if ($null -ne $loc -and $null -ne $loc.lat -and $null -ne $loc.lng) {
+          [void]$manualLocIds.Add([string]$prop.Name)
+        }
+      }
+    }
+  } catch {
+    # A malformed manual file must not fail the whole summary: fall back to
+    # aradi.io-only coverage and say so, rather than publishing a silent zero.
+    Write-Host ('  manual_locations.json unreadable, counting aradi.io plots only: {0}' -f $_.Exception.Message) -ForegroundColor Yellow
+  }
+}
+
+$aradiMapCount  = 0
+$manualMapCount = 0
+$mapIds = [System.Collections.Generic.HashSet[string]]::new()
+foreach ($a in $active) {
+  $aid       = [string]$a.id
+  $hasAradi  = ($a.aradiPlot -and $a.aradiPlot.status -eq 'ok')
+  $hasManual = $manualLocIds.Contains($aid)
+  if ($hasAradi)  { $aradiMapCount++ }
+  if ($hasManual) { $manualMapCount++ }
+  if ($hasAradi -or $hasManual) { [void]$mapIds.Add($aid) }
+}
+
 $in24 = @(); $inWeek = @(); $reAnn = @()
 foreach ($a in $active) {
   $end = Try-Date $a.endDate
@@ -133,7 +173,7 @@ $doc = [ordered]@{
   endingInWeek  = [int]$inWeek.Count
   reAnnounced   = [int]$reAnn.Count
   withReport    = [int](@($active | Where-Object { $_.pdfPath }).Count)
-  withMap       = [int](@($active | Where-Object { $_.aradiPlot -and $_.aradiPlot.status -eq 'ok' }).Count)
+  withMap       = [int]$mapIds.Count
   categories    = $categories
   closingSoon   = $closingSoon
   bargains      = $bargains
@@ -144,8 +184,8 @@ $json = $doc | ConvertTo-Json -Depth 8
 
 $size = [math]::Round((Get-Item $OutPath).Length / 1KB, 1)
 Write-Host ("summary.json written ({0} KB)" -f $size) -ForegroundColor Green
-Write-Host ("  total={0} active={1} in24h={2} inWeek={3} reAnnounced={4} report={5} map={6}" -f `
-  $doc.totals.all, $doc.totals.active, $doc.endingIn24h, $doc.endingInWeek, $doc.reAnnounced, $doc.withReport, $doc.withMap)
+Write-Host ("  total={0} active={1} in24h={2} inWeek={3} reAnnounced={4} report={5} map={6} (aradi={7} manual={8})" -f `
+  $doc.totals.all, $doc.totals.active, $doc.endingIn24h, $doc.endingInWeek, $doc.reAnnounced, $doc.withReport, $doc.withMap, $aradiMapCount, $manualMapCount)
 
 # ---------------------------------------------------------------------------
 # Bake the headline figures into index.html.
