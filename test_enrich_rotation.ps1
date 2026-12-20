@@ -14,10 +14,16 @@ $Root = Split-Path -Parent $MyInvocation.MyCommand.Path
 $Src  = Join-Path $Root 'overnight_run.ps1'
 
 $pass = 0; $fail = 0
-function Check([string]$what, [bool]$ok, [string]$detail = '') {
-  if ($ok) { $script:pass++; Write-Host "  PASS  $what" -ForegroundColor Green }
-  else     { $script:fail++; Write-Host "  FAIL  $what $detail" -ForegroundColor Red }
+# $ok is [object] on purpose: -match over a multi-line result returns an ARRAY,
+# and a [bool] parameter throws on it - turning a failed assertion into a
+# silently SKIPPED one. Coerce, and assert the total count at the end.
+function Check([string]$what, [object]$ok, [string]$detail = '') {
+  $truth = [bool]($ok -is [array] ? $ok.Count -gt 0 : $ok)
+  if ($truth) { $script:pass++; Write-Host "  PASS  $what" -ForegroundColor Green }
+  else        { $script:fail++; Write-Host "  FAIL  $what $detail" -ForegroundColor Red }
 }
+
+$EXPECTED_CHECKS = 26
 
 # --- pull the real implementation out of the script ------------------------
 $src = Get-Content $Src -Raw
@@ -101,8 +107,73 @@ for ($r = 10; $r -lt 20; $r++) {
 }
 Check "consecutive runs hand the front slot to a different phase" $norepeat
 
+
+# ===========================================================================
+# 7. The inter-phase cooldown.
+#
+# Pausing is cheap but not free: it spends the run's remaining minutes, which
+# are the same minutes the phases BEHIND the leader need. These pin when the
+# pause is allowed to happen. Start-Sleep is stubbed, so the suite asserts the
+# decision rather than waiting for it.
+# ===========================================================================
+$loopM = [regex]::Match($src, '(?s)\$previousPhaseFetched = \$false.*?\$previousPhaseFetched = \(\$script:FetchPhasesRun\.Count -gt \$before\)\r?\n  \}')
+Check "extracted the enrichment phase loop" $loopM.Success
+$phaseLoop = $loopM.Value
+
+$script:sleeps = @()
+$script:ran    = @()
+function Start-Sleep { param([int]$Seconds) $script:sleeps += $Seconds }   # shadows the cmdlet
+function Get-PhaseTag([string]$name) { return $name }
+function Get-FetchBudgetMinutes { return $script:budget }
+
+# $FETCH_RESULT says, per phase, whether that phase actually reached MoJ.
+function FetchStep([string]$name, [scriptblock]$cmd) {
+  $script:ran += $name
+  if ($script:FETCH_RESULT[$name]) { $script:FetchPhasesRun += $name }
+}
+
+function Invoke-PhaseLoop([string[]]$order, [hashtable]$results, [int]$budget, [int]$cooldown, [bool]$blocked) {
+  $script:sleeps = @(); $script:ran = @()
+  $script:FetchPhasesRun = @()
+  $script:FETCH_RESULT = $results
+  $script:budget = $budget
+  $script:MojBlocked = $blocked
+  $EnrichCooldownSec = $cooldown
+  $ordered = $order | ForEach-Object { @{ Name = $_; Cmd = {} } }
+  Invoke-Expression $phaseLoop
+  return @{ Sleeps = $script:sleeps; Ran = $script:ran }
+}
+
+$ALL  = @('links','reports','images')
+$GOOD = @{ links = $true; reports = $true; images = $true }
+
+$r = Invoke-PhaseLoop $ALL $GOOD 120 90 $false
+Check "three fetching phases produce exactly 2 pauses, not 3" ($r.Sleeps.Count -eq 2) "sleeps: $($r.Sleeps -join ',')"
+Check "no pause before the FIRST phase (nothing to decay yet)" ($r.Ran.Count -eq 3 -and $r.Sleeps.Count -eq 2)
+Check "pause uses the configured length" (($r.Sleeps | Sort-Object -Unique) -join ',' -eq '90') "got: $($r.Sleeps -join ',')"
+
+$r = Invoke-PhaseLoop $ALL @{ links = $false; reports = $true; images = $true } 120 90 $false
+Check "a SKIPPED phase is not followed by a pause" ($r.Sleeps.Count -eq 1) "sleeps: $($r.Sleeps -join ',')"
+
+$r = Invoke-PhaseLoop $ALL @{ links = $false; reports = $false; images = $false } 120 90 $false
+Check "a run where nothing fetched never pauses" ($r.Sleeps.Count -eq 0) "sleeps: $($r.Sleeps -join ',')"
+
+$r = Invoke-PhaseLoop $ALL $GOOD 1 90 $false
+Check "a thin budget is not spent sleeping" ($r.Sleeps.Count -eq 0) "sleeps: $($r.Sleeps -join ',')"
+
+$r = Invoke-PhaseLoop $ALL $GOOD 120 0 $false
+Check "cooldown 0 disables the pause entirely" ($r.Sleeps.Count -eq 0) "sleeps: $($r.Sleeps -join ',')"
+
+$r = Invoke-PhaseLoop $ALL $GOOD 120 90 $true
+Check "no pause once MoJ is known to be blocking" ($r.Sleeps.Count -eq 0) "sleeps: $($r.Sleeps -join ',')"
+
 Remove-Item $EnrichRotationFile -Force -ErrorAction SilentlyContinue
 Remove-Item $Log -Force -ErrorAction SilentlyContinue
 Write-Host ""
-Write-Host ("RESULT: {0} passed, {1} failed" -f $pass, $fail) -ForegroundColor $(if ($fail) { 'Red' } else { 'Green' })
+$total = $pass + $fail
+if ($total -ne $EXPECTED_CHECKS) {
+  Write-Host ("RESULT: {0} passed, {1} failed - but {2} assertions ran, expected {3}. A check threw or was skipped; treat this run as FAILED." -f $pass, $fail, $total, $EXPECTED_CHECKS) -ForegroundColor Red
+  exit 1
+}
+Write-Host ("RESULT: {0} passed, {1} failed ({2} assertions)" -f $pass, $fail, $total) -ForegroundColor $(if ($fail) { 'Red' } else { 'Green' })
 if ($fail) { exit 1 }

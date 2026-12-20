@@ -23,7 +23,20 @@ param(
   # coverage fell 423 -> 140 while every run reported success. Separate runs
   # each start against a fresh tolerance budget.
   [ValidateSet('all','scrape','enrich')]
-  [string]$Mode = 'all'
+  [string]$Mode = 'all',
+
+  # Seconds to pause between enrichment phases that actually reached MoJ.
+  #
+  # 90 is not a number invented here: it is scrape.ps1's $CaptchaCooldownSec,
+  # which this project already uses as "how long MoJ needs before it serves us
+  # again" in both Wait-PastCaptcha and Reset-Session. Reusing it keeps one
+  # figure for one behaviour rather than adding a second, unrelated guess.
+  #
+  # It is a parameter so the workflow can tune it without touching the loop,
+  # and it SHOULD be tuned: 90s is the best-supported starting value, not a
+  # measured optimum for this particular use. Set 0 to disable the pause.
+  [ValidateRange(0, 600)]
+  [int]$EnrichCooldownSec = 90
 )
 
 # Which phases this mode owns. Local phases (5 onward) always run: they touch
@@ -371,7 +384,40 @@ if ($RunEnrichPhases) {
   Add-Content -Path $Log -Value $orderMsg -Encoding UTF8
   Write-Host $orderMsg -ForegroundColor Cyan
 
-  foreach ($p in $ordered) { FetchStep $p.Name $p.Cmd }
+  # Let MoJ settle between phases that actually fetched.
+  #
+  # The pattern this addresses, seen on every recent enrich run: a phase
+  # completes normally, and the very next phase's probe - same URL, same
+  # method, same IP, seconds later - comes back refused. That is the shape of
+  # a rate limit that has not decayed yet, not of a ban: a banned runner would
+  # fail the FIRST probe too. The phases behind the leader are arriving too
+  # soon rather than being unwelcome.
+  #
+  # Only after a phase that genuinely reached MoJ. There is nothing to decay
+  # after a phase that was skipped, and pausing then would burn budget that
+  # the phases behind it still need.
+  $previousPhaseFetched = $false
+  foreach ($p in $ordered) {
+    if ($previousPhaseFetched -and -not $script:MojBlocked -and $EnrichCooldownSec -gt 0) {
+      # Budget this thin means FetchStep is about to refuse the next phase
+      # anyway, so sleeping first would spend the run's last minutes on
+      # nothing. The no-run window itself is still enforced by FetchStep after
+      # the pause, so a long cooldown can never push a fetch into it.
+      $left = Get-FetchBudgetMinutes
+      if ($left -ge 2) {
+        $msg = "[cooldown] {0}s before {1} - letting MoJ's rate limit decay" -f $EnrichCooldownSec, (Get-PhaseTag $p.Name)
+        Add-Content -Path $Log -Value $msg -Encoding UTF8
+        Write-Host $msg -ForegroundColor DarkGray
+        Start-Sleep -Seconds $EnrichCooldownSec
+      } else {
+        Write-Host "[cooldown] skipped - too little budget left to spend on it" -ForegroundColor DarkGray
+      }
+    }
+
+    $before = $script:FetchPhasesRun.Count
+    FetchStep $p.Name $p.Cmd
+    $previousPhaseFetched = ($script:FetchPhasesRun.Count -gt $before)
+  }
 
   # Advance even when every phase was skipped, so a blocked run still hands the
   # front slot to a different phase next time instead of retrying the same one.
