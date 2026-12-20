@@ -417,18 +417,27 @@
       attributionControl: true,
       preferCanvas: true,
       renderer: _canvas,
-      // The map sits mid-page with the coverage line and the footer below it.
-      // With wheel zoom on, scrolling down the page stops dead the moment the
-      // pointer crosses the map and starts zooming instead — the reader is
-      // trapped. Off until they click into it, which is the one gesture that
-      // says they meant the map and not the page.
-      scrollWheelZoom: false
+      // The wheel zooms straight away, with no click to arm it first. Gating it
+      // behind a click protected the page scroll, but it cost the thing people
+      // reach for first on a map: a wheel that does nothing reads as broken,
+      // not as protected.
+      //
+      // The cost is real and is accepted here: with the pointer over the map,
+      // the wheel zooms instead of scrolling the page. The map is 64vh, so
+      // there is page above and below it to scroll with, and the view switch
+      // is right above it.
+      scrollWheelZoom: true,
+      // wheelPxPerZoomLevel is deliberately left at Leaflet's default. Damping
+      // it to 120 was tried and removed: country-to-street is nine levels, and
+      // at that rate it is a long grind. The real feel of a wheel cannot be
+      // measured through synthetic scroll events, so the default — what every
+      // other map has calibrated people's hands to — beats a number picked by
+      // guess.
       // Dragging stays ON everywhere, phones included. The same trap exists on
       // touch — the map is full width, so a one-finger swipe meant for the page
       // would pan the map and there is no edge to swipe on — but turning
       // dragging off is the wrong price to pay for it. The touch guard below
-      // solves it instead: the page keeps the swipe until one tap hands the map
-      // over, exactly as a click hands over the wheel on desktop.
+      // gives the page its swipe back until one tap hands the map over.
     });
     L.tileLayer(TILE_URL, { maxZoom: 19, attribution: TILE_ATTR }).addTo(_map);
     _shapeLayer  = L.layerGroup().addTo(_map);
@@ -436,11 +445,6 @@
 
     if (!_zoomBound) {
       _map.on('zoomend moveend', refreshShapes);
-      // Claim the wheel only once the reader has clicked into the map, and
-      // give it back the moment the pointer leaves. The +/- control and pinch
-      // zoom work throughout, so nothing is unreachable while it is off.
-      _map.on('click focus', function () { _map.scrollWheelZoom.enable(); });
-      _map.on('mouseout blur', function () { _map.scrollWheelZoom.disable(); });
       _zoomBound = true;
     }
 
