@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-20T10:38:05Z",
+  "generatedAt": "2026-12-20T11:12:51Z",
   "dataScrapedAt": "2026-12-20 06:37:07",
   "totals": {
     "all": 6957,
-    "active": 341
+    "active": 319
   },
-  "endingIn24h": 101,
-  "endingInWeek": 263,
-  "reAnnounced": 173,
-  "withReport": 178,
-  "withMap": 210,
+  "endingIn24h": 79,
+  "endingInWeek": 242,
+  "reAnnounced": 168,
+  "withReport": 169,
+  "withMap": 232,
   "categories": [
     {
       "name": "شركة / علامة تجارية",
@@ -28,93 +28,93 @@
     },
     {
       "name": "أُخرى",
-      "active": 23,
+      "active": 18,
       "total": 420
     },
     {
       "name": "مركبة",
-      "active": 53,
+      "active": 36,
       "total": 2633
     }
   ],
   "closingSoon": [
     {
-      "id": 55771,
-      "category": "مركبة",
-      "court": "تنفيذ عمان / قسم شمال عمان",
+      "id": 53240,
+      "category": "شركة / علامة تجارية",
+      "court": "تنفيذ الرصيفة",
       "place": "",
-      "endDate": "2026-12-20 14:00:00",
-      "estimatedValue": 3000.0,
+      "endDate": "2026-12-20 14:40:00",
+      "estimatedValue": 81974.0,
       "currentAmount": 0.0,
       "numBids": 0,
-      "serial": 1,
+      "serial": 3,
       "hasReport": false,
       "hasMap": false
     },
     {
-      "id": 55476,
-      "category": "أُخرى",
-      "court": "تنفيذ عمان / قسم شمال عمان",
+      "id": 51608,
+      "category": "شركة / علامة تجارية",
+      "court": "تنفيذ الرصيفة",
       "place": "",
-      "endDate": "2026-12-20 14:00:00",
-      "estimatedValue": 24810.0,
+      "endDate": "2026-12-20 14:50:00",
+      "estimatedValue": 32657.0,
       "currentAmount": 0.0,
       "numBids": 0,
+      "serial": 4,
+      "hasReport": false,
+      "hasMap": false
+    },
+    {
+      "id": 55414,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ الزرقاء",
+      "place": "الزرقاء · اراضي محافظة الزرقاء",
+      "endDate": "2026-12-20 15:00:00",
+      "estimatedValue": 111510.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 1,
+      "hasReport": true,
+      "hasMap": true
+    },
+    {
+      "id": 55393,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ الزرقاء",
+      "place": "الزرقاء · اراضي محافظة الزرقاء",
+      "endDate": "2026-12-20 15:00:00",
+      "estimatedValue": 204080.0,
+      "currentAmount": 102540.0,
+      "numBids": 1,
       "serial": 1,
       "hasReport": true,
       "hasMap": false
     },
     {
-      "id": 55790,
-      "category": "أُخرى",
-      "court": "تنفيذ عمان / قسم شمال عمان",
-      "place": "",
-      "endDate": "2026-12-20 14:00:00",
-      "estimatedValue": 1048315.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 1,
-      "hasReport": false,
-      "hasMap": false
-    },
-    {
-      "id": 55951,
-      "category": "مركبة",
-      "court": "تنفيذ عمان / قسم شمال عمان",
-      "place": "",
-      "endDate": "2026-12-20 14:00:00",
-      "estimatedValue": 6000.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 1,
-      "hasReport": false,
-      "hasMap": false
-    },
-    {
-      "id": 55559,
-      "category": "مركبة",
-      "court": "تنفيذ عمان / قسم شمال عمان",
-      "place": "",
-      "endDate": "2026-12-20 14:00:00",
-      "estimatedValue": 9200.0,
+      "id": 55398,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ الزرقاء",
+      "place": "مرحب · اراضي محافظة الزرقاء",
+      "endDate": "2026-12-20 15:00:00",
+      "estimatedValue": 334960.0,
       "currentAmount": 0.0,
       "numBids": 0,
       "serial": 1,
       "hasReport": true,
-      "hasMap": false
+      "hasMap": true
     },
     {
-      "id": 55890,
-      "category": "مركبة",
-      "court": "تنفيذ عمان / قسم شمال عمان",
-      "place": "",
-      "endDate": "2026-12-20 14:00:00",
-      "estimatedValue": 1700.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 1,
+      "id": 53445,
+      "category": "شقة/ مكتب",
+      "court": "تنفيذ الزرقاء",
+      "place": "الزرقاء · اراضي محافظة الزرقاء",
+      "endDate": "2026-12-20 15:00:00",
+      "estimatedValue": 19260.0,
+      "currentAmount": 13000.0,
+      "numBids": 1,
+      "serial": 3,
       "hasReport": false,
-      "hasMap": false
+      "hasMap": true
     }
   ],
   "bargains": [

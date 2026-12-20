@@ -1,8 +1,96 @@
 {
   "schema": 1,
   "note": "Parcel locations read by hand from maps.dls.gov.jo, for lots aradi.io cannot resolve (its 2019-12-25 dataset returns HTTP 500 for them). WGS84 decimal degrees. Entered via the dashboard's paste-back field, exported, and committed here.",
-  "updatedAt": "2026-12-20T10:27:33.025Z",
+  "updatedAt": "2026-12-20T11:12:43.843Z",
   "locations": {
+    "27782": {
+      "lat": 29.537194,
+      "lng": 35.003034,
+      "srs": "wgs84",
+      "raw": "dls key 063700600000183 · DLS 230.42 m2",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T11:12:43.843Z"
+    },
+    "27965": {
+      "lat": 32.008978,
+      "lng": 35.823915,
+      "srs": "wgs84",
+      "raw": "dls key 010901600000636 · DLS 2001.93 m2",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T11:12:43.843Z"
+    },
+    "37373": {
+      "lat": 31.886681,
+      "lng": 36.017528,
+      "srs": "wgs84",
+      "raw": "dls key 013700400001715 · DLS 2171.82 m2 · MoJ states 1093 m2 (registered vs computed differ)",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T11:12:43.843Z"
+    },
+    "43280": {
+      "lat": 32.059829,
+      "lng": 36.120853,
+      "srs": "wgs84",
+      "raw": "dls key 068400200000849 · DLS 936.12 m2",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T11:12:43.843Z"
+    },
+    "44586": {
+      "lat": 32.159129,
+      "lng": 36.29266,
+      "srs": "wgs84",
+      "raw": "dls key 043200700000383 · DLS 1298.39 m2 · MoJ states 2688 m2 (registered vs computed differ)",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T11:12:43.843Z"
+    },
+    "49409": {
+      "lat": 32.560323,
+      "lng": 35.871109,
+      "srs": "wgs84",
+      "raw": "dls key 017100600000452 · DLS 1088.6 m2",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T11:12:43.843Z"
+    },
+    "50087": {
+      "lat": 32.062177,
+      "lng": 36.124402,
+      "srs": "wgs84",
+      "raw": "dls key 068400200000889 · DLS 836.07 m2",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T11:12:43.843Z"
+    },
+    "52166": {
+      "lat": 29.530296,
+      "lng": 35.012192,
+      "srs": "wgs84",
+      "raw": "dls key 063701900000383 · DLS 953.51 m2",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T11:12:43.843Z"
+    },
+    "52705": {
+      "lat": 29.540478,
+      "lng": 35.019594,
+      "srs": "wgs84",
+      "raw": "dls key 063701900000034 · DLS 906.6 m2",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T11:12:43.843Z"
+    },
+    "52909": {
+      "lat": 29.529882,
+      "lng": 35.002594,
+      "srs": "wgs84",
+      "raw": "dls key 063700700000663 · DLS 9857.6 m2",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T11:12:43.843Z"
+    },
+    "52988": {
+      "lat": 32.186828,
+      "lng": 36.05778,
+      "srs": "wgs84",
+      "raw": "dls key 045600700000324 · DLS 3922.6 m2",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T11:12:43.843Z"
+    },
     "53194": {
       "lat": 32.034271,
       "lng": 36.088881,
@@ -10,6 +98,14 @@
       "raw": "dls key 034901300000182",
       "source": "dls-parcel-key",
       "addedAt": "2026-12-20T10:27:33.025Z"
+    },
+    "53390": {
+      "lat": 29.595748,
+      "lng": 35.059821,
+      "srs": "wgs84",
+      "raw": "dls key 063703100000213 · DLS 1000 m2",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T11:12:43.843Z"
     },
     "53624": {
       "lat": 29.591198,
@@ -19,6 +115,30 @@
       "source": "dls-parcel-key",
       "addedAt": "2026-12-20T10:27:33.025Z"
     },
+    "53677": {
+      "lat": 30.272044,
+      "lng": 35.452068,
+      "srs": "wgs84",
+      "raw": "dls key 066402400000055 · DLS 1005.69 m2",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T11:12:43.843Z"
+    },
+    "53678": {
+      "lat": 29.549379,
+      "lng": 34.996726,
+      "srs": "wgs84",
+      "raw": "dls key 063701600000028 · DLS 500 m2",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T11:12:43.843Z"
+    },
+    "53734": {
+      "lat": 32.330366,
+      "lng": 36.203998,
+      "srs": "wgs84",
+      "raw": "dls key 042300400000097 · DLS 605.32 m2",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T11:12:43.843Z"
+    },
     "53909": {
       "lat": 32.005111,
       "lng": 35.948505,
@@ -26,6 +146,30 @@
       "raw": "dls key 012900800004534",
       "source": "dls-parcel-key",
       "addedAt": "2026-12-20T10:27:33.025Z"
+    },
+    "54054": {
+      "lat": 29.533625,
+      "lng": 35.013358,
+      "srs": "wgs84",
+      "raw": "dls key 063701900000277 · DLS 1153.52 m2",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T11:12:43.843Z"
+    },
+    "54227": {
+      "lat": 29.826559,
+      "lng": 35.335692,
+      "srs": "wgs84",
+      "raw": "dls key 064401800000188 · DLS 15480.72 m2",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T11:12:43.843Z"
+    },
+    "54753": {
+      "lat": 29.550394,
+      "lng": 35.001489,
+      "srs": "wgs84",
+      "raw": "dls key 063701700000003 · DLS 255.48 m2",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T11:12:43.843Z"
     },
     "54755": {
       "lat": 32.534447,
@@ -42,6 +186,38 @@
       "raw": "dls key 013000400000113",
       "source": "dls-parcel-key",
       "addedAt": "2026-12-20T10:27:33.025Z"
+    },
+    "55354": {
+      "lat": 32.179292,
+      "lng": 36.309442,
+      "srs": "wgs84",
+      "raw": "dls key 043200500000734 · DLS 1131.29 m2 · MoJ states 1667.78 m2 (registered vs computed differ)",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T11:12:43.843Z"
+    },
+    "55483": {
+      "lat": 31.953765,
+      "lng": 35.898455,
+      "srs": "wgs84",
+      "raw": "dls key 000102200000503 · DLS 477.02 m2 · MoJ states 1073 m2 (registered vs computed differ)",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T11:12:43.843Z"
+    },
+    "55498": {
+      "lat": 32.601299,
+      "lng": 35.709703,
+      "srs": "wgs84",
+      "raw": "dls key 020501500000745 · DLS 553.42 m2",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T11:12:43.843Z"
+    },
+    "55618": {
+      "lat": 32.000733,
+      "lng": 35.985375,
+      "srs": "wgs84",
+      "raw": "dls key 012900300003700 · DLS 16980.59 m2",
+      "source": "dls-parcel-key",
+      "addedAt": "2026-12-20T11:12:43.843Z"
     }
   }
 }
