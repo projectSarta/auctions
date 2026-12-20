@@ -1,119 +1,119 @@
 {
-  "generatedAt": "2026-12-20T11:12:51Z",
-  "dataScrapedAt": "2026-12-20 06:37:07",
+  "generatedAt": "2026-12-20T19:12:43Z",
+  "dataScrapedAt": "2026-12-20 19:12:30",
   "totals": {
-    "all": 6957,
-    "active": 319
+    "all": 6982,
+    "active": 323
   },
-  "endingIn24h": 79,
-  "endingInWeek": 242,
-  "reAnnounced": 168,
-  "withReport": 169,
-  "withMap": 232,
+  "endingIn24h": 20,
+  "endingInWeek": 271,
+  "reAnnounced": 157,
+  "withReport": 150,
+  "withMap": 215,
   "categories": [
     {
       "name": "شركة / علامة تجارية",
-      "active": 4,
-      "total": 30
+      "active": 3,
+      "total": 31
     },
     {
       "name": "أرض/ مجمع",
       "active": 128,
-      "total": 2499
+      "total": 2504
     },
     {
       "name": "شقة/ مكتب",
-      "active": 133,
+      "active": 120,
       "total": 1375
     },
     {
       "name": "أُخرى",
-      "active": 18,
-      "total": 420
+      "active": 21,
+      "total": 424
     },
     {
       "name": "مركبة",
-      "active": 36,
-      "total": 2633
+      "active": 51,
+      "total": 2648
     }
   ],
   "closingSoon": [
     {
-      "id": 53240,
-      "category": "شركة / علامة تجارية",
-      "court": "تنفيذ الرصيفة",
+      "id": 56071,
+      "category": "مركبة",
+      "court": "تنفيذ عمان / قسم جنوب عمان",
       "place": "",
-      "endDate": "2026-12-20 14:40:00",
-      "estimatedValue": 81974.0,
+      "endDate": "2026-12-21 12:00:00",
+      "estimatedValue": 4200.0,
       "currentAmount": 0.0,
       "numBids": 0,
-      "serial": 3,
+      "serial": 1,
       "hasReport": false,
       "hasMap": false
     },
     {
-      "id": 51608,
-      "category": "شركة / علامة تجارية",
-      "court": "تنفيذ الرصيفة",
+      "id": 56069,
+      "category": "مركبة",
+      "court": "تنفيذ عمان / قسم جنوب عمان",
       "place": "",
-      "endDate": "2026-12-20 14:50:00",
-      "estimatedValue": 32657.0,
+      "endDate": "2026-12-21 12:30:00",
+      "estimatedValue": 4600.0,
       "currentAmount": 0.0,
       "numBids": 0,
-      "serial": 4,
+      "serial": 1,
       "hasReport": false,
       "hasMap": false
     },
     {
-      "id": 55414,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ الزرقاء",
-      "place": "الزرقاء · اراضي محافظة الزرقاء",
-      "endDate": "2026-12-20 15:00:00",
-      "estimatedValue": 111510.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
+      "id": 56130,
+      "category": "مركبة",
+      "court": "تنفيذ عمان / قسم جنوب عمان",
+      "place": "",
+      "endDate": "2026-12-21 13:00:00",
+      "estimatedValue": 7500.0,
+      "currentAmount": 3895.0,
+      "numBids": 4,
       "serial": 1,
-      "hasReport": true,
-      "hasMap": true
-    },
-    {
-      "id": 55393,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ الزرقاء",
-      "place": "الزرقاء · اراضي محافظة الزرقاء",
-      "endDate": "2026-12-20 15:00:00",
-      "estimatedValue": 204080.0,
-      "currentAmount": 102540.0,
-      "numBids": 1,
-      "serial": 1,
-      "hasReport": true,
+      "hasReport": false,
       "hasMap": false
     },
     {
-      "id": 55398,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ الزرقاء",
-      "place": "مرحب · اراضي محافظة الزرقاء",
-      "endDate": "2026-12-20 15:00:00",
-      "estimatedValue": 334960.0,
+      "id": 56128,
+      "category": "مركبة",
+      "court": "تنفيذ عمان / قسم جنوب عمان",
+      "place": "",
+      "endDate": "2026-12-21 13:30:00",
+      "estimatedValue": 2200.0,
       "currentAmount": 0.0,
       "numBids": 0,
       "serial": 1,
-      "hasReport": true,
-      "hasMap": true
+      "hasReport": false,
+      "hasMap": false
     },
     {
-      "id": 53445,
+      "id": 54903,
       "category": "شقة/ مكتب",
       "court": "تنفيذ الزرقاء",
       "place": "الزرقاء · اراضي محافظة الزرقاء",
-      "endDate": "2026-12-20 15:00:00",
-      "estimatedValue": 19260.0,
-      "currentAmount": 13000.0,
+      "endDate": "2026-12-21 15:00:00",
+      "estimatedValue": 32750.0,
+      "currentAmount": 24500.0,
       "numBids": 1,
-      "serial": 3,
-      "hasReport": false,
+      "serial": 1,
+      "hasReport": true,
+      "hasMap": true
+    },
+    {
+      "id": 54757,
+      "category": "شقة/ مكتب",
+      "court": "تنفيذ عمان / قسم غرب عمان",
+      "place": "وادي السير · اراضي غرب عمان",
+      "endDate": "2026-12-21 15:00:00",
+      "estimatedValue": 144000.0,
+      "currentAmount": 76000.0,
+      "numBids": 1,
+      "serial": 1,
+      "hasReport": true,
       "hasMap": true
     }
   ],
