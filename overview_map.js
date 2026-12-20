@@ -282,6 +282,27 @@
     };
 
     var rows = [];
+
+    // The parcel's own identity leads, because it answers the question a pin
+    // on a map actually raises: which parcel is this? Read from a.details, the
+    // same place countFor reads المحافظة, rather than the row aliases the
+    // dashboard adds — رقم القطعة has no alias, and one source beats two.
+    // Measured on the real file: all three are present on every one of the
+    // 1927 mapped lots (1900 from aradi.io, 27 hand-read from DLS), so these
+    // rows are not a sometimes-thing. The guards stand anyway: a lot with no
+    // land record would reach this only if it somehow gained a location.
+    var det = a.details || {};
+    if (det['\u0627\u0644\u0642\u0631\u064a\u0629']) {
+      rows.push(['\u0627\u0644\u0642\u0631\u064a\u0629', det['\u0627\u0644\u0642\u0631\u064a\u0629']]);
+    }
+    if (det['\u0627\u0644\u062d\u0648\u0636']) {
+      rows.push(['\u0627\u0644\u062d\u0648\u0636', det['\u0627\u0644\u062d\u0648\u0636']]);
+    }
+    if (det['\u0631\u0642\u0645 \u0627\u0644\u0642\u0637\u0639\u0629']) {
+      rows.push(['\u0631\u0642\u0645 \u0627\u0644\u0642\u0637\u0639\u0629',
+                 det['\u0631\u0642\u0645 \u0627\u0644\u0642\u0637\u0639\u0629']]);
+    }
+
     if (a.endDate)        rows.push(['\u0627\u0644\u0627\u0646\u062a\u0647\u0627\u0621', a.endDate]);
     if (a.startingAmount) rows.push(['\u0627\u0644\u0627\u0628\u062a\u062f\u0627\u0626\u064a', money(a.startingAmount)]);
     if (a.currentAmount)  rows.push(['\u0627\u0644\u0639\u0631\u0636 \u0627\u0644\u062d\u0627\u0644\u064a', money(a.currentAmount)]);
