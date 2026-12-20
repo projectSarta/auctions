@@ -464,6 +464,65 @@
   .qt.is-on, .qt.active { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
   .qt.is-on .num, .qt.active .num { color: var(--color-accent-ink); }
   .qt:disabled { opacity: .5; cursor: not-allowed; }
+
+  /* ── Table / map switch ───────────────────────────────────────────────────
+     Two readings of one filtered set, so one segmented control rather than two
+     loose buttons: the pair reads as a single choice with a side selected. */
+  .viewswitch {
+    display: inline-flex; border: 1px solid var(--color-border);
+    border-radius: var(--radius-control); overflow: hidden; background: var(--color-paper-2);
+  }
+  .vsw {
+    min-height: var(--control-h); padding: 0 var(--space-md);
+    border: 0; background: transparent; color: var(--color-ink-2);
+    font-size: var(--text-sm); cursor: pointer;
+    transition: background var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+  }
+  .vsw + .vsw { border-inline-start: 1px solid var(--color-border); }
+  .vsw:hover { background: var(--color-paper-3); }
+  .vsw:focus-visible { outline: 2px solid var(--color-focus); outline-offset: -2px; }
+  .vsw.is-on { background: var(--color-accent); color: var(--color-accent-ink); }
+
+  /* ── Map pane ─────────────────────────────────────────────────────────────
+     The map is the figure; everything around it is caption. Height is viewport
+     relative so the country fits on a laptop without scrolling, floored so a
+     short window still shows more than a strip of tiles. */
+  .map-pane { background: var(--color-paper-2); border: 1px solid var(--color-border); border-radius: var(--radius-card); overflow: hidden; }
+  .map-canvas { height: clamp(380px, 64vh, 760px); width: 100%; background: var(--color-paper-3); }
+  .map-foot {
+    display: flex; flex-wrap: wrap; align-items: baseline;
+    justify-content: space-between; gap: var(--space-xs);
+    padding: var(--space-sm) var(--space-md);
+    border-top: 1px solid var(--color-border);
+  }
+  .map-coverage { margin: 0; font-size: var(--text-sm); color: var(--color-ink-2); max-width: 74ch; }
+  .map-coverage .num { font-family: var(--serif); font-weight: 600; color: var(--color-ink); }
+  .map-legend { margin: 0; display: flex; flex-wrap: wrap; gap: var(--space-md); font-size: var(--text-sm); color: var(--color-muted); }
+  .map-key { display: inline-flex; align-items: center; gap: var(--space-2xs); }
+  .map-dot { width: 10px; height: 10px; border-radius: 999px; background: var(--color-accent); border: 1.25px solid var(--color-paper-2); box-shadow: 0 0 0 1px var(--color-border); }
+  .map-dot.is-urgent { background: var(--color-urgent); width: 13px; height: 13px; }
+
+  /* Leaflet ships its own type scale and a blue link colour; neither belongs
+     on this page. Restyle the popup rather than letting the plugin's defaults
+     through. */
+  .omap-pop { font-family: var(--font-body); font-size: var(--text-sm); color: var(--color-ink-2); }
+  .omap-pop-h { font-family: var(--serif); font-size: var(--text-title); font-weight: 600; color: var(--color-ink); line-height: 1.25; margin-bottom: var(--space-3xs); }
+  .omap-pop-m { color: var(--color-muted); margin-bottom: var(--space-xs); }
+  .omap-pop-dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-3xs) var(--space-xs); margin: 0 0 var(--space-xs); }
+  .omap-pop-dl dt { color: var(--color-muted); }
+  .omap-pop-dl dd { margin: 0; color: var(--color-ink); font-variant-numeric: tabular-nums; }
+  .omap-pop-src { color: var(--color-muted); font-size: var(--text-xs); margin-bottom: var(--space-xs); }
+  .omap-open {
+    width: 100%; min-height: var(--control-h); padding: 0 var(--space-sm);
+    border: 1px solid var(--color-accent); border-radius: var(--radius-control);
+    background: var(--color-accent); color: var(--color-accent-ink);
+    font-size: var(--text-sm); cursor: pointer;
+    transition: background var(--dur-micro) var(--ease-out);
+  }
+  .omap-open:hover { background: var(--color-accent-deep); border-color: var(--color-accent-deep); }
+  .omap-open:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+  .leaflet-popup-content-wrapper { border-radius: var(--radius-card); }
+  .leaflet-popup-content { margin: var(--space-sm) var(--space-md); }
 </style>
   <script type="application/ld+json">
   {
@@ -630,17 +689,38 @@
     </div>
   </div>
 
-  <!-- Results count -->
-  <div class="d-flex justify-content-between align-items-center mb-2 px-1">
+  <!-- Results count + view switch -->
+  <div class="d-flex justify-content-between align-items-center mb-2 px-1 gap-2 flex-wrap">
     <span class="text-muted small" id="resultCount"></span>
-    <a class="source-link text-decoration-none" id="sourceLink" target="_blank" rel="noopener">↗ المصدر الأصلي</a>
+    <div class="d-flex align-items-center gap-3">
+      <div class="viewswitch" role="group" aria-label="طريقة العرض">
+        <button type="button" class="vsw is-on" id="viewTableBtn" aria-pressed="true">جدول</button>
+        <button type="button" class="vsw" id="viewMapBtn" aria-pressed="false">خريطة</button>
+      </div>
+      <a class="source-link text-decoration-none" id="sourceLink" target="_blank" rel="noopener">↗ المصدر الأصلي</a>
+    </div>
   </div>
+
+  <!-- Map view. Same filtered rows as the table, plotted where a location is
+       known. The coverage line under it is not decoration: it states how many
+       of the filtered lots the map could NOT place, and why, so the map is
+       never mistaken for the whole market. -->
+  <section id="mapPane" class="map-pane" hidden aria-label="خريطة العقارات المعروضة">
+    <div id="overviewMap" class="map-canvas"></div>
+    <div class="map-foot">
+      <p class="map-coverage" id="mapCoverage">يجري تحضير الخريطة…</p>
+      <p class="map-legend">
+        <span class="map-key"><span class="map-dot"></span>مزاد على قطعة معلومة</span>
+        <span class="map-key"><span class="map-dot is-urgent"></span>ينتهي خلال 24 ساعة</span>
+      </p>
+    </div>
+  </section>
 
   <!-- Table -->
   <!-- bg-white/rounded/shadow-sm removed: Bootstrap's .rounded sets
        border-radius with !important, which overrode the card radius token.
        The .table-responsive rule in <style> now owns all three. -->
-  <div class="table-responsive">
+  <div class="table-responsive" id="tablePane">
     <table class="table table-hover dash mb-0" id="auctionTable">
       <thead>
         <tr>
@@ -741,6 +821,7 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="auctions.js"></script>
 <script src="manual_locations.js"></script>
+<script src="overview_map.js"></script>
 <script>
 (function () {
   'use strict';
@@ -1267,6 +1348,9 @@
     renderTable(rows);
     document.getElementById('resultCount').textContent = `عرض ${rows.length} من أصل ${auctions.length} مزاد`;
     window._currentRows = rows;
+    // The map reads the same rows. Only redraw it when it is the view on
+    // screen: building markers for a hidden pane is work nobody asked for.
+    if (isMapView()) renderMapView(rows, false);
     // Keep the header funnels in sync however the filter changed — column
     // popover, the filters card, a #cat= deep link, or the clear-all tile.
     refreshColIndicators();
@@ -1281,6 +1365,113 @@
       apply();
     });
   };
+
+  /* ==== Table / map switch ==================================================
+     Two readings of one filtered set. The map is built lazily: Leaflet, its
+     stylesheet and the tile layer cost nothing until someone asks for a map.
+
+     State lives on the buttons, not in a variable, so there is one answer to
+     "which view is showing" and the DOM is it.
+     ======================================================================== */
+  const VIEW_KEY = 'mojAuctions.view.v1';
+
+  function isMapView() {
+    const btn = document.getElementById('viewMapBtn');
+    return !!btn && btn.classList.contains('is-on');
+  }
+
+  /*
+    Says, in words, exactly what the map is and is not showing. Every lot the
+    map could not place is counted and given a reason — a map that quietly
+    drops two thirds of the results would read as "this is the whole market",
+    which it is not.
+  */
+  function mapCoverageText(c) {
+    if (!c.total) return 'لا توجد نتائج تطابق الفلاتر.';
+    const num = (n) => `<span class="num">${n}</span>`;
+    const rest = [];
+    if (c.noPlot)       rest.push(`${num(c.noPlot)} قطعتها غير موجودة في لقطة aradi.io لعام 2019`);
+    if (c.noCodes)      rest.push(`${num(c.noCodes)} لم تُطابَق رموز قطعتها في سجل الأراضي`);
+    if (c.notTried)     rest.push(`${num(c.notTried)} لم يجرِ البحث عن قطعتها بعد`);
+    if (c.noLandRecord) rest.push(`${num(c.noLandRecord)} بلا سجل أراضٍ (مركبات وما شابهها)`);
+    const listed = rest.join('، ');
+    // "الباقي" only reads right when something IS on the map. With nothing
+    // placed there is no remainder — the list is the whole result set.
+    if (!c.mapped) {
+      return `لا يُعرف موقع أي من النتائج الـ${num(c.total)}` + (listed ? `: ${listed}.` : '.');
+    }
+    return `على الخريطة ${num(c.mapped)} من أصل ${num(c.total)} نتيجة.` +
+           (listed ? ` الباقي: ${listed}.` : '');
+  }
+
+  // Guards against two renders racing: a slow manual_locations.json fetch
+  // must never paint its markers over a newer filter's.
+  let mapRenderSeq = 0;
+  // Re-frame only when the SET changed, not on every redraw. Sorting the same
+  // lots yields the same bounds, and yanking the view while someone reads a
+  // street is worse than leaving it where they put it.
+  let mapLastSig = null;
+
+  async function renderMapView(rows, force) {
+    const note = document.getElementById('mapCoverage');
+    if (!window.OverviewMap) {
+      if (note) note.textContent = 'تعذّر تحميل وحدة الخريطة (overview_map.js).';
+      return;
+    }
+    const seq = ++mapRenderSeq;
+    // Order-independent, so a re-sort of the same lots does not re-frame.
+    let sum = 0;
+    for (const r of rows) sum += Number(r.id) || 0;
+    const sig = rows.length + ':' + sum;
+    const fit = force === true || sig !== mapLastSig;
+
+    try {
+      const file = await loadManualFile();
+      const locs = window.ManualLoc ? window.ManualLoc.merge(file) : (file.locations || {});
+      if (seq !== mapRenderSeq) return;
+      const coverage = await window.OverviewMap.render(rows, locs, fit);
+      if (seq !== mapRenderSeq) return;
+      mapLastSig = sig;
+      if (note) note.innerHTML = mapCoverageText(coverage);
+    } catch (err) {
+      if (seq !== mapRenderSeq) return;
+      // Leaflet comes off a CDN; an offline or blocked load must say so rather
+      // than leave an empty grey box that looks like "no properties".
+      if (note) note.textContent = 'تعذّر عرض الخريطة: ' + ((err && err.message) || 'سبب غير معروف');
+    }
+  }
+
+  function setView(mode) {
+    const wantMap = mode === 'map';
+    const tBtn = document.getElementById('viewTableBtn');
+    const mBtn = document.getElementById('viewMapBtn');
+    if (!tBtn || !mBtn) return;
+    tBtn.classList.toggle('is-on', !wantMap);
+    mBtn.classList.toggle('is-on', wantMap);
+    tBtn.setAttribute('aria-pressed', String(!wantMap));
+    mBtn.setAttribute('aria-pressed', String(wantMap));
+    document.getElementById('tablePane').hidden = wantMap;
+    document.getElementById('mapPane').hidden = !wantMap;
+    try { localStorage.setItem(VIEW_KEY, wantMap ? 'map' : 'table'); } catch {}
+    if (wantMap) renderMapView(window._currentRows || [], true);
+  }
+
+  document.getElementById('viewTableBtn').addEventListener('click', () => setView('table'));
+  document.getElementById('viewMapBtn').addEventListener('click', () => setView('map'));
+
+  if (window.OverviewMap) {
+    window.OverviewMap.configure({
+      containerId: 'overviewMap',
+      loadLeaflet: loadLeafletAssets,
+      fmtAmount: fmtNum,
+      // A marker hands the lot straight to the modal the table already opens,
+      // so there is one detail view, not two that can drift apart.
+      onOpen: (id) => {
+        const a = auctionById.get(Number(id));
+        if (a) openAuctionModal(a);
+      }
+    });
+  }
 
   // ---- Render ----
   const renderTable = (rows) => {
@@ -2973,6 +3164,12 @@
   document.querySelector('th[data-sort="endDate"] .sort-ind').textContent = ' ▲';
   sortKey = 'endDate';
   apply();
+
+  // Restore the view last used. After apply(), so window._currentRows already
+  // holds the filtered set the map should draw.
+  try {
+    if (localStorage.getItem(VIEW_KEY) === 'map') setView('map');
+  } catch {}
 })();
 </script>
 </body>
