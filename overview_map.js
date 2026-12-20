@@ -71,6 +71,7 @@
   var _cfg = null;
   var _placed = [];       // [{ a, lat, lng, ring }] currently drawn
   var _zoomBound = false;
+  var _touchGuard = null;
 
   /* ---- geometry ---------------------------------------------------------- */
 
@@ -333,6 +334,62 @@
     }
   }
 
+  /* ---- touch guard -------------------------------------------------------- */
+
+  /*
+    A coarse pointer means a finger: the same finger scrolls the page and drags
+    the map, and the map is full width, so one of the two has to ask first.
+
+    L.Browser.mobile reads the user agent, which misses touch laptops and
+    desktop-mode tablets, where the trap is identical. The media query asks the
+    device what its pointer actually is, which is the question that matters;
+    the user-agent test stays as a fallback for anything that cannot answer.
+  */
+  function isCoarsePointer() {
+    try {
+      if (root.matchMedia && root.matchMedia('(pointer: coarse)').matches) return true;
+    } catch (err) { /* fall through to the user-agent test */ }
+    return !!(root.L && root.L.Browser && root.L.Browser.mobile);
+  }
+
+  /*
+    An invisible sheet over the map, armed whenever the map view opens.
+
+    `touch-action: pan-y` is what makes this work rather than merely block: the
+    BROWSER handles a vertical swipe over the sheet, so the page scrolls at
+    native speed and no JavaScript is involved. A tap is not a vertical swipe,
+    so it still arrives as a click, and that click retires the sheet and leaves
+    the map fully draggable, pinchable and clickable underneath.
+
+    Nothing is taken away permanently. The map is live after one tap, and the
+    sheet only comes back when the reader leaves the map view and returns.
+  */
+  function buildTouchGuard() {
+    if (_touchGuard || !isCoarsePointer()) return;
+    var g = document.createElement('div');
+    g.className = 'omap-guard';
+    g.setAttribute('role', 'button');
+    g.setAttribute('tabindex', '0');
+    g.setAttribute('aria-label', '\u062a\u0641\u0639\u064a\u0644 \u0627\u0644\u062e\u0631\u064a\u0637\u0629 \u0644\u0644\u062a\u062d\u0631\u064a\u0643');
+    g.innerHTML = '<span class="omap-guard-chip">' +
+      '\u0627\u0636\u063a\u0637 \u0644\u062a\u062d\u0631\u064a\u0643 \u0627\u0644\u062e\u0631\u064a\u0637\u0629' +
+      '</span>';
+    var release = function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      disarmTouchGuard();
+    };
+    g.addEventListener('click', release);
+    g.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') release(e);
+    });
+    _map.getContainer().appendChild(g);
+    _touchGuard = g;
+  }
+
+  function armTouchGuard()    { if (_touchGuard) _touchGuard.hidden = false; }
+  function disarmTouchGuard() { if (_touchGuard) _touchGuard.hidden = true; }
+
   /* ---- public ------------------------------------------------------------ */
 
   /*
@@ -365,14 +422,13 @@
       // pointer crosses the map and starts zooming instead — the reader is
       // trapped. Off until they click into it, which is the one gesture that
       // says they meant the map and not the page.
-      scrollWheelZoom: false,
-      // Same trap on a phone, where it is worse: the map is full width, so a
-      // one-finger swipe to scroll the page pans the map instead and there is
-      // no edge to swipe on. This is Leaflet's own documented answer. Pinch
-      // still zooms AND pans (touchZoom carries the centre), so nothing on the
-      // map is out of reach — only the one-finger drag is given back to the
-      // page, and the page needs it more.
-      dragging: !L.Browser.mobile
+      scrollWheelZoom: false
+      // Dragging stays ON everywhere, phones included. The same trap exists on
+      // touch — the map is full width, so a one-finger swipe meant for the page
+      // would pan the map and there is no edge to swipe on — but turning
+      // dragging off is the wrong price to pay for it. The touch guard below
+      // solves it instead: the page keeps the swipe until one tap hands the map
+      // over, exactly as a click hands over the wheel on desktop.
     });
     L.tileLayer(TILE_URL, { maxZoom: 19, attribution: TILE_ATTR }).addTo(_map);
     _shapeLayer  = L.layerGroup().addTo(_map);
@@ -399,6 +455,7 @@
       if (_cfg.onOpen) _cfg.onOpen(id);
     });
 
+    buildTouchGuard();
     return _map;
   }
 
@@ -414,6 +471,11 @@
   async function render(rows, manualLocs, fit) {
     await ensure();
     var L = root.L;
+
+    // `fit` is true only when the map view is being opened, which is exactly
+    // when the page should get its swipe back. A filter change mid-read passes
+    // false and leaves a map the reader already took over alone.
+    if (fit === true) armTouchGuard();
 
     _markerLayer.clearLayers();
     _shapeLayer.clearLayers();
