@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "note": "Parcel locations read by hand from maps.dls.gov.jo, for lots aradi.io cannot resolve (its 2019-12-25 dataset returns HTTP 500 for them). WGS84 decimal degrees. Entered via the dashboard's paste-back field, exported, and committed here.",
+  "updatedAt": "2026-12-20T00:00:00.000Z",
+  "locations": {}
+}

@@ -690,6 +690,25 @@
           <h6 class="mb-2">الموقع التقريبي</h6>
           <div id="detailMap" style="height:280px;border-radius:8px;overflow:hidden"></div>
           <div class="small text-muted mt-1" id="detailMapNote"></div>
+          <div id="manualLocBox" class="mt-2 p-2 border rounded" style="display:none;background:#fbfbfd">
+            <div class="small fw-semibold mb-1">إضافة الموقع يدوياً من دائرة الأراضي</div>
+            <div class="small text-muted mb-2">افتح القطعة على خريطة دائرة الأراضي، ثم انسخ الإحداثيات والصقها هنا (خط العرض ثم خط الطول، بالدرجات العشرية).</div>
+            <div class="input-group input-group-sm">
+              <input type="text" class="form-control" id="manualLocInput" dir="ltr"
+                     placeholder="32.032061, 35.865351" autocomplete="off">
+              <button class="btn btn-outline-primary" type="button" id="manualLocPreviewBtn">معاينة</button>
+            </div>
+            <div class="small mt-2" id="manualLocFeedback"></div>
+            <div class="mt-2 d-none" id="manualLocConfirmRow">
+              <button class="btn btn-success btn-sm" type="button" id="manualLocSaveBtn">تأكيد وحفظ</button>
+              <button class="btn btn-outline-secondary btn-sm" type="button" id="manualLocCancelBtn">إلغاء</button>
+            </div>
+          </div>
+          <div class="mt-2 small d-none" id="manualLocSavedRow">
+            <button class="btn btn-outline-danger btn-sm" type="button" id="manualLocDeleteBtn">حذف الموقع اليدوي</button>
+            <button class="btn btn-outline-dark btn-sm" type="button" id="manualLocExportBtn">⎓ تصدير الكل</button>
+            <span class="text-muted ms-2" id="manualLocCount"></span>
+          </div>
         </div>
         <hr>
         <h6 class="mb-2">الصور</h6>
@@ -721,6 +740,7 @@
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="auctions.js"></script>
+<script src="manual_locations.js"></script>
 <script>
 (function () {
   'use strict';
@@ -1808,6 +1828,213 @@
   }
   function clearMapLayer() { if (_leafletLayer) { try { _leafletLayer.remove(); } catch {} _leafletLayer = null; } }
 
+  /* ---- manual parcel locations (read by hand from DLS) -------------------
+     aradi.io cannot resolve every lot: its dataset is a 2019-12-25 snapshot
+     and its API returns HTTP 500 for parcels it does not hold. Those lots get
+     a paste-back field instead of a dead end. Coordinates from the DLS web GIS
+     are WGS84 decimal degrees (it queries with outSpatialReference wkid 4326),
+     so no reprojection is involved on this path.
+     ---------------------------------------------------------------------- */
+  let _manualFilePromise = null;
+  let _manualCurrentId = null;
+  let _manualPending = null;
+
+  function loadManualFile() {
+    if (_manualFilePromise) return _manualFilePromise;
+    const EMPTY = { schema: 1, locations: {} };
+    _manualFilePromise = fetch('manual_locations.json', { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : EMPTY; })
+      .catch(function () { return EMPTY; });
+    return _manualFilePromise;
+  }
+
+  async function manualLocFor(a) {
+    if (!window.ManualLoc) return null;
+    const file = await loadManualFile();
+    const merged = window.ManualLoc.merge(file);
+    return merged[String(a.id)] || null;
+  }
+
+  function manualGmapsUrl(lat, lng) {
+    return 'https://www.google.com/maps/place/' + lat + ',' + lng +
+           '/@' + lat + ',' + lng + ',18z/data=!3m1!1e3';
+  }
+
+  function manualEls() {
+    return {
+      box:     document.getElementById('manualLocBox'),
+      input:   document.getElementById('manualLocInput'),
+      fb:      document.getElementById('manualLocFeedback'),
+      confirm: document.getElementById('manualLocConfirmRow'),
+      saved:   document.getElementById('manualLocSavedRow'),
+      count:   document.getElementById('manualLocCount')
+    };
+  }
+
+  function manualHideAll() {
+    const e = manualEls();
+    if (e.box)     e.box.style.display = 'none';
+    if (e.saved)   e.saved.classList.add('d-none');
+    if (e.confirm) e.confirm.classList.add('d-none');
+    if (e.fb)      e.fb.innerHTML = '';
+    if (e.input)   e.input.value = '';
+    _manualPending = null;
+  }
+
+  /* Draw a stored manual location: marker, Google Maps link, delete/export row. */
+  async function renderManualLocation(a, loc, note, mapEl) {
+    try { await ensureMap(); } catch (err) {
+      note.textContent = '\u062a\u0645 \u062d\u0641\u0638 \u0627\u0644\u0645\u0648\u0642\u0639\u060c \u0644\u0643\u0646 \u062a\u0639\u0630\u0631 \u062a\u062d\u0645\u064a\u0644 \u0627\u0644\u062e\u0631\u064a\u0637\u0629.';
+      return;
+    }
+    clearMapLayer();
+    mapEl.style.display = '';
+    _leafletLayer = L.marker([loc.lat, loc.lng]).addTo(_leafletMap);
+    _leafletMap.setView([loc.lat, loc.lng], 17);
+    const g = manualGmapsUrl(loc.lat, loc.lng);
+    const when = (loc.addedAt || '').slice(0, 10);
+    note.innerHTML = '\u0645\u0648\u0642\u0639 \u0645\u064f\u062f\u062e\u0644 \u064a\u062f\u0648\u064a\u0627\u064b \u0645\u0646 \u062f\u0627\u0626\u0631\u0629 \u0627\u0644\u0623\u0631\u0627\u0636\u064a' +
+      (when ? ' (' + escapeHtml(when) + ')' : '') +
+      ' \u00b7 <a href="' + g + '" target="_blank" rel="noopener">Google Maps</a>';
+    const gb = document.getElementById('gmapsBtn');
+    if (gb) { gb.style.display = ''; gb.href = g; }
+    const e = manualEls();
+    if (e.box) e.box.style.display = 'none';
+    if (e.saved) {
+      e.saved.classList.remove('d-none');
+      if (e.count) e.count.textContent = '\u0645\u062d\u0641\u0648\u0638\u0629 \u0645\u062d\u0644\u064a\u0627\u064b: ' + window.ManualLoc.count();
+    }
+    setTimeout(function () { try { _leafletMap.invalidateSize(); } catch (err) {} }, 300);
+  }
+
+  /* Offer the paste-back field for a lot that has no resolvable geometry. */
+  function showManualEntry(a, note, mapEl) {
+    _manualCurrentId = a.id;
+    const e = manualEls();
+    mapEl.style.display = 'none';
+    clearMapLayer();
+    note.textContent = '\u062a\u0639\u0630\u0631 \u0645\u0637\u0627\u0628\u0642\u0629 \u062d\u062f\u0648\u062f \u0627\u0644\u0642\u0637\u0639\u0629 \u0639\u0628\u0631 aradi.io. \u0627\u0633\u062a\u062e\u062f\u0645 \u0632\u0631 \u062f\u0627\u0626\u0631\u0629 \u0627\u0644\u0623\u0631\u0627\u0636\u064a \u062b\u0645 \u0627\u0644\u0635\u0642 \u0627\u0644\u0625\u062d\u062f\u0627\u062b\u064a\u0627\u062a \u0623\u062f\u0646\u0627\u0647.';
+    if (e.box) e.box.style.display = '';
+    if (e.saved) e.saved.classList.add('d-none');
+    if (e.confirm) e.confirm.classList.add('d-none');
+    if (e.fb) e.fb.innerHTML = '';
+    if (e.input) e.input.value = '';
+    _manualPending = null;
+  }
+
+  const MANUAL_ERRORS = {
+    'need-two-numbers':  '\u0623\u062f\u062e\u0644 \u0631\u0642\u0645\u064a\u0646: \u062e\u0637 \u0627\u0644\u0639\u0631\u0636 \u062b\u0645 \u062e\u0637 \u0627\u0644\u0637\u0648\u0644.',
+    'too-many-numbers':  '\u0648\u064f\u062c\u062f \u0623\u0643\u062b\u0631 \u0645\u0646 \u0631\u0642\u0645\u064a\u0646 \u2014 \u0627\u0644\u0635\u0642 \u0632\u0648\u062c \u0625\u062d\u062f\u0627\u062b\u064a\u0627\u062a \u0648\u0627\u062d\u062f \u0641\u0642\u0637.',
+    'outside-jordan':    '\u0647\u0630\u0647 \u0627\u0644\u0646\u0642\u0637\u0629 \u062e\u0627\u0631\u062c \u062d\u062f\u0648\u062f \u0627\u0644\u0623\u0631\u062f\u0646 \u2014 \u0644\u0645 \u064a\u062a\u0645 \u0627\u0644\u062d\u0641\u0638.'
+  };
+
+  /* Preview before saving: nothing is stored until the pin has been seen. */
+  async function manualPreview() {
+    const e = manualEls();
+    if (!e.input || !window.ManualLoc) return;
+    const raw = e.input.value || '';
+    const res = window.ManualLoc.parseCoordInput(raw);
+
+    if (!res.ok) {
+      _manualPending = null;
+      if (e.confirm) e.confirm.classList.add('d-none');
+      let msg;
+      if (res.mode === 'grid') {
+        msg = '\u064a\u0628\u062f\u0648 \u0623\u0646 \u0647\u0630\u0647 \u0625\u062d\u062f\u0627\u062b\u064a\u0627\u062a \u0634\u0628\u0643\u064a\u0629 (\u0644\u064a\u0633\u062a \u062f\u0631\u062c\u0627\u062a). \u0627\u0633\u062a\u062e\u062f\u0645 \u0627\u0644\u0625\u062d\u062f\u0627\u062b\u064a\u0627\u062a \u0628\u0627\u0644\u062f\u0631\u062c\u0627\u062a \u0627\u0644\u0639\u0634\u0631\u064a\u0629 (WGS84).';
+      } else {
+        msg = MANUAL_ERRORS[res.error] || '\u062a\u0639\u0630\u0631 \u0642\u0631\u0627\u0621\u0629 \u0627\u0644\u0625\u062d\u062f\u0627\u062b\u064a\u0627\u062a.';
+      }
+      e.fb.innerHTML = '<span class="text-danger">' + escapeHtml(msg) + '</span>';
+      return;
+    }
+
+    _manualPending = { lat: res.lat, lng: res.lng, raw: raw, srs: 'wgs84' };
+    const mapEl = document.getElementById('detailMap');
+    try {
+      await ensureMap();
+      clearMapLayer();
+      mapEl.style.display = '';
+      _leafletLayer = L.marker([res.lat, res.lng]).addTo(_leafletMap);
+      _leafletMap.setView([res.lat, res.lng], 17);
+      setTimeout(function () { try { _leafletMap.invalidateSize(); } catch (err) {} }, 200);
+    } catch (err) { /* map is optional for confirming the numbers */ }
+
+    const g = manualGmapsUrl(res.lat, res.lng);
+    e.fb.innerHTML =
+      '<span class="text-success">\u062a\u062d\u0642\u0642 \u0645\u0646 \u0627\u0644\u0645\u0648\u0642\u0639 \u0639\u0644\u0649 \u0627\u0644\u062e\u0631\u064a\u0637\u0629 \u0642\u0628\u0644 \u0627\u0644\u062d\u0641\u0638.</span>' +
+      (res.swapped ? ' <span class="text-warning">(\u062a\u0645 \u062a\u0628\u062f\u064a\u0644 \u0627\u0644\u062a\u0631\u062a\u064a\u0628 \u0625\u0644\u0649 \u0639\u0631\u0636\u060c \u0637\u0648\u0644)</span>' : '') +
+      '<br><span dir="ltr">' + res.lat.toFixed(6) + ', ' + res.lng.toFixed(6) + '</span>' +
+      ' \u00b7 <a href="' + g + '" target="_blank" rel="noopener">Google Maps</a>';
+    if (e.confirm) e.confirm.classList.remove('d-none');
+  }
+
+  function manualBindOnce() {
+    const prev = document.getElementById('manualLocPreviewBtn');
+    const save = document.getElementById('manualLocSaveBtn');
+    const cancel = document.getElementById('manualLocCancelBtn');
+    const del = document.getElementById('manualLocDeleteBtn');
+    const exp = document.getElementById('manualLocExportBtn');
+    const input = document.getElementById('manualLocInput');
+    if (!prev || prev.dataset.bound === '1') return;
+    prev.dataset.bound = '1';
+
+    prev.addEventListener('click', function () { manualPreview(); });
+    if (input) input.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Enter') { ev.preventDefault(); manualPreview(); }
+    });
+
+    if (save) save.addEventListener('click', function () {
+      if (!_manualPending || _manualCurrentId === null) return;
+      const okSaved = window.ManualLoc.save(_manualCurrentId, _manualPending);
+      const e = manualEls();
+      if (!okSaved) {
+        e.fb.innerHTML = '<span class="text-danger">\u062a\u0639\u0630\u0631 \u0627\u0644\u062d\u0641\u0638.</span>';
+        return;
+      }
+      const a = (window.AUCTION_DATA.auctions || []).find(function (x) {
+        return String(x.id) === String(_manualCurrentId);
+      });
+      manualHideAll();
+      if (a) showMapForAuction(a);
+    });
+
+    if (cancel) cancel.addEventListener('click', function () {
+      _manualPending = null;
+      const e = manualEls();
+      if (e.confirm) e.confirm.classList.add('d-none');
+      if (e.fb) e.fb.innerHTML = '';
+      if (e.input) e.input.value = '';
+      clearMapLayer();
+      const mapEl = document.getElementById('detailMap');
+      if (mapEl) mapEl.style.display = 'none';
+    });
+
+    if (del) del.addEventListener('click', function () {
+      if (_manualCurrentId === null) return;
+      window.ManualLoc.remove(_manualCurrentId);
+      const a = (window.AUCTION_DATA.auctions || []).find(function (x) {
+        return String(x.id) === String(_manualCurrentId);
+      });
+      manualHideAll();
+      if (a) showMapForAuction(a);
+    });
+
+    if (exp) exp.addEventListener('click', async function () {
+      const file = await loadManualFile();
+      const payload = window.ManualLoc.exportPayload(file);
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'manual_locations.json';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+    });
+  }
+
+
   async function showMapForAuction(a) {
     const wrap = document.getElementById('detailMapWrap');
     const note = document.getElementById('detailMapNote');
@@ -1836,6 +2063,14 @@
     mapEl.style.display = 'none';
     note.textContent = 'جاري مطابقة القطعة عبر aradi.io...';
     clearMapLayer();
+    manualBindOnce();
+    manualHideAll();
+    _manualCurrentId = a.id;
+
+    // A hand-entered location is authoritative: a human read it off DLS,
+    // which holds current data, while aradi's snapshot stops at 2019.
+    const savedLoc = await manualLocFor(a);
+    if (savedLoc) { await renderManualLocation(a, savedLoc, note, mapEl); return; }
 
     try {
       // Prefer pre-fetched polygon (enrich_aradi.ps1 baked it into auctions.json).
@@ -1846,7 +2081,7 @@
         codes = { village: a.aradiPlot.village, block: a.aradiPlot.block, plot: a.aradiPlot.plot };
         plot  = { geometry: a.aradiPlot.geometry, properties: a.aradiPlot.properties || {} };
       } else if (a.aradiPlot && (a.aradiPlot.status === 'no-plot' || a.aradiPlot.status === 'no-codes')) {
-        note.textContent = 'تعذر مطابقة حدود القطعة عبر aradi.io. استخدم زر دائرة الأراضي للتحقق اليدوي.';
+        showManualEntry(a, note, mapEl);
         return;
       } else {
         // No pre-fetched value yet — try live (will fail on CORS from most origins
@@ -1856,7 +2091,7 @@
         plot  = codes ? await fetchAradiPlot(codes) : null;
       }
       if (!codes || !plot) {
-        note.textContent = 'تعذر مطابقة حدود القطعة عبر aradi.io. استخدم زر دائرة الأراضي للتحقق اليدوي.';
+        showManualEntry(a, note, mapEl);
         return;
       }
 
@@ -1870,7 +2105,17 @@
 
       mapEl.style.display = '';
       const props = plot.properties || {};
-      _leafletLayer = L.geoJSON(plot, {
+      // GeoJSON requires an explicit type on a Feature. The embedded aradiPlot
+      // path builds { geometry, properties } without one, so L.geoJSON threw
+      // "Invalid GeoJSON object." for every lot that HAD geometry, and the
+      // catch below reported it as an aradi.io fetch failure. Normalise here
+      // so both the embedded and the live-fetch paths render.
+      const plotFeature = {
+        type: 'Feature',
+        geometry: plot.geometry,
+        properties: plot.properties || {}
+      };
+      _leafletLayer = L.geoJSON(plotFeature, {
         style: { color:'#B73E3E', weight:3, fillColor:'#C9A961', fillOpacity:0.28 }
       }).addTo(_leafletMap);
       _leafletLayer.bindPopup(
