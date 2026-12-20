@@ -2129,6 +2129,10 @@
          </div>`
       ).openPopup();
       const b = _leafletLayer.getBounds();
+      // The container was display:none until a moment ago, so Leaflet still
+      // holds a 0x0 viewport; fitting against that yields a world view.
+      // Size it first, then fit.
+      try { _leafletMap.invalidateSize(); } catch (e) {}
       _leafletMap.fitBounds(b.pad(0.5));
       const c = b.getCenter();
       const gmapExact = `https://www.google.com/maps/place/${c.lat},${c.lng}/@${c.lat},${c.lng},19z/data=!3m1!1e3`;
@@ -2139,7 +2143,7 @@
         gmapsBtn.style.display = '';
         gmapsBtn.href = gmapExact;
       }
-      setTimeout(() => { try { _leafletMap.invalidateSize(); } catch {} }, 300);
+      setTimeout(() => { try { _leafletMap.invalidateSize(); _leafletMap.fitBounds(b.pad(0.5)); } catch {} }, 300);
       return;
     } catch (err) {
       note.textContent = 'تعذر جلب حدود القطعة من aradi.io الآن. استخدم زر دائرة الأراضي للتحقق اليدوي.';
@@ -2180,6 +2184,10 @@
            </div>`
         ).openPopup();
         const b = _leafletLayer.getBounds();
+        // The container was display:none until a moment ago, so Leaflet still
+        // holds a 0x0 viewport; fitting against that yields a world view.
+        // Size it first, then fit.
+        try { _leafletMap.invalidateSize(); } catch (e) {}
         _leafletMap.fitBounds(b.pad(0.5));
         const c = b.getCenter();
         const gmapExact = `https://www.google.com/maps/place/${c.lat},${c.lng}/@${c.lat},${c.lng},19z/data=!3m1!1e3`;
@@ -2187,7 +2195,7 @@
           `<a href="${gmapExact}" target="_blank" rel="noopener">Google Maps (satellite)</a>`;
         // Update the footer Google Maps button too so it lands on the exact parcel
         try { document.getElementById('gmapsBtn').href = gmapExact; } catch {}
-        setTimeout(() => { try { _leafletMap.invalidateSize(); } catch {} }, 300);
+        setTimeout(() => { try { _leafletMap.invalidateSize(); _leafletMap.fitBounds(b.pad(0.5)); } catch {} }, 300);
         return;
       }
     } catch (err) { /* fall through to geocode */ }
