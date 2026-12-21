@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-20T19:34:10Z",
-  "dataScrapedAt": "2026-12-20 19:13:09",
+  "generatedAt": "2026-12-21T00:14:35Z",
+  "dataScrapedAt": "2026-12-21 00:14:25",
   "totals": {
     "all": 6982,
-    "active": 323
+    "active": 332
   },
   "endingIn24h": 20,
-  "endingInWeek": 271,
-  "reAnnounced": 157,
-  "withReport": 150,
-  "withMap": 215,
+  "endingInWeek": 279,
+  "reAnnounced": 159,
+  "withReport": 157,
+  "withMap": 222,
   "categories": [
     {
       "name": "شركة / علامة تجارية",
@@ -18,12 +18,12 @@
     },
     {
       "name": "أرض/ مجمع",
-      "active": 128,
+      "active": 135,
       "total": 2504
     },
     {
       "name": "شقة/ مكتب",
-      "active": 120,
+      "active": 122,
       "total": 1375
     },
     {
@@ -91,28 +91,28 @@
       "hasMap": false
     },
     {
-      "id": 54903,
-      "category": "شقة/ مكتب",
-      "court": "تنفيذ الزرقاء",
-      "place": "الزرقاء · اراضي محافظة الزرقاء",
+      "id": 54764,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ مادبا",
+      "place": "مادبا · اراضي مادبا",
       "endDate": "2026-12-21 15:00:00",
-      "estimatedValue": 32750.0,
-      "currentAmount": 24500.0,
+      "estimatedValue": 62225.0,
+      "currentAmount": 31113.0,
       "numBids": 1,
-      "serial": 1,
+      "serial": 2,
       "hasReport": true,
       "hasMap": true
     },
     {
-      "id": 54757,
-      "category": "شقة/ مكتب",
-      "court": "تنفيذ عمان / قسم غرب عمان",
-      "place": "وادي السير · اراضي غرب عمان",
+      "id": 53753,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ الكورة",
+      "place": "جديتا · اراضي دير ابي سعيد",
       "endDate": "2026-12-21 15:00:00",
-      "estimatedValue": 144000.0,
-      "currentAmount": 76000.0,
+      "estimatedValue": 91046.0,
+      "currentAmount": 45525.0,
       "numBids": 1,
-      "serial": 1,
+      "serial": 3,
       "hasReport": true,
       "hasMap": true
     }
