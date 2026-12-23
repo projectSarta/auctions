@@ -144372,7 +144372,8 @@ window.AUCTION_DATA = {
           "village_name": "البارحه"
         }
       },
-      "image": "images/46950.jpg"
+      "image": "images/46950.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4TgNZTCZNXSJHRqKIGnKSRoYAhT4rNE9B3slvFIgUGB4"
     },
     {
       "id": 46954,
@@ -959244,7 +959245,8 @@ window.AUCTION_DATA = {
           "village_id": 355,
           "village_name": "البتراوي"
         }
-      }
+      },
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPr4cHI7mm2OUBS4sieGa7lQguxr_B6BQaA_Q9nvrwoFyc"
     },
     {
       "id": 54533,
@@ -1229228,5 +1229230,5 @@ window.AUCTION_DATA = {
       "image": "images/56234.jpg"
     }
   ],
-  "lastRunAt": "2026-12-23 01:07:42"
+  "lastRunAt": "2026-12-23 01:41:04"
 };
