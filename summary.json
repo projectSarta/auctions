@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T01:49:27Z",
-  "dataScrapedAt": "2026-12-24 01:14:54",
+  "generatedAt": "2026-12-24T20:37:26Z",
+  "dataScrapedAt": "2026-12-24 20:37:16",
   "totals": {
-    "all": 7047,
-    "active": 329
+    "all": 7049,
+    "active": 325
   },
-  "endingIn24h": 17,
-  "endingInWeek": 283,
-  "reAnnounced": 151,
-  "withReport": 163,
-  "withMap": 203,
+  "endingIn24h": 5,
+  "endingInWeek": 282,
+  "reAnnounced": 150,
+  "withReport": 151,
+  "withMap": 201,
   "categories": [
     {
       "name": "شركة / علامة تجارية",
@@ -18,12 +18,12 @@
     },
     {
       "name": "أرض/ مجمع",
-      "active": 122,
-      "total": 2507
+      "active": 121,
+      "total": 2509
     },
     {
       "name": "شقة/ مكتب",
-      "active": 123,
+      "active": 120,
       "total": 1388
     },
     {
@@ -39,82 +39,82 @@
   ],
   "closingSoon": [
     {
-      "id": 53626,
-      "category": "شقة/ مكتب",
-      "court": "تنفيذ العقبة",
-      "place": "العقبة · اراضي العقبه",
-      "endDate": "2026-12-24 15:00:00",
-      "estimatedValue": 62720.0,
-      "currentAmount": 31360.0,
-      "numBids": 1,
-      "serial": 3,
-      "hasReport": true,
-      "hasMap": false
-    },
-    {
-      "id": 51039,
+      "id": 50992,
       "category": "أرض/ مجمع",
-      "court": "تنفيذ ذيبان",
-      "place": "ام شجيره الشرقيه · اراضي ذيبان",
-      "endDate": "2026-12-24 15:00:00",
-      "estimatedValue": 249.0,
-      "currentAmount": 125.0,
+      "court": "تنفيذ بني كنانة",
+      "place": "حريما · اراضي بني كنانة",
+      "endDate": "2026-12-25 15:00:00",
+      "estimatedValue": 112800.0,
+      "currentAmount": 56400.0,
       "numBids": 1,
-      "serial": 3,
-      "hasReport": true,
-      "hasMap": true
-    },
-    {
-      "id": 51041,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ ذيبان",
-      "place": "ام شجيره الشرقيه · اراضي ذيبان",
-      "endDate": "2026-12-24 15:00:00",
-      "estimatedValue": 24317.0,
-      "currentAmount": 12200.0,
-      "numBids": 1,
-      "serial": 3,
-      "hasReport": true,
-      "hasMap": true
-    },
-    {
-      "id": 53523,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ الطفيلة",
-      "place": "الطفيلة · اراضي الطفيله",
-      "endDate": "2026-12-24 15:00:00",
-      "estimatedValue": 40960.0,
-      "currentAmount": 20480.0,
-      "numBids": 1,
-      "serial": 3,
-      "hasReport": true,
-      "hasMap": true
-    },
-    {
-      "id": 55808,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ الكرك",
-      "place": "ادر · اراضي الكرك",
-      "endDate": "2026-12-24 15:00:00",
-      "estimatedValue": 78119.0,
-      "currentAmount": 39059.625,
-      "numBids": 1,
-      "serial": 1,
+      "serial": 4,
       "hasReport": false,
       "hasMap": true
     },
     {
-      "id": 53627,
-      "category": "شقة/ مكتب",
-      "court": "تنفيذ العقبة",
-      "place": "العقبة · اراضي العقبه",
-      "endDate": "2026-12-24 15:00:00",
-      "estimatedValue": 60800.0,
-      "currentAmount": 30400.0,
+      "id": 54938,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ البادية الشمالية",
+      "place": "رحبة راكاد · اراضي البادية الشمالية",
+      "endDate": "2026-12-25 15:00:00",
+      "estimatedValue": 451708.0,
+      "currentAmount": 230000.0,
+      "numBids": 1,
+      "serial": 2,
+      "hasReport": false,
+      "hasMap": true
+    },
+    {
+      "id": 50494,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ الرمثا",
+      "place": "الرمثا · اراضي الرمثا",
+      "endDate": "2026-12-25 15:00:00",
+      "estimatedValue": 1682.0,
+      "currentAmount": 850.0,
       "numBids": 1,
       "serial": 3,
+      "hasReport": false,
+      "hasMap": true
+    },
+    {
+      "id": 55490,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ ذيبان",
+      "place": "ذيبان · اراضي ذيبان",
+      "endDate": "2026-12-25 15:00:00",
+      "estimatedValue": 64110.0,
+      "currentAmount": 32055.0,
+      "numBids": 1,
+      "serial": 1,
+      "hasReport": true,
+      "hasMap": true
+    },
+    {
+      "id": 55681,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ الكرك",
+      "place": "الدامخي · اراضي الكرك",
+      "endDate": "2026-12-25 15:00:00",
+      "estimatedValue": 9622.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 1,
       "hasReport": true,
       "hasMap": false
+    },
+    {
+      "id": 55791,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ الرمثا",
+      "place": "الرمثا · اراضي الرمثا",
+      "endDate": "2026-12-26 15:00:00",
+      "estimatedValue": 101679.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 1,
+      "hasReport": false,
+      "hasMap": true
     }
   ],
   "bargains": [
@@ -158,6 +158,19 @@
       "hasMap": false
     },
     {
+      "id": 44839,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ ناعور",
+      "place": "ناعور · اراضي ناعور",
+      "endDate": "2026-12-29 15:00:00",
+      "estimatedValue": 189100.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 11,
+      "hasReport": true,
+      "hasMap": true
+    },
+    {
       "id": 49197,
       "category": "مركبة",
       "court": "تنفيذ الرصيفة",
@@ -182,19 +195,6 @@
       "serial": 9,
       "hasReport": false,
       "hasMap": true
-    },
-    {
-      "id": 50115,
-      "category": "مركبة",
-      "court": "تنفيذ الرصيفة",
-      "place": "",
-      "endDate": "2026-12-27 14:40:00",
-      "estimatedValue": 250.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 9,
-      "hasReport": false,
-      "hasMap": false
     }
   ]
 }
