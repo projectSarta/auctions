@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T20:37:26Z",
-  "dataScrapedAt": "2026-12-24 20:37:16",
+  "generatedAt": "2026-12-24T20:54:55Z",
+  "dataScrapedAt": "2026-12-24 20:37:52",
   "totals": {
     "all": 7049,
     "active": 325
@@ -8,7 +8,7 @@
   "endingIn24h": 5,
   "endingInWeek": 282,
   "reAnnounced": 150,
-  "withReport": 151,
+  "withReport": 181,
   "withMap": 201,
   "categories": [
     {
