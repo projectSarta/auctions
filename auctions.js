@@ -303005,7 +303005,8 @@ window.AUCTION_DATA = {
         "village": 631,
         "block": 13,
         "plot": 715
-      }
+      },
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa49Nn6zMaz3VZN8zli_jc7-JjSSf77ct0XD1WEQZZ1LoU"
     },
     {
       "id": 50423,
@@ -1239480,7 +1239481,6 @@ window.AUCTION_DATA = {
       "newspaperIssue": "7992",
       "publishedAt": "30/11/2026",
       "endDate": "2026-12-30 15:00:00",
-      "image": "",
       "notes": "حصص المحكوم عليه البالغة (حصة واحدة) من أصل حصتين في قطعة الارض رقم 100 حوض 13 كوكش الشرقي من اراضي السلط والبالغ مساحتها 4062 متر والمملوكة على الشيوع وهي خالية من الابنية والانشاءات وتحتوي شجار بلوط وسلسال حجري تم تقدير قيمة حصة المحكوم عليه بمبلغ 114690 دينار كما ورد في تقرير الخبرة .",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=56042",
       "details": {
@@ -1241460,8 +1241460,10 @@ window.AUCTION_DATA = {
           "village_id": 392,
           "village_name": "السلط"
         }
-      }
+      },
+      "image": "images/56042.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4YDsN9qGy3JYrS67Ls3HhwBnlCQyQUZTKbs72ljj2HKE"
     }
   ],
-  "lastRunAt": "2026-12-25 20:34:13"
+  "lastRunAt": "2026-12-25 20:53:33"
 };
