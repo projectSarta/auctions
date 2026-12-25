@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-25T01:41:46Z",
-  "dataScrapedAt": "2026-12-25 01:12:25",
+  "generatedAt": "2026-12-25T20:33:34Z",
+  "dataScrapedAt": "2026-12-25 20:33:23",
   "totals": {
-    "all": 7049,
-    "active": 325
+    "all": 7050,
+    "active": 331
   },
-  "endingIn24h": 5,
-  "endingInWeek": 282,
-  "reAnnounced": 150,
-  "withReport": 181,
-  "withMap": 201,
+  "endingIn24h": 8,
+  "endingInWeek": 289,
+  "reAnnounced": 151,
+  "withReport": 187,
+  "withMap": 204,
   "categories": [
     {
       "name": "شركة / علامة تجارية",
@@ -18,8 +18,8 @@
     },
     {
       "name": "أرض/ مجمع",
-      "active": 121,
-      "total": 2509
+      "active": 127,
+      "total": 2510
     },
     {
       "name": "شقة/ مكتب",
@@ -39,69 +39,43 @@
   ],
   "closingSoon": [
     {
-      "id": 50992,
+      "id": 51193,
       "category": "أرض/ مجمع",
-      "court": "تنفيذ بني كنانة",
-      "place": "حريما · اراضي بني كنانة",
-      "endDate": "2026-12-25 15:00:00",
-      "estimatedValue": 112800.0,
-      "currentAmount": 56400.0,
+      "court": "تنفيذ مادبا",
+      "place": "الفيصلية · اراضي مادبا",
+      "endDate": "2026-12-26 15:00:00",
+      "estimatedValue": 5586.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 4,
+      "hasReport": true,
+      "hasMap": true
+    },
+    {
+      "id": 55702,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ البادية الشمالية",
+      "place": "صبحا · اراضي البادية الشمالية",
+      "endDate": "2026-12-26 15:00:00",
+      "estimatedValue": 2884.0,
+      "currentAmount": 1445.0,
+      "numBids": 1,
+      "serial": 1,
+      "hasReport": true,
+      "hasMap": true
+    },
+    {
+      "id": 52822,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ مادبا",
+      "place": "مادبا · اراضي مادبا",
+      "endDate": "2026-12-26 15:00:00",
+      "estimatedValue": 67499.0,
+      "currentAmount": 33750.0,
       "numBids": 1,
       "serial": 4,
       "hasReport": false,
       "hasMap": true
-    },
-    {
-      "id": 54938,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ البادية الشمالية",
-      "place": "رحبة راكاد · اراضي البادية الشمالية",
-      "endDate": "2026-12-25 15:00:00",
-      "estimatedValue": 451708.0,
-      "currentAmount": 230000.0,
-      "numBids": 1,
-      "serial": 2,
-      "hasReport": false,
-      "hasMap": true
-    },
-    {
-      "id": 50494,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ الرمثا",
-      "place": "الرمثا · اراضي الرمثا",
-      "endDate": "2026-12-25 15:00:00",
-      "estimatedValue": 1682.0,
-      "currentAmount": 850.0,
-      "numBids": 1,
-      "serial": 3,
-      "hasReport": false,
-      "hasMap": true
-    },
-    {
-      "id": 55490,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ ذيبان",
-      "place": "ذيبان · اراضي ذيبان",
-      "endDate": "2026-12-25 15:00:00",
-      "estimatedValue": 64110.0,
-      "currentAmount": 32055.0,
-      "numBids": 1,
-      "serial": 1,
-      "hasReport": true,
-      "hasMap": true
-    },
-    {
-      "id": 55681,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ الكرك",
-      "place": "الدامخي · اراضي الكرك",
-      "endDate": "2026-12-25 15:00:00",
-      "estimatedValue": 9622.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 1,
-      "hasReport": true,
-      "hasMap": false
     },
     {
       "id": 55791,
@@ -110,6 +84,32 @@
       "place": "الرمثا · اراضي الرمثا",
       "endDate": "2026-12-26 15:00:00",
       "estimatedValue": 101679.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 1,
+      "hasReport": false,
+      "hasMap": true
+    },
+    {
+      "id": 55827,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ مادبا",
+      "place": "الفيصلية · اراضي مادبا",
+      "endDate": "2026-12-26 15:00:00",
+      "estimatedValue": 392000.0,
+      "currentAmount": 333000.0,
+      "numBids": 1,
+      "serial": 1,
+      "hasReport": false,
+      "hasMap": true
+    },
+    {
+      "id": 55792,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ الرمثا",
+      "place": "الرمثا · اراضي الرمثا",
+      "endDate": "2026-12-26 15:00:00",
+      "estimatedValue": 107102.0,
       "currentAmount": 0.0,
       "numBids": 0,
       "serial": 1,
