@@ -914637,7 +914637,8 @@
           "village_id": 130,
           "village_name": "القويسمه"
         }
-      }
+      },
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrNm1soYTqYrRxycWWVA4PkH_hACTAF1Sqmivc06eP3hY"
     },
     {
       "id": 54088,
@@ -1101216,7 +1101217,8 @@
           "village_id": 376,
           "village_name": "مزرعة قصرالحلابات"
         }
-      }
+      },
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4_QETgPEtdvC1tYLrhQUKDRY_GAWu3--J3-KfNXrUEss"
     },
     {
       "id": 55337,
@@ -1241465,5 +1241467,5 @@
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4YDsN9qGy3JYrS67Ls3HhwBnlCQyQUZTKbs72ljj2HKE"
     }
   ],
-  "lastRunAt": "2026-12-26 00:59:08"
+  "lastRunAt": "2026-12-26 01:35:47"
 }
