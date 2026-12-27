@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T00:27:57Z",
-  "dataScrapedAt": "2026-12-27 00:27:48",
+  "generatedAt": "2026-12-27T01:08:10Z",
+  "dataScrapedAt": "2026-12-27 00:28:30",
   "totals": {
     "all": 7050,
     "active": 333
@@ -8,7 +8,7 @@
   "endingIn24h": 132,
   "endingInWeek": 291,
   "reAnnounced": 158,
-  "withReport": 189,
+  "withReport": 218,
   "withMap": 205,
   "categories": [
     {
@@ -48,7 +48,7 @@
       "currentAmount": 0.0,
       "numBids": 0,
       "serial": 1,
-      "hasReport": false,
+      "hasReport": true,
       "hasMap": false
     },
     {
@@ -87,7 +87,7 @@
       "currentAmount": 0.0,
       "numBids": 0,
       "serial": 1,
-      "hasReport": false,
+      "hasReport": true,
       "hasMap": false
     },
     {
