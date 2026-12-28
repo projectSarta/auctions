@@ -241422,7 +241422,6 @@
       "newspaperIssue": "20330",
       "publishedAt": "22/10/2026",
       "endDate": "2027-01-03 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=49527",
       "details": {
@@ -241654,7 +241653,8 @@
           "village_id": 131,
           "village_name": "ابو علندا"
         }
-      }
+      },
+      "image": "images/49527.jpg"
     },
     {
       "id": 49531,
@@ -379190,7 +379190,8 @@
         "block": 29,
         "plot": 23
       },
-      "announcementSerial": 5
+      "announcementSerial": 5,
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4h31FHNZztE-iZeRvBIbeshvQfGIcpu64OsuSh00GCWw"
     },
     {
       "id": 51048,
@@ -379501,7 +379502,8 @@
           "village_name": "الطفيلة"
         }
       },
-      "announcementSerial": 4
+      "announcementSerial": 4,
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4q329YCvww7z6bhps8lBFysVGVKJydk0JDABkQgCLHfM"
     },
     {
       "id": 51049,
@@ -379977,7 +379979,8 @@
           "village_name": "الطفيلة"
         }
       },
-      "announcementSerial": 4
+      "announcementSerial": 4,
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4FQwhH9k20JkHudIl6AFV-BxgVLBfHVy4e91EjIFv1fI"
     },
     {
       "id": 51051,
@@ -839491,7 +839494,6 @@
       "newspaperIssue": "20287",
       "publishedAt": "09/09/2026",
       "endDate": "2026-12-30 15:00:00",
-      "image": "",
       "notes": "المزاد على حصه من اصل حصتين",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53611",
       "details": {
@@ -839526,7 +839528,8 @@
       },
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4pqsnj8667Xu259JcP2rRGfdOPOITg3jB0E1hfoODJiI",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4CI6CgYOgBQphLBvYay3-NrltsTSz-Dzn17Sm8uTLNUQ",
-      "pdfPath": "reports/53611.pdf"
+      "pdfPath": "reports/53611.pdf",
+      "image": "images/53611.jpg"
     },
     {
       "id": 53612,
@@ -839549,7 +839552,6 @@
       "newspaperIssue": "20287",
       "publishedAt": "09/09/2026",
       "endDate": "2026-12-30 15:00:00",
-      "image": "",
       "notes": "المزاد على حصه من حصتين",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53612",
       "details": {
@@ -839584,7 +839586,8 @@
         "plot": 493
       },
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5psL6AbUBocaIDSHy1jYPfMndTrDv87gd8CYuBiFRUWg",
-      "pdfPath": "reports/53612.pdf"
+      "pdfPath": "reports/53612.pdf",
+      "image": "images/53612.jpg"
     },
     {
       "id": 53613,
@@ -847351,7 +847354,6 @@
       "newspaperIssue": "21207",
       "publishedAt": "08/09/2026",
       "endDate": "2027-01-10 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=53675",
       "details": {
@@ -847387,7 +847389,8 @@
         "village": 637,
         "block": 18,
         "plot": 607
-      }
+      },
+      "image": "images/53675.jpg"
     },
     {
       "id": 53676,
@@ -850581,7 +850584,8 @@
           "village_name": "البحاث"
         }
       },
-      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4fE7NmXUMXxDoeoG4JhOd85sYa7-3xD20EVoupgYYvSQ"
+      "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4fE7NmXUMXxDoeoG4JhOd85sYa7-3xD20EVoupgYYvSQ",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4WRBFK7-oENHShqOcwnd_jtRldA-YgT3GRy_G8eSuQ-A"
     },
     {
       "id": 53691,
@@ -864961,7 +864965,6 @@
       "newspaperIssue": "20288",
       "publishedAt": "10/09/2026",
       "endDate": "2027-01-03 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=53727",
       "details": {
@@ -865071,7 +865074,8 @@
         }
       },
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5-CpprlQgdCKPkmhCj9moqtciQqETOIC64unbfLM3VLQ",
-      "pdfPath": "reports/53727.pdf"
+      "pdfPath": "reports/53727.pdf",
+      "image": "images/53727.jpg"
     },
     {
       "id": 53728,
@@ -893367,7 +893371,6 @@
       "newspaperIssue": "20298",
       "publishedAt": "20/09/2026",
       "endDate": "2027-01-10 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=53918",
       "details": {
@@ -893405,7 +893408,8 @@
         "plot": 129
       },
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5ufLdLmdYE-QoN9xmELpfXQRHg8LzQTLr9u4jyD3Ckkg",
-      "pdfPath": "reports/53918.pdf"
+      "pdfPath": "reports/53918.pdf",
+      "image": "images/53918.jpg"
     },
     {
       "id": 53919,
@@ -896346,7 +896350,6 @@
       "newspaperIssue": "20294",
       "publishedAt": "16/09/2026",
       "endDate": "2027-01-06 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=53938",
       "details": {
@@ -896506,7 +896509,8 @@
         }
       },
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7mdl8z0mmz2qvkjhUUUZDQAh9znDCHN7obyenTCswXgg",
-      "pdfPath": "reports/53938.pdf"
+      "pdfPath": "reports/53938.pdf",
+      "image": "images/53938.jpg"
     },
     {
       "id": 53939,
@@ -905354,7 +905358,6 @@
       "newspaperIssue": "20298",
       "publishedAt": "20/09/2026",
       "endDate": "2027-01-10 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=53984",
       "details": {
@@ -905392,7 +905395,8 @@
         "plot": 237
       },
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4eaHuYXXeXGAMPvzz5uTUy13DBW-w0knr-MqLQuOAqvw",
-      "pdfPath": "reports/53984.pdf"
+      "pdfPath": "reports/53984.pdf",
+      "image": "images/53984.jpg"
     },
     {
       "id": 53985,
@@ -907246,7 +907250,6 @@
       "newspaperIssue": "20998",
       "publishedAt": "20/09/2026",
       "endDate": "2027-01-10 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=54023",
       "details": {
@@ -907283,7 +907286,8 @@
         "plot": 237
       },
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7kpWRpe3ChR_rZyTWcXE87t3Nl1qpKphN-xhloc58WBQ",
-      "pdfPath": "reports/54023.pdf"
+      "pdfPath": "reports/54023.pdf",
+      "image": "images/54023.jpg"
     },
     {
       "id": 54024,
@@ -910331,7 +910335,6 @@
       "newspaperIssue": "21226",
       "publishedAt": "27/09/2026",
       "endDate": "2027-01-07 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=54037",
       "details": {
@@ -910499,7 +910502,8 @@
         }
       },
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da75L_6k_f5OMfZPe3xo3B1GNAdL5Z9ZEm6i7vpajpbaSg",
-      "pdfPath": "reports/54037.pdf"
+      "pdfPath": "reports/54037.pdf",
+      "image": "images/54037.jpg"
     },
     {
       "id": 54038,
@@ -910783,7 +910787,6 @@
       "newspaperIssue": "21226",
       "publishedAt": "27/09/2026",
       "endDate": "2027-01-06 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=54043",
       "details": {
@@ -910915,7 +910918,8 @@
         }
       },
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5KjD14ucbFhNihvtk7SSd6ck9wbon4nLjuHSBm0S54-w",
-      "pdfPath": "reports/54043.pdf"
+      "pdfPath": "reports/54043.pdf",
+      "image": "images/54043.jpg"
     },
     {
       "id": 54044,
@@ -916888,7 +916892,6 @@
       "newspaperIssue": "20302",
       "publishedAt": "24/09/2026",
       "endDate": "2026-12-31 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=54093",
       "details": {
@@ -916922,7 +916925,9 @@
         "plot": 257
       },
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da45wdfUM_UQ2CjFHOLKhfd9CNbOg1z1g_Eyz1SCYckh2A",
-      "pdfPath": "reports/54093.pdf"
+      "pdfPath": "reports/54093.pdf",
+      "image": "images/54093.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4t7kiSbVK5BxVTWsU-w6ss-u-vs_FOEfrf4-yGI4URMQ"
     },
     {
       "id": 54094,
@@ -918473,7 +918478,6 @@
       "newspaperIssue": "20302",
       "publishedAt": "24/09/2026",
       "endDate": "2027-01-05 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=54108",
       "details": {
@@ -920451,7 +920455,8 @@
         }
       },
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4IB2QJPQju2Kf1P59oVl2q9blLwuHyy74oUol-UNpL7Q",
-      "pdfPath": "reports/54108.pdf"
+      "pdfPath": "reports/54108.pdf",
+      "image": "images/54108.jpg"
     },
     {
       "id": 54109,
@@ -929951,7 +929956,6 @@
       "newspaperIssue": "7925",
       "publishedAt": "04/10/2026",
       "endDate": "2027-01-05 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=54193",
       "details": {
@@ -930063,7 +930067,8 @@
         }
       },
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4TrxznyZH6cwdnwbBaqu2hZODDMtQy8IucIR69aN6oJA",
-      "pdfPath": "reports/54193.pdf"
+      "pdfPath": "reports/54193.pdf",
+      "image": "images/54193.jpg"
     },
     {
       "id": 54194,
@@ -938290,7 +938295,6 @@
       "newspaperIssue": "20308",
       "publishedAt": "30/09/2026",
       "endDate": "2027-01-07 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=54282",
       "details": {
@@ -938438,7 +938442,8 @@
         }
       },
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4wz6rWL9lZ43pX9PGX5C9zh5q-ka4Ucjr8Ml0F3U6pfA",
-      "pdfPath": "reports/54282.pdf"
+      "pdfPath": "reports/54282.pdf",
+      "image": "images/54282.jpg"
     },
     {
       "id": 54283,
@@ -942926,7 +942931,8 @@
         }
       },
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da76q08oFlzqwd4TBYYkoH4oF6Hp9EGEO8GdWc3c4s1GUw",
-      "image": "images/54349.jpg"
+      "image": "images/54349.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4UU6c_HnOGEJNJVmI1wBWEvZSmhmcgQFMYdvU7KePUJY"
     },
     {
       "id": 54350,
@@ -952118,7 +952124,6 @@
       "newspaperIssue": "7932",
       "publishedAt": "11/10/2026",
       "endDate": "2027-01-10 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=54434",
       "details": {
@@ -952156,7 +952161,8 @@
         "plot": 376
       },
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6TgPxlGlO0f16t1YiPiQ5Gao-x4B_Zy8q2X6ZkVSh7DQ",
-      "pdfPath": "reports/54434.pdf"
+      "pdfPath": "reports/54434.pdf",
+      "image": "images/54434.jpg"
     },
     {
       "id": 54435,
@@ -974693,7 +974699,6 @@
       "newspaperIssue": "20320",
       "publishedAt": "12/10/2026",
       "endDate": "2027-01-10 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=54565",
       "details": {
@@ -974984,7 +974989,8 @@
         }
       },
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6IR3nUkTQ2c2cxvXAcBDj1cOrD2NVDm96UNN7excPCAg",
-      "pdfPath": "reports/54565.pdf"
+      "pdfPath": "reports/54565.pdf",
+      "image": "images/54565.jpg"
     },
     {
       "id": 54566,
@@ -982777,7 +982783,6 @@
       "newspaperIssue": "7940",
       "publishedAt": "19/10/2026",
       "endDate": "2027-01-05 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=54603",
       "details": {
@@ -982815,7 +982820,8 @@
       },
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrKLO73BaARkn95NhK41VwdkSOb0QnOq2JmQHyeqShGB0",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da4Hh8j4Y8MfTT-5igeqVz5nVjt3KjhFgpIgY9f6caGKbQ",
-      "pdfPath": "reports/54603.pdf"
+      "pdfPath": "reports/54603.pdf",
+      "image": "images/54603.jpg"
     },
     {
       "id": 54604,
@@ -993320,7 +993326,6 @@
       "newspaperIssue": "7946",
       "publishedAt": "25/10/2026",
       "endDate": "2027-01-06 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=54690",
       "details": {
@@ -996090,7 +996095,8 @@
       },
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPr7gq0RMDvuW1YZfZkEYf99uAM-XT3YKjcX0hUr9W9RWc",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7Ki55jyb48amQ-AxCNoApOGwqZnVOd3gHFU_7jlyOFQQ",
-      "pdfPath": "reports/54690.pdf"
+      "pdfPath": "reports/54690.pdf",
+      "image": "images/54690.jpg"
     },
     {
       "id": 54691,
@@ -996113,7 +996119,6 @@
       "newspaperIssue": "7946",
       "publishedAt": "25/10/2026",
       "endDate": "2027-01-06 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=54691",
       "details": {
@@ -998883,7 +998888,8 @@
       },
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyGdCaQFJ19xZ6srYqyyXTL52Bxk_wGemphVu4hKI6iPrybueTSI2C5xb0TKzyjYKPVPhJaxP76s2JQMuWdMvobw",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7s5tM8ZN_0zxoGehDQ0G5POxz7lFZoW8eAUkevIvvT_Q",
-      "pdfPath": "reports/54691.pdf"
+      "pdfPath": "reports/54691.pdf",
+      "image": "images/54691.jpg"
     },
     {
       "id": 54692,
@@ -1020830,7 +1020836,6 @@
       "newspaperIssue": "20337",
       "publishedAt": "29/10/2026",
       "endDate": "2027-01-06 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=54848",
       "details": {
@@ -1021203,7 +1021208,8 @@
         }
       },
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5jsN1QLeLHCE4ZCYSSbFqGoHr1fC1H2z1irUhhkwZC0w",
-      "pdfPath": "reports/54848.pdf"
+      "pdfPath": "reports/54848.pdf",
+      "image": "images/54848.jpg"
     },
     {
       "id": 54849,
@@ -1023604,7 +1023610,6 @@
       "newspaperIssue": "21255",
       "publishedAt": "26/10/2026",
       "endDate": "2027-01-01 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=54871",
       "details": {
@@ -1023636,7 +1023641,9 @@
         "village": 261,
         "block": 49,
         "plot": 617
-      }
+      },
+      "image": "images/54871.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa45VyT9bRRJ_30bWd6wVj_q7G5Do7iW2jkTA8s7Roo8HI"
     },
     {
       "id": 54872,
@@ -1029497,7 +1029504,6 @@
       "newspaperIssue": "7955",
       "publishedAt": "03/11/2026",
       "endDate": "2026-12-31 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=54915",
       "details": {
@@ -1029531,7 +1029537,9 @@
         "plot": 740
       },
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7yFd9VKT4ucUF7hZvZ3c2AHIfH6AfoADhaHmr0TEoDjA",
-      "pdfPath": "reports/54915.pdf"
+      "pdfPath": "reports/54915.pdf",
+      "image": "images/54915.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa48-UthIlde4IvOInwfiDgwEujO03cDAhxiAuGH4PSuiE"
     },
     {
       "id": 54916,
@@ -1029721,7 +1029729,6 @@
       "newspaperIssue": "7955",
       "publishedAt": "03/11/2026",
       "endDate": "2026-12-31 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=54917",
       "details": {
@@ -1029755,7 +1029762,9 @@
         "plot": 739
       },
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da7mJyeTG62QUl_W5jMAdqeEJXJf9hDzPxphxAzqjoj7eA",
-      "pdfPath": "reports/54917.pdf"
+      "pdfPath": "reports/54917.pdf",
+      "image": "images/54917.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4HoWz6Ttq92fc2pVm_I5elxa9gdnO5_6zIVV0wSSt9K4"
     },
     {
       "id": 54918,
@@ -1072623,7 +1072632,6 @@
       "newspaperIssue": "21257",
       "publishedAt": "28/10/2026",
       "endDate": "2027-01-10 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=55287",
       "details": {
@@ -1072740,7 +1072748,8 @@
         }
       },
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da6vZnvfQCho06Tmvf0MS4klpPoqfih8bVtAK9zttslP2w",
-      "pdfPath": "reports/55287.pdf"
+      "pdfPath": "reports/55287.pdf",
+      "image": "images/55287.png"
     },
     {
       "id": 55429,
@@ -1074918,7 +1074927,6 @@
       "newspaperIssue": "20357",
       "publishedAt": "18/11/2026",
       "endDate": "2026-12-29 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vqXVLgjb3LY8SnFTK2wpaxkiXhEisonx_z_E16L3I26At60rx5Zia5Hjh8rsNDsu05vlj_v_JwN7CVz9XmLAnSY&auction=47680",
       "details": {
@@ -1074940,7 +1074948,8 @@
       "firstSeenAt": "2026-11-25T23:23:16Z",
       "lastSeenInListingAt": "2026-12-28T00:20:01Z",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5cgMsUskdVK-CUpIuql7wMOPJbaK2AKEmy48ZhcFdx8g",
-      "pdfPath": "reports/47680.pdf"
+      "pdfPath": "reports/47680.pdf",
+      "image": "images/47680.jpg"
     },
     {
       "id": 55370,
@@ -1179765,7 +1179774,6 @@
       "newspaperIssue": "7954",
       "publishedAt": "02/11/2026",
       "endDate": "2027-01-03 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=54913",
       "details": {
@@ -1179863,7 +1179871,9 @@
           "village_id": 376,
           "village_name": "مزرعة قصرالحلابات"
         }
-      }
+      },
+      "image": "images/54913.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa46xILtCt3efgeRybo0t3sv8zUgvdcXlNqMdxGcUIt0BA"
     },
     {
       "id": 55283,
@@ -1213569,7 +1213579,6 @@
       "newspaperIssue": "20285",
       "publishedAt": "07/09/2026",
       "endDate": "2027-01-05 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=55466",
       "details": {
@@ -1213678,7 +1213687,8 @@
           "village_id": 125,
           "village_name": "موبص"
         }
-      }
+      },
+      "image": "images/55466.png"
     },
     {
       "id": 55359,
@@ -1215209,7 +1215219,6 @@
       "newspaperIssue": "7962",
       "publishedAt": "10/11/2026",
       "endDate": "2026-12-30 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=47563",
       "details": {
@@ -1215332,7 +1215341,8 @@
       },
       "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa49IwyJlAhRun7PeIjlv4iV64KlteIDpbrUWmXgAOGFEc",
       "reportUrl": "https://auctions.moj.gov.jo/Forms/Auctions/frmDownloadReports.aspx?token=RDtprbLeC5_c9LWZuxDhhH9bMTPrwBH2oA0Fhfh6da5D8NZmq9DT-zHpano1D5E0BP5tFehaUsDpbOcj5OcQgQ",
-      "pdfPath": "reports/47563.pdf"
+      "pdfPath": "reports/47563.pdf",
+      "image": "images/47563.jpg"
     },
     {
       "id": 55765,
@@ -1245277,7 +1245287,6 @@
       "newspaperIssue": "20371",
       "publishedAt": "02/12/2026",
       "endDate": "2027-01-01 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=55778",
       "details": {
@@ -1245629,7 +1245638,9 @@
           "village_id": 81,
           "village_name": "خربة الهلالية"
         }
-      }
+      },
+      "image": "images/55778.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa49qmo_0V-evgpA0uZkF9dI_XOQPjWER7ftc5fPBFvNjU"
     },
     {
       "id": 55780,
@@ -1245652,7 +1245663,6 @@
       "newspaperIssue": "21292",
       "publishedAt": "02/12/2026",
       "endDate": "2027-01-01 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=55780",
       "details": {
@@ -1245684,7 +1245694,9 @@
         "village": 267,
         "block": 8,
         "plot": 121
-      }
+      },
+      "image": "images/55780.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4H4ys9l0Ws-BD7U_cGRIVg-_1LSYfcaujXsM2z3wNi1E"
     },
     {
       "id": 55814,
@@ -1245707,7 +1245719,6 @@
       "newspaperIssue": "20371",
       "publishedAt": "02/12/2026",
       "endDate": "2027-01-01 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=55814",
       "details": {
@@ -1245739,7 +1245750,9 @@
         "village": 321,
         "block": 8,
         "plot": 432
-      }
+      },
+      "image": "images/55814.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4WTQjhJKHusJhTU6ryfz87Z6ryOXYGHdE5Q4lnYgpOxg"
     },
     {
       "id": 55815,
@@ -1245762,7 +1245775,6 @@
       "newspaperIssue": "20371",
       "publishedAt": "02/12/2026",
       "endDate": "2027-01-01 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=55815",
       "details": {
@@ -1245794,7 +1245806,9 @@
         "village": 321,
         "block": 8,
         "plot": 445
-      }
+      },
+      "image": "images/55815.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4pgYSOb7YwjT7I3NDcEHgfxK0xB5qzAKlp8Hc5CEnsYI"
     },
     {
       "id": 55812,
@@ -1245817,7 +1245831,6 @@
       "newspaperIssue": "20371",
       "publishedAt": "02/12/2026",
       "endDate": "2027-01-01 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=55812",
       "details": {
@@ -1245849,7 +1245862,9 @@
         "village": 321,
         "block": 8,
         "plot": 431
-      }
+      },
+      "image": "images/55812.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4BF-xhc0FxuAeQhL2U7Z3OwmNsgr5ydlT2_dq-Dpm6Eo"
     },
     {
       "id": 55779,
@@ -1245872,7 +1245887,6 @@
       "newspaperIssue": "7985",
       "publishedAt": "03/12/2026",
       "endDate": "2027-01-02 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=55779",
       "details": {
@@ -1246140,7 +1246154,9 @@
           "village_id": 68,
           "village_name": "مادبا"
         }
-      }
+      },
+      "image": "images/55779.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4QlXj5JFeq9MjqYGcOALLUWgtGl_VPgQ6m8BWTAeMwIE"
     },
     {
       "id": 55800,
@@ -1246163,7 +1246179,6 @@
       "newspaperIssue": "20372",
       "publishedAt": "03/12/2026",
       "endDate": "2027-01-02 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=55800",
       "details": {
@@ -1246285,7 +1246300,9 @@
           "village_id": 107,
           "village_name": "مكاور"
         }
-      }
+      },
+      "image": "images/55800.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4_dg2_Y15AHgi1oLmz7gVAPCcZGNNsEaFBcfv8OIkER0"
     },
     {
       "id": 39662,
@@ -1246308,7 +1246325,6 @@
       "newspaperIssue": "2193",
       "publishedAt": "03/12/2026",
       "endDate": "2027-01-02 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=39662",
       "details": {
@@ -1246608,7 +1246624,9 @@
           "village_id": 261,
           "village_name": "الرمثا"
         }
-      }
+      },
+      "image": "images/39662.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4xCTSQYuQk8lLKIKvQ9NyTbsORSld_3Vkss2XZwqjaAs"
     },
     {
       "id": 55810,
@@ -1246631,7 +1246649,6 @@
       "newspaperIssue": "20372",
       "publishedAt": "03/12/2026",
       "endDate": "2027-01-02 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=55810",
       "details": {
@@ -1246749,7 +1246766,9 @@
           "village_id": 107,
           "village_name": "مكاور"
         }
-      }
+      },
+      "image": "images/55810.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4NZFlgzMgzyDECBSaqNW1r4KqsEph9yMF6ywZO0sCDk8"
     },
     {
       "id": 55889,
@@ -1246772,7 +1246791,6 @@
       "newspaperIssue": "20371",
       "publishedAt": "02/12/2026",
       "endDate": "2027-01-03 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=55889",
       "details": {
@@ -1246884,7 +1246902,9 @@
           "village_id": 146,
           "village_name": "ذهيبه الغربية"
         }
-      }
+      },
+      "image": "images/55889.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa47VcD5kW4UeoYhoWAOdVQDNEBv4zck5XILJzmIRVppvg"
     },
     {
       "id": 55845,
@@ -1246907,7 +1246927,6 @@
       "newspaperIssue": "20371",
       "publishedAt": "02/12/2026",
       "endDate": "2027-01-03 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=55845",
       "details": {
@@ -1247007,7 +1247026,9 @@
           "village_id": 387,
           "village_name": "الماضونة"
         }
-      }
+      },
+      "image": "images/55845.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa48c18yC5ckry2wTGeXjbkbIV1QLyi2WViiBlWQt91v5c"
     },
     {
       "id": 55848,
@@ -1247030,7 +1247051,6 @@
       "newspaperIssue": "20371",
       "publishedAt": "02/12/2026",
       "endDate": "2027-01-03 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=55848",
       "details": {
@@ -1248988,7 +1249008,9 @@
           "village_id": 129,
           "village_name": "طبربور"
         }
-      }
+      },
+      "image": "images/55848.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4KXtsSFEs1R3AjGUTyHH-iOqBpPs2g2BCVdcZuUAXtHk"
     },
     {
       "id": 56280,
@@ -1249011,7 +1249033,6 @@
       "newspaperIssue": "21222",
       "publishedAt": "01/12/2026",
       "endDate": "2027-01-03 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=56280",
       "details": {
@@ -1249175,7 +1249196,9 @@
           "village_id": 432,
           "village_name": "الخالدية"
         }
-      }
+      },
+      "image": "images/56280.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4tga5aITCH5dWK8bF0OPiIJcwvr6S2rq4lKcbNyn9ih4"
     },
     {
       "id": 22210,
@@ -1249198,7 +1249221,6 @@
       "newspaperIssue": "7985",
       "publishedAt": "03/12/2026",
       "endDate": "2027-01-03 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=22210",
       "details": {
@@ -1249352,7 +1249374,9 @@
           "village_id": 480,
           "village_name": "مزرعة الحصينيات"
         }
-      }
+      },
+      "image": "images/22210.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa474tR3fCN9JcNSQCK3Oude_29udWpLz-sJrL5dXSa6oU"
     },
     {
       "id": 55871,
@@ -1249375,7 +1249399,6 @@
       "newspaperIssue": "20372",
       "publishedAt": "03/12/2026",
       "endDate": "2027-01-03 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=55871",
       "details": {
@@ -1249407,7 +1249430,9 @@
         "village": 651,
         "block": 2,
         "plot": 704
-      }
+      },
+      "image": "images/55871.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4X8qTiLoHk6w9ukGA0sQL9sOUuOhDnHao_VoI9p_uMpE"
     },
     {
       "id": 55873,
@@ -1249430,7 +1249455,6 @@
       "newspaperIssue": "20375",
       "publishedAt": "02/12/2026",
       "endDate": "2027-01-03 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=55873",
       "details": {
@@ -1249462,7 +1249486,9 @@
         "village": 637,
         "block": 20,
         "plot": 707
-      }
+      },
+      "image": "images/55873.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4A3HKRYrEa0wK78wfMsF_gQm1xUAuuHpH_N1BnAt4tBY"
     },
     {
       "id": 55897,
@@ -1249485,7 +1249511,6 @@
       "newspaperIssue": "21292",
       "publishedAt": "02/12/2026",
       "endDate": "2027-01-03 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=55897",
       "details": {
@@ -1249517,7 +1249542,9 @@
         "village": 637,
         "block": 12,
         "plot": 713
-      }
+      },
+      "image": "images/55897.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4sIQsEhICY_Fc5Sib-wgO-D9ellBFUvWA98PeTwrM9_E"
     },
     {
       "id": 55895,
@@ -1249540,7 +1249567,6 @@
       "newspaperIssue": "21292",
       "publishedAt": "02/12/2026",
       "endDate": "2027-01-03 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=55895",
       "details": {
@@ -1249572,7 +1249598,9 @@
         "village": 637,
         "block": 9,
         "plot": 455
-      }
+      },
+      "image": "images/55895.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4nYaKraPJIPmL9njPkXnWxdA6kVRILtk2ZX1TRJJZdRw"
     },
     {
       "id": 55781,
@@ -1249595,7 +1249623,6 @@
       "newspaperIssue": "20375",
       "publishedAt": "06/12/2026",
       "endDate": "2027-01-05 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=55781",
       "details": {
@@ -1249744,7 +1249771,8 @@
           "village_id": 595,
           "village_name": "مؤته"
         }
-      }
+      },
+      "image": "images/55781.jpg"
     },
     {
       "id": 55798,
@@ -1249767,7 +1249795,6 @@
       "newspaperIssue": "21296",
       "publishedAt": "06/12/2026",
       "endDate": "2027-01-05 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=55798",
       "details": {
@@ -1249882,7 +1249909,8 @@
           "village_id": 174,
           "village_name": "البارحه"
         }
-      }
+      },
+      "image": "images/55798.jpg"
     },
     {
       "id": 55803,
@@ -1249905,7 +1249933,6 @@
       "newspaperIssue": "21296",
       "publishedAt": "06/12/2026",
       "endDate": "2027-01-05 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=55803",
       "details": {
@@ -1250020,7 +1250047,8 @@
           "village_id": 174,
           "village_name": "البارحه"
         }
-      }
+      },
+      "image": "images/55803.jpg"
     },
     {
       "id": 55839,
@@ -1250043,7 +1250071,6 @@
       "newspaperIssue": "7988",
       "publishedAt": "06/12/2026",
       "endDate": "2027-01-05 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=55839",
       "details": {
@@ -1250192,7 +1250219,8 @@
           "village_id": 130,
           "village_name": "القويسمه"
         }
-      }
+      },
+      "image": "images/55839.png"
     },
     {
       "id": 55855,
@@ -1250215,7 +1250243,6 @@
       "newspaperIssue": "21296",
       "publishedAt": "06/12/2026",
       "endDate": "2027-01-05 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=55855",
       "details": {
@@ -1250518,7 +1250545,8 @@
           "village_id": 62,
           "village_name": "وادي السير"
         }
-      }
+      },
+      "image": "images/55855.jpg"
     },
     {
       "id": 55856,
@@ -1250541,7 +1250569,6 @@
       "newspaperIssue": "21296",
       "publishedAt": "06/12/2026",
       "endDate": "2027-01-05 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=55856",
       "details": {
@@ -1250872,7 +1250899,8 @@
           "village_id": 62,
           "village_name": "وادي السير"
         }
-      }
+      },
+      "image": "images/55856.jpg"
     },
     {
       "id": 55825,
@@ -1250895,7 +1250923,6 @@
       "newspaperIssue": "7988",
       "publishedAt": "06/12/2026",
       "endDate": "2027-01-05 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=55825",
       "details": {
@@ -1251026,7 +1251053,8 @@
           "village_id": 1,
           "village_name": "عمان"
         }
-      }
+      },
+      "image": "images/55825.jpg"
     },
     {
       "id": 55813,
@@ -1251049,7 +1251077,6 @@
       "newspaperIssue": "20376",
       "publishedAt": "07/12/2026",
       "endDate": "2027-01-06 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=55813",
       "details": {
@@ -1251418,7 +1251445,8 @@
           "village_id": 62,
           "village_name": "وادي السير"
         }
-      }
+      },
+      "image": "images/55813.jpg"
     },
     {
       "id": 55844,
@@ -1251441,7 +1251469,6 @@
       "newspaperIssue": "20376",
       "publishedAt": "07/12/2026",
       "endDate": "2027-01-06 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=55844",
       "details": {
@@ -1251568,7 +1251595,8 @@
           "village_id": 174,
           "village_name": "البارحه"
         }
-      }
+      },
+      "image": "images/55844.jpg"
     },
     {
       "id": 55861,
@@ -1251591,7 +1251619,6 @@
       "newspaperIssue": "7989",
       "publishedAt": "07/12/2026",
       "endDate": "2027-01-06 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=55861",
       "details": {
@@ -1251626,7 +1251653,8 @@
         "village": 637,
         "block": 19,
         "plot": 207
-      }
+      },
+      "image": "images/55861.jpg"
     },
     {
       "id": 55949,
@@ -1251649,7 +1251677,6 @@
       "newspaperIssue": "20376",
       "publishedAt": "07/12/2026",
       "endDate": "2027-01-06 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=55949",
       "details": {
@@ -1251830,7 +1251857,8 @@
           "village_id": 130,
           "village_name": "القويسمه"
         }
-      }
+      },
+      "image": "images/55949.jpg"
     },
     {
       "id": 55877,
@@ -1251853,7 +1251881,6 @@
       "newspaperIssue": "21297",
       "publishedAt": "07/12/2026",
       "endDate": "2027-01-06 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=55877",
       "details": {
@@ -1251990,7 +1252017,8 @@
           "village_id": 119,
           "village_name": "تلاع العلي"
         }
-      }
+      },
+      "image": "images/55877.jpg"
     },
     {
       "id": 55859,
@@ -1252013,7 +1252041,6 @@
       "newspaperIssue": "21298",
       "publishedAt": "08/12/2026",
       "endDate": "2027-01-07 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=55859",
       "details": {
@@ -1259636,7 +1259663,8 @@
           "village_id": 162,
           "village_name": "ناعور"
         }
-      }
+      },
+      "image": "images/55859.jpg"
     },
     {
       "id": 55886,
@@ -1259659,7 +1259687,6 @@
       "newspaperIssue": "21298",
       "publishedAt": "08/12/2026",
       "endDate": "2027-01-07 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=55886",
       "details": {
@@ -1259804,7 +1259831,8 @@
           "village_id": 162,
           "village_name": "ناعور"
         }
-      }
+      },
+      "image": "images/55886.jpg"
     },
     {
       "id": 46088,
@@ -1259827,7 +1259855,6 @@
       "newspaperIssue": "7991",
       "publishedAt": "09/12/2026",
       "endDate": "2027-01-10 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=46088",
       "details": {
@@ -1259972,7 +1259999,8 @@
           "village_id": 124,
           "village_name": "عين الباشا"
         }
-      }
+      },
+      "image": "images/46088.jpg"
     },
     {
       "id": 56144,
@@ -1259995,7 +1260023,6 @@
       "newspaperIssue": "20379",
       "publishedAt": "10/12/2026",
       "endDate": "2027-01-10 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=56144",
       "details": {
@@ -1262010,7 +1262037,8 @@
           "village_id": 129,
           "village_name": "طبربور"
         }
-      }
+      },
+      "image": "images/56144.png"
     },
     {
       "id": 55896,
@@ -1262033,7 +1262061,6 @@
       "newspaperIssue": "7991",
       "publishedAt": "09/12/2026",
       "endDate": "2027-01-10 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=55896",
       "details": {
@@ -1262068,7 +1262095,8 @@
         "village": 111,
         "block": 5,
         "plot": 709
-      }
+      },
+      "image": "images/55896.jpg"
     },
     {
       "id": 56052,
@@ -1262091,7 +1262119,6 @@
       "newspaperIssue": "7991",
       "publishedAt": "09/12/2026",
       "endDate": "2027-01-10 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=56052",
       "details": {
@@ -1262314,7 +1262341,8 @@
           "village_id": 355,
           "village_name": "البتراوي"
         }
-      }
+      },
+      "image": "images/56052.jpg"
     },
     {
       "id": 55923,
@@ -1262337,7 +1262365,6 @@
       "newspaperIssue": "7991",
       "publishedAt": "09/12/2026",
       "endDate": "2027-01-10 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vsKYzlwq1SjXjxrGSTzEzuhPMz15gnBp8tk-ZrR1_GDKuS7Rnt4Ksiv_YxV_tPdAyDQHBnJFqmY65P9mbTZMRqc&auction=55923",
       "details": {
@@ -1264310,7 +1264337,8 @@
           "village_id": 118,
           "village_name": "بدران"
         }
-      }
+      },
+      "image": "images/55923.jpg"
     },
     {
       "id": 56282,
@@ -1264333,7 +1264361,6 @@
       "newspaperIssue": "20391",
       "publishedAt": "22/12/2026",
       "endDate": "2026-12-29 15:00:00",
-      "image": "",
       "notes": "مرسيدس E200 موديل 2022 تم تقديرها بمبلغ 39000 دينار كما ورد في تقرير الخبرة .",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=56282",
       "details": {
@@ -1264362,7 +1264389,8 @@
         "تاريخ النشر": "22/12/2026"
       },
       "firstSeenAt": "2026-12-27T19:13:28Z",
-      "lastSeenInListingAt": "2026-12-28T00:20:01Z"
+      "lastSeenInListingAt": "2026-12-28T00:20:01Z",
+      "image": "images/56282.jpg"
     },
     {
       "id": 56275,
@@ -1264385,7 +1264413,6 @@
       "newspaperIssue": "21312",
       "publishedAt": "22/12/2026",
       "endDate": "2026-12-30 15:00:00",
-      "image": "",
       "notes": "فورد فيوجن موديل 2017 تم تقديرها بمبلغ 9500 دينار كما ورد في تقرير الخبرة .",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=56275",
       "details": {
@@ -1264414,7 +1264441,8 @@
         "تاريخ النشر": "22/12/2026"
       },
       "firstSeenAt": "2026-12-27T19:13:28Z",
-      "lastSeenInListingAt": "2026-12-28T00:20:01Z"
+      "lastSeenInListingAt": "2026-12-28T00:20:01Z",
+      "image": "images/56275.jpg"
     },
     {
       "id": 56285,
@@ -1264437,7 +1264465,6 @@
       "newspaperIssue": "20391",
       "publishedAt": "22/12/2026",
       "endDate": "2026-12-30 15:00:00",
-      "image": "",
       "notes": "دايهاتسو دلتا /شحن موديل 2005 تم تقديرها بمبلغ 5000 دينار كما ورد في تقرير الخبرة .",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=56285",
       "details": {
@@ -1264466,7 +1264493,8 @@
         "تاريخ النشر": "22/12/2026"
       },
       "firstSeenAt": "2026-12-27T19:13:28Z",
-      "lastSeenInListingAt": "2026-12-28T00:20:01Z"
+      "lastSeenInListingAt": "2026-12-28T00:20:01Z",
+      "image": "images/56285.jpg"
     },
     {
       "id": 56287,
@@ -1264489,7 +1264517,6 @@
       "newspaperIssue": "21315",
       "publishedAt": "27/12/2026",
       "endDate": "2027-01-06 13:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=56287",
       "details": {
@@ -1264518,7 +1264545,8 @@
         "تاريخ النشر": "27/12/2026"
       },
       "firstSeenAt": "2026-12-28T00:20:01Z",
-      "lastSeenInListingAt": "2026-12-28T00:20:01Z"
+      "lastSeenInListingAt": "2026-12-28T00:20:01Z",
+      "image": "images/56287.jpg"
     },
     {
       "id": 56276,
@@ -1264541,7 +1264569,6 @@
       "newspaperIssue": "21315",
       "publishedAt": "27/12/2026",
       "endDate": "2027-01-06 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=56276",
       "details": {
@@ -1264570,7 +1264597,8 @@
         "تاريخ النشر": "27/12/2026"
       },
       "firstSeenAt": "2026-12-28T00:20:01Z",
-      "lastSeenInListingAt": "2026-12-28T00:20:01Z"
+      "lastSeenInListingAt": "2026-12-28T00:20:01Z",
+      "image": "images/56276.jpg"
     },
     {
       "id": 56286,
@@ -1264593,7 +1264621,6 @@
       "newspaperIssue": "20391",
       "publishedAt": "22/12/2026",
       "endDate": "2027-01-06 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=56286",
       "details": {
@@ -1264622,7 +1264649,8 @@
         "تاريخ النشر": "22/12/2026"
       },
       "firstSeenAt": "2026-12-28T00:20:01Z",
-      "lastSeenInListingAt": "2026-12-28T00:20:01Z"
+      "lastSeenInListingAt": "2026-12-28T00:20:01Z",
+      "image": "images/56286.jpg"
     },
     {
       "id": 56290,
@@ -1264645,7 +1264673,6 @@
       "newspaperIssue": "20392",
       "publishedAt": "23/12/2026",
       "endDate": "2027-01-07 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vn_-XxMMa1IhrkFy1e8Ztslbd-hxOc24UBmyQVaUjySJs4K069QQjSaTXksiqaACfd8N21LX0UJWmaqZZ4BPXgY&auction=56290",
       "details": {
@@ -1264674,7 +1264701,8 @@
         "تاريخ النشر": "23/12/2026"
       },
       "firstSeenAt": "2026-12-28T00:20:01Z",
-      "lastSeenInListingAt": "2026-12-28T00:20:01Z"
+      "lastSeenInListingAt": "2026-12-28T00:20:01Z",
+      "image": "images/56290.jpg"
     },
     {
       "id": 32161,
@@ -1264697,7 +1264725,6 @@
       "newspaperIssue": "21292",
       "publishedAt": "02/12/2026",
       "endDate": "2027-01-03 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=32161",
       "details": {
@@ -1265297,7 +1265324,8 @@
           "village_id": 373,
           "village_name": "عطل الزرقاء و الرصيفه"
         }
-      }
+      },
+      "image": "images/32161.jpg"
     },
     {
       "id": 55832,
@@ -1265320,7 +1265348,6 @@
       "newspaperIssue": "21292",
       "publishedAt": "02/12/2026",
       "endDate": "2027-01-03 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=55832",
       "details": {
@@ -1265352,7 +1265379,9 @@
         "village": 109,
         "block": 11,
         "plot": 318
-      }
+      },
+      "image": "images/55832.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa48id0BTx_ico91NSgzxosxEGHfZF9xNPa4294N2IcVEs"
     },
     {
       "id": 55772,
@@ -1265375,7 +1265404,6 @@
       "newspaperIssue": "20371",
       "publishedAt": "02/12/2026",
       "endDate": "2027-01-03 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=55772",
       "details": {
@@ -1265543,7 +1265571,9 @@
           "village_id": 120,
           "village_name": "خلدا"
         }
-      }
+      },
+      "image": "images/55772.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4eyKSlZClOp-xlK6dKzHcwbiY3wUlDX_stE_aBJOG8gI"
     },
     {
       "id": 55838,
@@ -1265566,7 +1265596,6 @@
       "newspaperIssue": "20372",
       "publishedAt": "03/12/2026",
       "endDate": "2027-01-03 15:00:00",
-      "image": "",
       "notes": "المعروض للبيع حصص المحكوم عليه بواقع 330 حصة من اصل 1600 حصة",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=55838",
       "details": {
@@ -1265702,7 +1265731,9 @@
           "village_id": 143,
           "village_name": "ام قصير و المقابلين"
         }
-      }
+      },
+      "image": "images/55838.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa44zq39qo4K2VgzfHnQZ6ZqpHOdCORB2C7jQiw3YFGKp0"
     },
     {
       "id": 55894,
@@ -1265725,7 +1265756,6 @@
       "newspaperIssue": "2026,20372",
       "publishedAt": "03/12/2026",
       "endDate": "2027-01-03 15:00:00",
-      "image": "",
       "notes": "",
       "sourceUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lvdTwiPaw7yNJ4we5qp0TYFE&auction=55894",
       "details": {
@@ -1265921,8 +1265951,10 @@
           "village_id": 509,
           "village_name": "الكنار"
         }
-      }
+      },
+      "image": "images/55894.jpg",
+      "detailUrl": "https://auctions.moj.gov.jo/AuctionInfo.aspx?token=4qy8OuhsH9jUT7LUpUd0vrrej7DZFIlrYUbJDNhy_E3Q3Hxei9O5hIhNPUTv2JN03pl_whWDUDInBYIvXX4lveZFFt89GXWF7bMgIaG6aGMLdFgU0NcAkth5vVvoPpa4kC8vSkM3mI7oxlslh4H5SNhMwnQfroLLlhdrQIbAwC0"
     }
   ],
-  "lastRunAt": "2026-12-28 00:38:54"
+  "lastRunAt": "2026-12-28 01:40:27"
 }
