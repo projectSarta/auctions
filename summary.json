@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-27T20:05:49Z",
-  "dataScrapedAt": "2026-12-27 19:19:15",
+  "generatedAt": "2026-12-28T00:38:25Z",
+  "dataScrapedAt": "2026-12-28 00:38:11",
   "totals": {
-    "all": 7090,
-    "active": 310
+    "all": 7099,
+    "active": 322
   },
-  "endingIn24h": 21,
-  "endingInWeek": 242,
-  "reAnnounced": 123,
-  "withReport": 165,
-  "withMap": 186,
+  "endingIn24h": 20,
+  "endingInWeek": 250,
+  "reAnnounced": 137,
+  "withReport": 166,
+  "withMap": 193,
   "categories": [
     {
       "name": "شركة / علامة تجارية",
@@ -18,8 +18,8 @@
     },
     {
       "name": "أرض/ مجمع",
-      "active": 119,
-      "total": 2528
+      "active": 128,
+      "total": 2533
     },
     {
       "name": "شقة/ مكتب",
@@ -33,24 +33,11 @@
     },
     {
       "name": "مركبة",
-      "active": 56,
-      "total": 2693
+      "active": 59,
+      "total": 2697
     }
   ],
   "closingSoon": [
-    {
-      "id": 56226,
-      "category": "مركبة",
-      "court": "تنفيذ اربد",
-      "place": "",
-      "endDate": "2026-12-27 22:00:00",
-      "estimatedValue": 2500.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 1,
-      "hasReport": false,
-      "hasMap": false
-    },
     {
       "id": 56216,
       "category": "مركبة",
@@ -104,16 +91,29 @@
       "hasMap": false
     },
     {
-      "id": 51187,
+      "id": 54859,
       "category": "أرض/ مجمع",
-      "court": "تنفيذ الزرقاء",
-      "place": "المسره · اراضي محافظة الزرقاء",
+      "court": "تنفيذ اربد",
+      "place": "اربد · اراضي اربد",
       "endDate": "2026-12-28 15:00:00",
-      "estimatedValue": 72420.0,
-      "currentAmount": 60194.0,
-      "numBids": 66,
-      "serial": 5,
-      "hasReport": false,
+      "estimatedValue": 115350.0,
+      "currentAmount": 58000.0,
+      "numBids": 1,
+      "serial": 2,
+      "hasReport": true,
+      "hasMap": true
+    },
+    {
+      "id": 53318,
+      "category": "شقة/ مكتب",
+      "court": "تنفيذ عمان / قسم شرق عمان",
+      "place": "طبربور · اراضي شرق عمان",
+      "endDate": "2026-12-28 15:00:00",
+      "estimatedValue": 51300.0,
+      "currentAmount": 39501.0,
+      "numBids": 1,
+      "serial": 2,
+      "hasReport": true,
       "hasMap": true
     }
   ],
@@ -153,7 +153,7 @@
       "estimatedValue": 316800.0,
       "currentAmount": 0.0,
       "numBids": 0,
-      "serial": 11,
+      "serial": 12,
       "hasReport": false,
       "hasMap": true
     },
