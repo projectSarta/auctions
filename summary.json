@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28T01:39:46Z",
-  "dataScrapedAt": "2026-12-28 00:38:54",
+  "generatedAt": "2026-12-29T00:17:03Z",
+  "dataScrapedAt": "2026-12-29 00:16:51",
   "totals": {
-    "all": 7099,
-    "active": 322
+    "all": 7106,
+    "active": 324
   },
-  "endingIn24h": 20,
-  "endingInWeek": 250,
-  "reAnnounced": 137,
-  "withReport": 166,
+  "endingIn24h": 72,
+  "endingInWeek": 252,
+  "reAnnounced": 139,
+  "withReport": 160,
   "withMap": 193,
   "categories": [
     {
@@ -18,33 +18,33 @@
     },
     {
       "name": "أرض/ مجمع",
-      "active": 128,
-      "total": 2533
+      "active": 130,
+      "total": 2534
     },
     {
       "name": "شقة/ مكتب",
       "active": 120,
-      "total": 1407
+      "total": 1409
     },
     {
       "name": "أُخرى",
-      "active": 15,
+      "active": 14,
       "total": 430
     },
     {
       "name": "مركبة",
-      "active": 59,
-      "total": 2697
+      "active": 60,
+      "total": 2701
     }
   ],
   "closingSoon": [
     {
-      "id": 56216,
+      "id": 55929,
       "category": "مركبة",
-      "court": "تنفيذ عمان / قسم جنوب عمان",
+      "court": "تنفيذ عمان",
       "place": "",
-      "endDate": "2026-12-28 12:00:00",
-      "estimatedValue": 4200.0,
+      "endDate": "2026-12-29 11:00:00",
+      "estimatedValue": 7500.0,
       "currentAmount": 0.0,
       "numBids": 0,
       "serial": 1,
@@ -52,12 +52,38 @@
       "hasMap": false
     },
     {
-      "id": 56246,
+      "id": 53336,
       "category": "مركبة",
-      "court": "تنفيذ عمان / قسم جنوب عمان",
+      "court": "تنفيذ عمان / قسم شرق عمان",
       "place": "",
-      "endDate": "2026-12-28 12:30:00",
-      "estimatedValue": 2300.0,
+      "endDate": "2026-12-29 14:00:00",
+      "estimatedValue": 14000.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 2,
+      "hasReport": true,
+      "hasMap": false
+    },
+    {
+      "id": 54446,
+      "category": "مركبة",
+      "court": "تنفيذ عمان / قسم شرق عمان",
+      "place": "",
+      "endDate": "2026-12-29 14:05:00",
+      "estimatedValue": 19500.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 1,
+      "hasReport": true,
+      "hasMap": false
+    },
+    {
+      "id": 54075,
+      "category": "مركبة",
+      "court": "تنفيذ عمان / قسم شرق عمان",
+      "place": "",
+      "endDate": "2026-12-29 14:10:00",
+      "estimatedValue": 2200.0,
       "currentAmount": 0.0,
       "numBids": 0,
       "serial": 1,
@@ -65,56 +91,30 @@
       "hasMap": false
     },
     {
-      "id": 56187,
+      "id": 49269,
       "category": "مركبة",
-      "court": "تنفيذ عمان / قسم جنوب عمان",
+      "court": "تنفيذ عمان / قسم شرق عمان",
       "place": "",
-      "endDate": "2026-12-28 13:00:00",
-      "estimatedValue": 4500.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 1,
-      "hasReport": false,
-      "hasMap": false
-    },
-    {
-      "id": 55685,
-      "category": "مركبة",
-      "court": "تنفيذ عمان / قسم جنوب عمان",
-      "place": "",
-      "endDate": "2026-12-28 13:30:00",
+      "endDate": "2026-12-29 14:15:00",
       "estimatedValue": 500.0,
       "currentAmount": 0.0,
       "numBids": 0,
-      "serial": 1,
-      "hasReport": true,
+      "serial": 2,
+      "hasReport": false,
       "hasMap": false
     },
     {
-      "id": 54859,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ اربد",
-      "place": "اربد · اراضي اربد",
-      "endDate": "2026-12-28 15:00:00",
-      "estimatedValue": 115350.0,
-      "currentAmount": 58000.0,
-      "numBids": 1,
-      "serial": 2,
-      "hasReport": true,
-      "hasMap": true
-    },
-    {
-      "id": 53318,
-      "category": "شقة/ مكتب",
+      "id": 56247,
+      "category": "أُخرى",
       "court": "تنفيذ عمان / قسم شرق عمان",
-      "place": "طبربور · اراضي شرق عمان",
-      "endDate": "2026-12-28 15:00:00",
-      "estimatedValue": 51300.0,
-      "currentAmount": 39501.0,
-      "numBids": 1,
-      "serial": 2,
-      "hasReport": true,
-      "hasMap": true
+      "place": "",
+      "endDate": "2026-12-29 14:20:00",
+      "estimatedValue": 6420.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 1,
+      "hasReport": false,
+      "hasMap": false
     }
   ],
   "bargains": [
@@ -132,15 +132,15 @@
       "hasMap": false
     },
     {
-      "id": 48511,
-      "category": "مركبة",
-      "court": "تنفيذ بني عبيد",
-      "place": "",
-      "endDate": "2026-12-28 15:00:00",
-      "estimatedValue": 350.0,
+      "id": 28199,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ الكرك",
+      "place": "الكرك · اراضي الكرك",
+      "endDate": "2027-01-03 15:00:00",
+      "estimatedValue": 40084.0,
       "currentAmount": 0.0,
       "numBids": 0,
-      "serial": 14,
+      "serial": 15,
       "hasReport": false,
       "hasMap": false
     },
@@ -155,6 +155,19 @@
       "numBids": 0,
       "serial": 12,
       "hasReport": false,
+      "hasMap": true
+    },
+    {
+      "id": 20658,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ الزرقاء",
+      "place": "الكمشه · اراضي محافظة الزرقاء",
+      "endDate": "2027-01-03 15:00:00",
+      "estimatedValue": 118075.0,
+      "currentAmount": 59050.0,
+      "numBids": 1,
+      "serial": 12,
+      "hasReport": true,
       "hasMap": true
     },
     {
@@ -182,19 +195,6 @@
       "serial": 11,
       "hasReport": true,
       "hasMap": true
-    },
-    {
-      "id": 49197,
-      "category": "مركبة",
-      "court": "تنفيذ الرصيفة",
-      "place": "",
-      "endDate": "2027-01-13 14:40:00",
-      "estimatedValue": 450.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 11,
-      "hasReport": false,
-      "hasMap": false
     }
   ]
 }
