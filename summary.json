@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-30T07:12:24Z",
-  "dataScrapedAt": "2026-12-30 03:00:52",
+  "generatedAt": "2026-12-30T21:14:24Z",
+  "dataScrapedAt": "2026-12-30 21:14:01",
   "totals": {
-    "all": 7141,
-    "active": 322
+    "all": 7162,
+    "active": 303
   },
-  "endingIn24h": 70,
-  "endingInWeek": 224,
-  "reAnnounced": 137,
-  "withReport": 134,
-  "withMap": 196,
+  "endingIn24h": 8,
+  "endingInWeek": 212,
+  "reAnnounced": 130,
+  "withReport": 92,
+  "withMap": 187,
   "categories": [
     {
       "name": "شركة / علامة تجارية",
@@ -18,102 +18,102 @@
     },
     {
       "name": "أرض/ مجمع",
-      "active": 125,
-      "total": 2538
+      "active": 120,
+      "total": 2549
     },
     {
       "name": "شقة/ مكتب",
-      "active": 120,
-      "total": 1424
+      "active": 121,
+      "total": 1430
     },
     {
       "name": "أُخرى",
-      "active": 14,
-      "total": 431
+      "active": 11,
+      "total": 432
     },
     {
       "name": "مركبة",
-      "active": 63,
-      "total": 2716
+      "active": 51,
+      "total": 2719
     }
   ],
   "closingSoon": [
     {
-      "id": 56255,
-      "category": "مركبة",
-      "court": "تنفيذ عمان / قسم شرق عمان",
-      "place": "",
-      "endDate": "2026-12-30 13:55:00",
-      "estimatedValue": 3800.0,
+      "id": 53288,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ العقبة",
+      "place": "العقبة · اراضي العقبه",
+      "endDate": "2026-12-31 15:00:00",
+      "estimatedValue": 50728.0,
       "currentAmount": 0.0,
       "numBids": 0,
-      "serial": 1,
+      "serial": 2,
       "hasReport": false,
       "hasMap": false
     },
     {
-      "id": 56224,
-      "category": "مركبة",
-      "court": "تنفيذ عمان / قسم شرق عمان",
-      "place": "",
-      "endDate": "2026-12-30 14:00:00",
-      "estimatedValue": 10500.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 1,
+      "id": 51680,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ البادية الشمالية",
+      "place": "نويديس · اراضي البادية الشمالية",
+      "endDate": "2026-12-31 15:00:00",
+      "estimatedValue": 34862.0,
+      "currentAmount": 17450.0,
+      "numBids": 1,
+      "serial": 4,
       "hasReport": false,
-      "hasMap": false
+      "hasMap": true
     },
     {
-      "id": 56223,
-      "category": "مركبة",
-      "court": "تنفيذ عمان / قسم شرق عمان",
-      "place": "",
-      "endDate": "2026-12-30 14:05:00",
-      "estimatedValue": 7600.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 1,
-      "hasReport": false,
-      "hasMap": false
+      "id": 42087,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ الجيزة",
+      "place": "اللبن · اراضي جنوب عمان",
+      "endDate": "2026-12-31 15:00:00",
+      "estimatedValue": 500465.0,
+      "currentAmount": 351200.0,
+      "numBids": 1,
+      "serial": 7,
+      "hasReport": true,
+      "hasMap": true
     },
     {
-      "id": 56229,
-      "category": "مركبة",
-      "court": "تنفيذ عمان / قسم شرق عمان",
-      "place": "",
-      "endDate": "2026-12-30 14:10:00",
-      "estimatedValue": 6500.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 1,
-      "hasReport": false,
-      "hasMap": false
-    },
-    {
-      "id": 53335,
-      "category": "مركبة",
-      "court": "تنفيذ عمان / قسم شرق عمان",
-      "place": "",
-      "endDate": "2026-12-30 14:15:00",
-      "estimatedValue": 2100.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 3,
+      "id": 54915,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ العقبة",
+      "place": "العقبة · اراضي العقبه",
+      "endDate": "2026-12-31 15:00:00",
+      "estimatedValue": 176904.0,
+      "currentAmount": 141523.0,
+      "numBids": 1,
+      "serial": 2,
       "hasReport": true,
       "hasMap": false
     },
     {
-      "id": 56230,
-      "category": "مركبة",
-      "court": "تنفيذ عمان / قسم شرق عمان",
-      "place": "",
-      "endDate": "2026-12-30 14:20:00",
-      "estimatedValue": 8000.0,
+      "id": 54093,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ الزرقاء",
+      "place": "الهاشمية · اراضي محافظة الزرقاء",
+      "endDate": "2026-12-31 15:00:00",
+      "estimatedValue": 28457.0,
       "currentAmount": 0.0,
       "numBids": 0,
-      "serial": 1,
-      "hasReport": false,
+      "serial": 2,
+      "hasReport": true,
+      "hasMap": false
+    },
+    {
+      "id": 54917,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ العقبة",
+      "place": "العقبة · اراضي العقبه",
+      "endDate": "2026-12-31 15:00:00",
+      "estimatedValue": 256000.0,
+      "currentAmount": 204800.0,
+      "numBids": 1,
+      "serial": 2,
+      "hasReport": true,
       "hasMap": false
     }
   ],
@@ -130,19 +130,6 @@
       "serial": 18,
       "hasReport": false,
       "hasMap": true
-    },
-    {
-      "id": 48607,
-      "category": "مركبة",
-      "court": "تنفيذ بني عبيد",
-      "place": "",
-      "endDate": "2026-12-30 15:00:00",
-      "estimatedValue": 800.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 16,
-      "hasReport": false,
-      "hasMap": false
     },
     {
       "id": 28199,
@@ -184,17 +171,30 @@
       "hasMap": true
     },
     {
-      "id": 20657,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ الزرقاء",
-      "place": "الكمشه · اراضي محافظة الزرقاء",
-      "endDate": "2026-12-30 15:00:00",
-      "estimatedValue": 120075.0,
-      "currentAmount": 60050.0,
-      "numBids": 1,
+      "id": 49197,
+      "category": "مركبة",
+      "court": "تنفيذ الرصيفة",
+      "place": "",
+      "endDate": "2027-01-13 14:40:00",
+      "estimatedValue": 450.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
       "serial": 11,
-      "hasReport": true,
-      "hasMap": true
+      "hasReport": false,
+      "hasMap": false
+    },
+    {
+      "id": 29893,
+      "category": "شقة/ مكتب",
+      "court": "تنفيذ عمان / قسم شمال عمان",
+      "place": "صويلح · اراضي شمال عمان",
+      "endDate": "2027-01-10 15:00:00",
+      "estimatedValue": 76800.0,
+      "currentAmount": 38500.0,
+      "numBids": 1,
+      "serial": 10,
+      "hasReport": false,
+      "hasMap": false
     }
   ]
 }
