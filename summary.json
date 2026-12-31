@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-31T02:58:09Z",
-  "dataScrapedAt": "2026-12-31 02:57:59",
+  "generatedAt": "2026-12-31T21:24:34Z",
+  "dataScrapedAt": "2026-12-31 21:24:20",
   "totals": {
-    "all": 7163,
-    "active": 306
+    "all": 7169,
+    "active": 308
   },
   "endingIn24h": 8,
-  "endingInWeek": 212,
-  "reAnnounced": 132,
-  "withReport": 122,
-  "withMap": 188,
+  "endingInWeek": 227,
+  "reAnnounced": 131,
+  "withReport": 116,
+  "withMap": 191,
   "categories": [
     {
       "name": "شركة / علامة تجارية",
@@ -19,7 +19,7 @@
     {
       "name": "أرض/ مجمع",
       "active": 120,
-      "total": 2549
+      "total": 2554
     },
     {
       "name": "شقة/ مكتب",
@@ -33,83 +33,83 @@
     },
     {
       "name": "مركبة",
-      "active": 51,
-      "total": 2719
+      "active": 53,
+      "total": 2720
     }
   ],
   "closingSoon": [
     {
-      "id": 54093,
+      "id": 55814,
       "category": "أرض/ مجمع",
-      "court": "تنفيذ الزرقاء",
-      "place": "الهاشمية · اراضي محافظة الزرقاء",
-      "endDate": "2026-12-31 15:00:00",
-      "estimatedValue": 28457.0,
+      "court": "تنفيذ بني كنانة",
+      "place": "حبراص · اراضي بني كنانة",
+      "endDate": "2027-01-01 15:00:00",
+      "estimatedValue": 77924.0,
       "currentAmount": 0.0,
       "numBids": 0,
-      "serial": 2,
+      "serial": 1,
       "hasReport": true,
       "hasMap": false
     },
     {
-      "id": 53288,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ العقبة",
-      "place": "العقبة · اراضي العقبه",
-      "endDate": "2026-12-31 15:00:00",
-      "estimatedValue": 50728.0,
+      "id": 55777,
+      "category": "شقة/ مكتب",
+      "court": "تنفيذ مادبا",
+      "place": "الفيحاء · اراضي مادبا",
+      "endDate": "2027-01-01 15:00:00",
+      "estimatedValue": 14100.0,
       "currentAmount": 0.0,
       "numBids": 0,
-      "serial": 2,
-      "hasReport": false,
-      "hasMap": false
-    },
-    {
-      "id": 54915,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ العقبة",
-      "place": "العقبة · اراضي العقبه",
-      "endDate": "2026-12-31 15:00:00",
-      "estimatedValue": 176904.0,
-      "currentAmount": 141523.0,
-      "numBids": 1,
-      "serial": 2,
+      "serial": 1,
       "hasReport": true,
       "hasMap": false
     },
     {
-      "id": 42087,
+      "id": 53596,
       "category": "أرض/ مجمع",
-      "court": "تنفيذ الجيزة",
-      "place": "اللبن · اراضي جنوب عمان",
-      "endDate": "2026-12-31 15:00:00",
-      "estimatedValue": 500465.0,
-      "currentAmount": 351200.0,
-      "numBids": 1,
-      "serial": 7,
+      "court": "تنفيذ مادبا",
+      "place": "الفيحاء · اراضي مادبا",
+      "endDate": "2027-01-01 15:00:00",
+      "estimatedValue": 18805.0,
+      "currentAmount": 27000.0,
+      "numBids": 2,
+      "serial": 3,
       "hasReport": true,
       "hasMap": true
     },
     {
-      "id": 54917,
+      "id": 55778,
       "category": "أرض/ مجمع",
-      "court": "تنفيذ العقبة",
-      "place": "العقبة · اراضي العقبه",
-      "endDate": "2026-12-31 15:00:00",
-      "estimatedValue": 256000.0,
-      "currentAmount": 204800.0,
+      "court": "تنفيذ مادبا",
+      "place": "خربة الهلالية · اراضي مادبا",
+      "endDate": "2027-01-01 15:00:00",
+      "estimatedValue": 74600.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 1,
+      "hasReport": true,
+      "hasMap": true
+    },
+    {
+      "id": 55780,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ الكورة",
+      "place": "دير ابي سعيد الشرقي · اراضي دير ابي سعيد",
+      "endDate": "2027-01-01 15:00:00",
+      "estimatedValue": 54330.0,
+      "currentAmount": 35320.0,
       "numBids": 1,
-      "serial": 2,
+      "serial": 1,
       "hasReport": true,
       "hasMap": false
     },
     {
-      "id": 55721,
+      "id": 55815,
       "category": "أرض/ مجمع",
-      "court": "تنفيذ جرش",
-      "place": "كفر خل · اراضي جرش",
-      "endDate": "2026-12-31 15:00:00",
-      "estimatedValue": 30407.0,
+      "court": "تنفيذ بني كنانة",
+      "place": "حبراص · اراضي بني كنانة",
+      "endDate": "2027-01-01 15:00:00",
+      "estimatedValue": 7498.0,
       "currentAmount": 0.0,
       "numBids": 0,
       "serial": 1,
@@ -130,6 +130,19 @@
       "serial": 18,
       "hasReport": false,
       "hasMap": true
+    },
+    {
+      "id": 39317,
+      "category": "مركبة",
+      "court": "تنفيذ الرصيفة",
+      "place": "",
+      "endDate": "2027-01-31 14:40:00",
+      "estimatedValue": 1000.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 17,
+      "hasReport": false,
+      "hasMap": false
     },
     {
       "id": 28199,
@@ -180,19 +193,6 @@
       "currentAmount": 0.0,
       "numBids": 0,
       "serial": 11,
-      "hasReport": false,
-      "hasMap": false
-    },
-    {
-      "id": 29893,
-      "category": "شقة/ مكتب",
-      "court": "تنفيذ عمان / قسم شمال عمان",
-      "place": "صويلح · اراضي شمال عمان",
-      "endDate": "2027-01-10 15:00:00",
-      "estimatedValue": 76800.0,
-      "currentAmount": 38500.0,
-      "numBids": 1,
-      "serial": 10,
       "hasReport": false,
       "hasMap": false
     }
