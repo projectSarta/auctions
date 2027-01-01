@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2027-01-01T03:02:00Z",
-  "dataScrapedAt": "2027-01-01 03:01:51",
+  "generatedAt": "2027-01-01T21:49:00Z",
+  "dataScrapedAt": "2027-01-01 21:48:36",
   "totals": {
-    "all": 7170,
-    "active": 310
+    "all": 7190,
+    "active": 350
   },
-  "endingIn24h": 8,
-  "endingInWeek": 229,
-  "reAnnounced": 132,
-  "withReport": 146,
-  "withMap": 193,
+  "endingIn24h": 5,
+  "endingInWeek": 259,
+  "reAnnounced": 159,
+  "withReport": 138,
+  "withMap": 235,
   "categories": [
     {
       "name": "شركة / علامة تجارية",
@@ -18,12 +18,12 @@
     },
     {
       "name": "أرض/ مجمع",
-      "active": 122,
-      "total": 2555
+      "active": 163,
+      "total": 2575
     },
     {
       "name": "شقة/ مكتب",
-      "active": 124,
+      "active": 123,
       "total": 1431
     },
     {
@@ -39,25 +39,12 @@
   ],
   "closingSoon": [
     {
-      "id": 54871,
+      "id": 55810,
       "category": "أرض/ مجمع",
-      "court": "تنفيذ الرمثا",
-      "place": "الرمثا · اراضي الرمثا",
-      "endDate": "2027-01-01 15:00:00",
-      "estimatedValue": 80000.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 2,
-      "hasReport": true,
-      "hasMap": false
-    },
-    {
-      "id": 55778,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ مادبا",
-      "place": "خربة الهلالية · اراضي مادبا",
-      "endDate": "2027-01-01 15:00:00",
-      "estimatedValue": 74600.0,
+      "court": "تنفيذ ذيبان",
+      "place": "مكاور · اراضي ذيبان",
+      "endDate": "2027-01-02 15:00:00",
+      "estimatedValue": 25000.0,
       "currentAmount": 0.0,
       "numBids": 0,
       "serial": 1,
@@ -65,59 +52,85 @@
       "hasMap": true
     },
     {
-      "id": 55815,
+      "id": 39662,
       "category": "أرض/ مجمع",
-      "court": "تنفيذ بني كنانة",
-      "place": "حبراص · اراضي بني كنانة",
-      "endDate": "2027-01-01 15:00:00",
-      "estimatedValue": 7498.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 1,
-      "hasReport": true,
-      "hasMap": false
-    },
-    {
-      "id": 55812,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ بني كنانة",
-      "place": "حبراص · اراضي بني كنانة",
-      "endDate": "2027-01-01 15:00:00",
-      "estimatedValue": 98000.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 1,
-      "hasReport": true,
-      "hasMap": false
-    },
-    {
-      "id": 55780,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ الكورة",
-      "place": "دير ابي سعيد الشرقي · اراضي دير ابي سعيد",
-      "endDate": "2027-01-01 15:00:00",
-      "estimatedValue": 54330.0,
-      "currentAmount": 35320.0,
+      "court": "تنفيذ الرمثا",
+      "place": "الرمثا · اراضي الرمثا",
+      "endDate": "2027-01-02 15:00:00",
+      "estimatedValue": 102572.0,
+      "currentAmount": 52000.0,
       "numBids": 1,
-      "serial": 1,
+      "serial": 4,
       "hasReport": true,
-      "hasMap": false
+      "hasMap": true
     },
     {
-      "id": 55814,
+      "id": 55800,
       "category": "أرض/ مجمع",
-      "court": "تنفيذ بني كنانة",
-      "place": "حبراص · اراضي بني كنانة",
-      "endDate": "2027-01-01 15:00:00",
-      "estimatedValue": 77924.0,
+      "court": "تنفيذ ذيبان",
+      "place": "مكاور · اراضي ذيبان",
+      "endDate": "2027-01-02 15:00:00",
+      "estimatedValue": 87315.0,
       "currentAmount": 0.0,
       "numBids": 0,
       "serial": 1,
       "hasReport": true,
+      "hasMap": true
+    },
+    {
+      "id": 55779,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ مادبا",
+      "place": "مادبا · اراضي مادبا",
+      "endDate": "2027-01-02 15:00:00",
+      "estimatedValue": 258788.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 1,
+      "hasReport": true,
+      "hasMap": true
+    },
+    {
+      "id": 51696,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ الشونة الجنوبية",
+      "place": "غور الرامة · اراضي الشونة الجنوبية",
+      "endDate": "2027-01-02 15:00:00",
+      "estimatedValue": 144016.0,
+      "currentAmount": 135000.0,
+      "numBids": 2,
+      "serial": 7,
+      "hasReport": false,
+      "hasMap": true
+    },
+    {
+      "id": 56296,
+      "category": "مركبة",
+      "court": "تنفيذ اربد",
+      "place": "",
+      "endDate": "2027-01-03 14:30:00",
+      "estimatedValue": 2200.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 1,
+      "hasReport": false,
       "hasMap": false
     }
   ],
   "bargains": [
+    {
+      "id": 11748,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ الزرقاء",
+      "place": "عطل الزرقاء والرصيفة · اراضي محافظة الزرقاء",
+      "endDate": "2027-01-06 15:00:00",
+      "estimatedValue": 76878.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 24,
+      "hasReport": false,
+      "hasMap": true
+    },
     {
       "id": 29575,
       "category": "أرض/ مجمع",
@@ -182,19 +195,6 @@
       "serial": 12,
       "hasReport": true,
       "hasMap": true
-    },
-    {
-      "id": 49197,
-      "category": "مركبة",
-      "court": "تنفيذ الرصيفة",
-      "place": "",
-      "endDate": "2027-01-13 14:40:00",
-      "estimatedValue": 450.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 11,
-      "hasReport": false,
-      "hasMap": false
     }
   ]
 }
