@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2027-01-01T02:09:14Z",
-  "dataScrapedAt": "2026-12-31 21:42:12",
+  "generatedAt": "2027-01-01T03:02:00Z",
+  "dataScrapedAt": "2027-01-01 03:01:51",
   "totals": {
-    "all": 7169,
-    "active": 308
+    "all": 7170,
+    "active": 310
   },
   "endingIn24h": 8,
-  "endingInWeek": 227,
-  "reAnnounced": 131,
+  "endingInWeek": 229,
+  "reAnnounced": 132,
   "withReport": 146,
-  "withMap": 191,
+  "withMap": 193,
   "categories": [
     {
       "name": "شركة / علامة تجارية",
@@ -18,8 +18,8 @@
     },
     {
       "name": "أرض/ مجمع",
-      "active": 120,
-      "total": 2554
+      "active": 122,
+      "total": 2555
     },
     {
       "name": "شقة/ مكتب",
@@ -39,43 +39,17 @@
   ],
   "closingSoon": [
     {
-      "id": 55814,
+      "id": 54871,
       "category": "أرض/ مجمع",
-      "court": "تنفيذ بني كنانة",
-      "place": "حبراص · اراضي بني كنانة",
+      "court": "تنفيذ الرمثا",
+      "place": "الرمثا · اراضي الرمثا",
       "endDate": "2027-01-01 15:00:00",
-      "estimatedValue": 77924.0,
+      "estimatedValue": 80000.0,
       "currentAmount": 0.0,
       "numBids": 0,
-      "serial": 1,
+      "serial": 2,
       "hasReport": true,
       "hasMap": false
-    },
-    {
-      "id": 55777,
-      "category": "شقة/ مكتب",
-      "court": "تنفيذ مادبا",
-      "place": "الفيحاء · اراضي مادبا",
-      "endDate": "2027-01-01 15:00:00",
-      "estimatedValue": 14100.0,
-      "currentAmount": 0.0,
-      "numBids": 0,
-      "serial": 1,
-      "hasReport": true,
-      "hasMap": false
-    },
-    {
-      "id": 53596,
-      "category": "أرض/ مجمع",
-      "court": "تنفيذ مادبا",
-      "place": "الفيحاء · اراضي مادبا",
-      "endDate": "2027-01-01 15:00:00",
-      "estimatedValue": 18805.0,
-      "currentAmount": 27000.0,
-      "numBids": 2,
-      "serial": 3,
-      "hasReport": true,
-      "hasMap": true
     },
     {
       "id": 55778,
@@ -91,6 +65,32 @@
       "hasMap": true
     },
     {
+      "id": 55815,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ بني كنانة",
+      "place": "حبراص · اراضي بني كنانة",
+      "endDate": "2027-01-01 15:00:00",
+      "estimatedValue": 7498.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 1,
+      "hasReport": true,
+      "hasMap": false
+    },
+    {
+      "id": 55812,
+      "category": "أرض/ مجمع",
+      "court": "تنفيذ بني كنانة",
+      "place": "حبراص · اراضي بني كنانة",
+      "endDate": "2027-01-01 15:00:00",
+      "estimatedValue": 98000.0,
+      "currentAmount": 0.0,
+      "numBids": 0,
+      "serial": 1,
+      "hasReport": true,
+      "hasMap": false
+    },
+    {
       "id": 55780,
       "category": "أرض/ مجمع",
       "court": "تنفيذ الكورة",
@@ -104,12 +104,12 @@
       "hasMap": false
     },
     {
-      "id": 55815,
+      "id": 55814,
       "category": "أرض/ مجمع",
       "court": "تنفيذ بني كنانة",
       "place": "حبراص · اراضي بني كنانة",
       "endDate": "2027-01-01 15:00:00",
-      "estimatedValue": 7498.0,
+      "estimatedValue": 77924.0,
       "currentAmount": 0.0,
       "numBids": 0,
       "serial": 1,
